@@ -1,6 +1,6 @@
 # PROJECT MASTER PLAN – Piattaforma di grammatica inglese A1-C1
 
-**Ultimo aggiornamento:** 18 dicembre 2026 · **Fase attuale:** Fase 7 – sviluppo della piattaforma. Fasi 5 e 6 completate.
+**Ultimo aggiornamento:** 19 dicembre 2026 · **Fase attuale:** Fase 7 completata, app pubblicata su https://lucaresci22.github.io/grammatica-inglese/. Prossima: Fase 8 – scrittura dei contenuti.
 
 **Modifica decisa dall'utente il 18/12/2026:** la piattaforma funziona solo offline, senza account né sincronizzazione; i progressi si salvano sul dispositivo e si spostano con un file di esportazione. Programma approvato dall'utente il 18 dicembre 2026.
 

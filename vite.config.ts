@@ -31,7 +31,9 @@ export default defineConfig({
       workbox: {
         // Tutti i contenuti (lezioni ed esercizi) vengono salvati per l'uso offline.
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024
+        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        // Alla prima installazione l'app funziona offline subito, senza ricaricare.
+        clientsClaim: true
       }
     })
   ],

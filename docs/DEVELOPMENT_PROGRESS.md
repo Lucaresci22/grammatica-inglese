@@ -47,8 +47,13 @@
 - Test: 30 automatici + 13 di interfaccia superati su Chrome (desktop e formato iPhone). Safari non testabile in questo ambiente.
 - Le pagine mostrano come "Non ancora disponibile" le lezioni e le verifiche non ancora scritte (227 lezioni, tutte le verifiche): è lo stato reale, non un contenuto segnaposto.
 
+### 19 dicembre 2026 – Pubblicazione
+- App pubblicata su GitHub Pages: https://lucaresci22.github.io/grammatica-inglese/ (repository pubblico `Lucaresci22/grammatica-inglese`, senza dati personali). Ogni push su `main` esegue i test e ripubblica il sito.
+- Verificato sul sito pubblicato: le 8 sezioni, la lezione A1-M02-L01 e i suoi 20 esercizi si aprono senza errori. Verificato in Chrome sulla stessa build: installazione del service worker e apertura della lezione senza internet.
+- Aggiunto `clientsClaim`: l'app funziona offline già dalla prima visita, senza ricaricare.
+
 ## Prossimi passi
-1. Pubblicazione su GitHub Pages (serve il collegamento di GitHub) e prova su Safari, MacBook e iPhone.
+1. Prova di Hans su Safari (MacBook e iPhone) e installazione sulla schermata Home.
 2. Fase 8: scrittura dei contenuti, modulo per modulo, a partire da A1-M01.
 
 ## Problemi aperti

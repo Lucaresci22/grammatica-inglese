@@ -32,7 +32,7 @@
 
 ### 2.3 Pubblicazione del sito
 
-Anche senza server per i dati, l'app deve essere raggiungibile a un indirizzo **HTTPS** per poter essere installata sull'iPhone e funzionare offline. Serve quindi un hosting statico gratuito: dopo la prima apertura l'app non ha più bisogno di internet. Il servizio di hosting (ad esempio GitHub Pages o Cloudflare Pages) verrà scelto all'inizio della Fase 7; nessun dato personale passa dall'hosting.
+Anche senza server per i dati, l'app deve essere raggiungibile a un indirizzo **HTTPS** per poter essere installata sull'iPhone e funzionare offline. Serve quindi un hosting statico gratuito: dopo la prima apertura l'app non ha più bisogno di internet. L'hosting scelto è **GitHub Pages**: indirizzo https://lucaresci22.github.io/grammatica-inglese/. Il workflow `.github/workflows/deploy.yml` a ogni push su `main` esegue `npm ci`, `npm test` e `npm run build` con `BASE_PATH=/grammatica-inglese/`, poi pubblica `dist/`. Nessun dato personale passa dall'hosting: i progressi restano sul dispositivo.
 
 ## 3. Tecnologie
 
@@ -45,7 +45,7 @@ Anche senza server per i dati, l'app deve essere raggiungibile a un indirizzo **
 | Testo delle lezioni | Markdown convertito in fase di build | I file `lesson.md` restano leggibili e modificabili |
 | Stili | CSS moderno con variabili (tema chiaro/scuro) | Design sobrio, nessuna dipendenza pesante |
 | Archiviazione | IndexedDB tramite Dexie | Database del browser, persistente e offline |
-| Hosting | Hosting statico gratuito (da scegliere in Fase 7) | Solo per scaricare e installare l'app |
+| Hosting | GitHub Pages (gratuito) | Solo per scaricare e installare l'app |
 | Audio esempi | Web Speech API del browser (voce britannica) | Gratuita, nessun file audio |
 | Test automatici | Vitest (logica e correzione) + Playwright (WebKit/Safari e Chromium, anche in formato iPhone) | Verifica su entrambi i browser richiesti |
 | Codice sorgente | Cartella del progetto (e repository Git se scelto in Fase 7) | Storico delle modifiche e backup del codice |
@@ -160,7 +160,7 @@ Minimalista e professionale: tipografia leggibile (testo 17-18 px), larghezza di
 
 ## 10. Configurazione dei servizi (cosa servirà da parte tua)
 
-Non servono account per usare l'app. Per **pubblicarla** a un indirizzo HTTPS (necessario per installarla sull'iPhone) servirà un servizio di hosting statico gratuito, scelto all'inizio della Fase 7, con istruzioni passo passo. Tutto il resto (codice, build, test, pubblicazione) lo preparo io e lo documento qui.
+Non servono account per usare l'app. Per **pubblicarla** a un indirizzo HTTPS (necessario per installarla sull'iPhone) si usa GitHub Pages sul repository pubblico `Lucaresci22/grammatica-inglese` (impostazione Pages: Source = GitHub Actions). Tutto il resto (codice, build, test, pubblicazione) lo preparo io e lo documento qui.
 
 ## 11. Stato dell'implementazione (Fase 7, 18-19 dicembre 2026)
 
