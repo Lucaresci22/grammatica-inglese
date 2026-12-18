@@ -1,0 +1,3505 @@
+[
+ {
+  "code": "A1",
+  "name": "Beginner",
+  "desc": "Dal principiante assoluto alla frase semplice: essere, avere, presente, passato di base, domande e risposte su sé stessi e sull'ambiente quotidiano.",
+  "modules": [
+   {
+    "title": "Fondamenti: suoni, parole e frase",
+    "goal": "Capire come è costruita una frase inglese e in che cosa differisce strutturalmente da quella italiana.",
+    "lessons": [
+     {
+      "slug": "alphabet",
+      "title": "Alfabeto, spelling e suoni dell'inglese",
+      "ex": 15,
+      "C": "nomi delle 26 lettere e confronto con l'italiano (A/E/I, G/J, H, W, Y); spelling di nomi, indirizzi email e sigle; vocali brevi e lunghe; lettere mute (know, write, hour); introduzione ai simboli fonetici IPA essenziali; accento di parola; perché l'inglese non si legge come si scrive",
+      "K": "fare lo spelling del proprio nome e di un indirizzo email; capire uno spelling dettato; riconoscere i suoni che non esistono in italiano (th, h aspirata, schwa)",
+      "P": "-",
+      "E": "leggere la E come \"e\" italiana e la I come \"i\"; non aspirare la H; pronunciare le lettere mute",
+      "id": "A1-M01-L01",
+      "prereq": []
+     },
+     {
+      "slug": "pos",
+      "title": "Le parti del discorso",
+      "ex": 15,
+      "C": "nome, verbo, aggettivo, avverbio, pronome, articolo, preposizione, congiunzione, interiezione; come riconoscerle in una frase; parole che cambiano categoria senza cambiare forma (work, water, cook, last); terminologia usata nel corso",
+      "K": "classificare le parole di una frase semplice; usare la terminologia grammaticale necessaria per seguire le lezioni",
+      "P": "-",
+      "E": "presumere che una parola abbia una sola categoria come spesso accade in italiano",
+      "id": "A1-M01-L02",
+      "prereq": []
+     },
+     {
+      "slug": "sentence",
+      "title": "La struttura della frase: soggetto, verbo, oggetto e complementi",
+      "ex": 18,
+      "C": "ordine SVO rigido; soggetto sempre espresso (It's raining, It's late, I'm tired); oggetto diretto e indiretto; complementi di luogo e tempo e loro posizione (luogo prima del tempo); confronto con la libertà dell'ordine italiano; frasi con soggetto fittizio it",
+      "K": "costruire frasi affermative semplici nell'ordine corretto; individuare soggetto, verbo e oggetto",
+      "P": "pos",
+      "E": "omettere il soggetto (\"Is raining\", \"Am Italian\"); mettere l'oggetto prima del verbo; spostare l'avverbio tra verbo e oggetto",
+      "id": "A1-M01-L03",
+      "prereq": [
+       "A1-M01-L02"
+      ]
+     },
+     {
+      "slug": "pronsubj",
+      "title": "Pronomi personali soggetto",
+      "ex": 18,
+      "C": "I, you, he, she, it, we, they; I sempre maiuscolo; it per cose, animali e situazioni; you singolare e plurale; assenza del \"Lei\" di cortesia; they riferito a persone e cose; they singolare (introduzione)",
+      "K": "sostituire nomi con il pronome soggetto corretto; scegliere it/he/she per animali e oggetti",
+      "P": "sentence",
+      "E": "usare he/she per oggetti per influenza del genere grammaticale italiano; omettere il pronome",
+      "id": "A1-M01-L04",
+      "prereq": [
+       "A1-M01-L03"
+      ]
+     }
+    ],
+    "id": "A1-M01"
+   },
+   {
+    "title": "Il verbo To Be",
+    "goal": "Usare il verbo essere per presentarsi, descrivere e fare domande.",
+    "lessons": [
+     {
+      "slug": "be_aff",
+      "title": "To Be: forma affermativa e usi",
+      "ex": 20,
+      "C": "am, is, are e forme contratte; usi: identità, nazionalità, professione (I'm a teacher), età (I'm 30), stati fisici (I'm hungry, cold, thirsty, right, afraid), luogo, tempo atmosferico, prezzo; to be + aggettivo vs avere in italiano",
+      "K": "presentarsi e presentare altri; dire età, provenienza, professione e stati d'animo",
+      "P": "pronsubj",
+      "E": "\"I have 30 years\", \"I have hungry/cold\", omettere a/an con le professioni (\"I am teacher\")",
+      "id": "A1-M02-L01",
+      "prereq": [
+       "A1-M01-L04"
+      ]
+     },
+     {
+      "slug": "be_neg_q",
+      "title": "To Be: forma negativa, interrogativa e short answers",
+      "ex": 20,
+      "C": "isn't, aren't, I'm not (amn't non esiste); inversione soggetto-verbo nelle domande; short answers (Yes, I am / No, she isn't) e divieto di contrazione nelle risposte affermative brevi (\"Yes, I'm\" errato); 's not vs isn't",
+      "K": "chiedere e rispondere a domande personali con risposte brevi corrette",
+      "P": "be_aff",
+      "E": "formare la domanda solo con l'intonazione (\"You are Italian?\"); rispondere solo \"Yes\" o \"Yes, I'm\"",
+      "id": "A1-M02-L02",
+      "prereq": [
+       "A1-M02-L01"
+      ]
+     },
+     {
+      "slug": "wh_be",
+      "title": "Parole interrogative (Wh- questions)",
+      "ex": 18,
+      "C": "what, who, where, when, why, how, which, whose (introduzione), how old, how much, how many, how long, how far, what time, what kind of; ordine parola interrogativa + verbo + soggetto; what vs which; how is vs what is like (introduzione)",
+      "K": "formulare domande aperte con To Be su persone, luoghi, orari ed età",
+      "P": "be_neg_q",
+      "E": "\"How old have you?\", \"Where you are from?\", confondere what e which",
+      "id": "A1-M02-L03",
+      "prereq": [
+       "A1-M02-L02"
+      ]
+     }
+    ],
+    "id": "A1-M02"
+   },
+   {
+    "title": "Nomi, articoli e dimostrativi",
+    "goal": "Usare correttamente nomi, numero e articoli, una delle maggiori fonti di errore per gli italiani.",
+    "lessons": [
+     {
+      "slug": "art_indef",
+      "title": "Articolo indeterminativo a/an",
+      "ex": 18,
+      "C": "a davanti a suono consonantico, an davanti a suono vocalico (an hour, an MP, a university, a European); uso con professioni, definizioni e nomi singolari numerabili; a vs one; niente a/an con plurali e incontabili",
+      "K": "scegliere a/an in base al suono; usare l'articolo con professioni e descrizioni",
+      "P": "be_aff",
+      "E": "scegliere a/an in base alla lettera scritta; omettere l'articolo con professioni",
+      "id": "A1-M03-L01",
+      "prereq": [
+       "A1-M02-L01"
+      ]
+     },
+     {
+      "slug": "plurals",
+      "title": "Plurale dei sostantivi: regolari e irregolari",
+      "ex": 20,
+      "C": "-s, -es (-s, -sh, -ch, -x, -o), -ies, -ves; pronuncia /s/ /z/ /ɪz/; irregolari (man, woman, child, person, foot, tooth, mouse, goose); nomi invariabili (sheep, fish, deer, aircraft); solo plurali (trousers, jeans, scissors, glasses, clothes); people come plurale di person",
+      "K": "formare e pronunciare il plurale di nomi regolari e irregolari; accordare il verbo con nomi irregolari",
+      "P": "art_indef",
+      "E": "\"peoples\" per \"persone\", \"the people is\", \"a trouser\"",
+      "id": "A1-M03-L02",
+      "prereq": [
+       "A1-M03-L01"
+      ]
+     },
+     {
+      "slug": "art_def",
+      "title": "Articolo determinativo the e articolo zero",
+      "ex": 20,
+      "C": "the per cose già note, uniche o specificate; pronuncia /ðə/ e /ði/; articolo zero per generalizzazioni con plurali e incontabili (I like dogs, Life is hard); niente articolo con pasti, lingue, sport, materie, giorni e mesi; confronto sistematico con l'italiano, che usa l'articolo nelle generalizzazioni",
+      "K": "decidere se usare the, a/an o nessun articolo in frasi semplici",
+      "P": "art_indef, plurals",
+      "E": "\"The life is beautiful\", \"I like the music\", \"I study the English\", \"the my car\"",
+      "id": "A1-M03-L03",
+      "prereq": [
+       "A1-M03-L01",
+       "A1-M03-L02"
+      ]
+     },
+     {
+      "slug": "countable1",
+      "title": "Nomi numerabili e non numerabili (introduzione)",
+      "ex": 18,
+      "C": "concetto di countable/uncountable; incontabili che in italiano sono numerabili (information, advice, news, furniture, luggage, homework, money, bread, hair, work); a piece of / a slice of / a bottle of; niente a/an e niente plurale; verbo al singolare",
+      "K": "riconoscere i nomi incontabili più comuni e usarli con il verbo e le espressioni di quantità corrette",
+      "P": "plurals, art_def",
+      "E": "\"an information\", \"advices\", \"the news are\", \"furnitures\"",
+      "id": "A1-M03-L04",
+      "prereq": [
+       "A1-M03-L02",
+       "A1-M03-L03"
+      ]
+     },
+     {
+      "slug": "demonstr",
+      "title": "Dimostrativi: this, that, these, those",
+      "ex": 18,
+      "C": "vicino/lontano, singolare/plurale; uso come aggettivo e come pronome; this is per presentazioni e al telefono; that per riferirsi a ciò che è stato detto; pronuncia di this/these",
+      "K": "indicare oggetti vicini e lontani; presentare persone",
+      "P": "plurals, be_neg_q",
+      "E": "\"this books\", pronunciare these come this, \"this is my friends\"",
+      "id": "A1-M03-L05",
+      "prereq": [
+       "A1-M03-L02",
+       "A1-M02-L02"
+      ]
+     }
+    ],
+    "id": "A1-M03"
+   },
+   {
+    "title": "Pronomi complemento e possesso",
+    "goal": "Esprimere il possesso e usare i pronomi nella posizione corretta.",
+    "lessons": [
+     {
+      "slug": "objpron",
+      "title": "Pronomi personali complemento",
+      "ex": 18,
+      "C": "me, you, him, her, it, us, them; posizione dopo il verbo e dopo le preposizioni (with me, for her); It's me; differenza con i pronomi atoni italiani che precedono il verbo (lo vedo = I see him); pronomi in risposte brevi (Me too)",
+      "K": "sostituire l'oggetto con il pronome corretto e collocarlo dopo il verbo",
+      "P": "pronsubj, sentence",
+      "E": "\"I him see\", \"I love she\", omettere il pronome oggetto (\"I like\" invece di \"I like it\")",
+      "id": "A1-M04-L01",
+      "prereq": [
+       "A1-M01-L04",
+       "A1-M01-L03"
+      ]
+     },
+     {
+      "slug": "possadj",
+      "title": "Aggettivi possessivi",
+      "ex": 20,
+      "C": "my, your, his, her, its, our, their; accordo con il possessore e non con la cosa posseduta (his mother / her father); nessun articolo davanti; possessivi con parti del corpo e vestiti (I wash my hands); its vs it's; your singolare e plurale",
+      "K": "usare il possessivo corretto in base al possessore; descrivere la famiglia",
+      "P": "objpron, art_def",
+      "E": "\"the my house\", \"his\" riferito a una donna perché l'oggetto è maschile, \"I wash the hands\"",
+      "id": "A1-M04-L02",
+      "prereq": [
+       "A1-M04-L01",
+       "A1-M03-L03"
+      ]
+     },
+     {
+      "slug": "genitive",
+      "title": "Genitivo sassone",
+      "ex": 18,
+      "C": "'s per il singolare, s' per il plurale regolare, 's per i plurali irregolari (children's); persone e animali vs cose (the end of the film); doppio possessore (John and Mary's house); a casa/negozio di (at Tom's, at the doctor's); pronuncia",
+      "K": "esprimere il possesso con il genitivo sassone o con of in modo appropriato",
+      "P": "possadj, plurals",
+      "E": "\"the car of my brother\", \"the brother of Anna\", \"the girls's room\"",
+      "id": "A1-M04-L03",
+      "prereq": [
+       "A1-M04-L02",
+       "A1-M03-L02"
+      ]
+     },
+     {
+      "slug": "have_got",
+      "title": "Have got per il possesso",
+      "ex": 18,
+      "C": "have got / has got: affermativa, negativa (haven't got), interrogativa (Have you got...?), short answers; have got per possesso, famiglia, aspetto fisico e malattie (I've got a cold); have got (BrE) vs have (AmE); 've got non usato al passato",
+      "K": "parlare di possesso, famiglia e aspetto fisico",
+      "P": "be_neg_q, possadj",
+      "E": "\"I have got 30 years\", \"Do you have got...?\", \"I haven't a car\" (forma antiquata)",
+      "id": "A1-M04-L04",
+      "prereq": [
+       "A1-M02-L02",
+       "A1-M04-L02"
+      ]
+     },
+     {
+      "slug": "posspron",
+      "title": "Pronomi possessivi e Whose?",
+      "ex": 18,
+      "C": "mine, yours, his, hers, its (raro), ours, theirs; differenza tra aggettivo e pronome possessivo; Whose is this? / Whose bag is this?; a friend of mine; whose vs who's",
+      "K": "chiedere e dire a chi appartiene qualcosa senza ripetere il nome",
+      "P": "possadj, genitive",
+      "E": "\"It's my\" invece di \"It's mine\", \"a my friend\", \"the mine\"",
+      "id": "A1-M04-L05",
+      "prereq": [
+       "A1-M04-L02",
+       "A1-M04-L03"
+      ]
+     }
+    ],
+    "id": "A1-M04"
+   },
+   {
+    "title": "Descrivere, contare e localizzare",
+    "goal": "Descrivere persone e luoghi, esprimere quantità di base e dire che cosa c'è.",
+    "lessons": [
+     {
+      "slug": "adj",
+      "title": "Aggettivi: posizione e uso",
+      "ex": 18,
+      "C": "aggettivo prima del nome e dopo be; invariabilità (niente plurale, niente genere); aggettivi di nazionalità con maiuscola; very, really, quite (introduzione) + aggettivo; più aggettivi insieme (introduzione); look/feel/seem + aggettivo",
+      "K": "descrivere persone, oggetti e luoghi con aggettivi nella posizione corretta",
+      "P": "be_aff, art_indef",
+      "E": "\"a car red\", \"beautifuls flowers\", \"italian\" minuscolo",
+      "id": "A1-M05-L01",
+      "prereq": [
+       "A1-M02-L01",
+       "A1-M03-L01"
+      ]
+     },
+     {
+      "slug": "there",
+      "title": "There is / There are",
+      "ex": 20,
+      "C": "there is + singolare/incontabile, there are + plurale; negativa e interrogativa; Is there a...? / Are there any...?; how many... are there?; differenza tra there is (esistenza) e it is (identificazione); c'è/ci sono vs there is/are",
+      "K": "descrivere una stanza, una casa o una città dicendo che cosa c'è e che cosa manca",
+      "P": "plurals, countable1, demonstr",
+      "E": "\"It is a bank near here\", \"There is two books\", \"Is a problem\"",
+      "id": "A1-M05-L02",
+      "prereq": [
+       "A1-M03-L02",
+       "A1-M03-L04",
+       "A1-M03-L05"
+      ]
+     },
+     {
+      "slug": "someany1",
+      "title": "Some, any e How much / How many (base)",
+      "ex": 18,
+      "C": "some in frasi affermative, any in negative e interrogative; some e any con plurali e incontabili; a lot of (introduzione); How much...? (incontabili) e How many...? (plurali); some nelle offerte (introduzione)",
+      "K": "chiedere e indicare quantità di cibo e oggetti",
+      "P": "there, countable1",
+      "E": "\"I haven't some\", \"How much books\", \"some\" con nomi singolari numerabili",
+      "id": "A1-M05-L03",
+      "prereq": [
+       "A1-M05-L02",
+       "A1-M03-L04"
+      ]
+     },
+     {
+      "slug": "numbers",
+      "title": "Numeri, date, ore e prezzi",
+      "ex": 15,
+      "C": "numeri cardinali (hundred/thousand senza -s; and in inglese britannico: two hundred and five); numeri ordinali (first, second, third, -th) e abbreviazioni; date scritte e lette (5 May / the fifth of May / May 5th); anni; ore (half past, quarter to, a.m./p.m.); prezzi e decimali (virgola vs punto)",
+      "K": "dire e capire date, orari, prezzi e numeri di telefono",
+      "P": "be_neg_q",
+      "E": "\"two hundreds\", usare la virgola per i decimali, \"the 5 of May\", \"at 3 and a half\"",
+      "id": "A1-M05-L04",
+      "prereq": [
+       "A1-M02-L02"
+      ]
+     }
+    ],
+    "id": "A1-M05"
+   },
+   {
+    "title": "Present Simple",
+    "goal": "Parlare di abitudini, routine e fatti con il Present Simple.",
+    "lessons": [
+     {
+      "slug": "ps_aff",
+      "title": "Present Simple: forma affermativa e terza persona",
+      "ex": 20,
+      "C": "forma base e -s/-es/-ies alla terza persona singolare; has, does, goes; pronuncia della -s; usi: abitudini, routine, fatti e verità generali, stati permanenti; espressioni temporali (every day, on Mondays, in the morning)",
+      "K": "descrivere la propria routine e quella di altre persone",
+      "P": "pronsubj, be_aff",
+      "E": "dimenticare la -s (\"She work\"), aggiungerla al plurale (\"They works\"), \"he haves\"",
+      "id": "A1-M06-L01",
+      "prereq": [
+       "A1-M01-L04",
+       "A1-M02-L01"
+      ]
+     },
+     {
+      "slug": "ps_neg_q",
+      "title": "Present Simple: negativa, interrogativa e short answers",
+      "ex": 20,
+      "C": "ausiliare do/does; don't/doesn't + forma base (niente -s dopo does); Do you...? / Does she...?; short answers (Yes, I do / No, he doesn't); domande Wh- con do; differenza tra domande con be e con do",
+      "K": "fare e rispondere a domande sulle abitudini; formulare frasi negative corrette",
+      "P": "ps_aff, wh_be",
+      "E": "\"She doesn't works\", \"You like pizza?\", \"Where you live?\", \"Do you are...?\"",
+      "id": "A1-M06-L02",
+      "prereq": [
+       "A1-M06-L01",
+       "A1-M02-L03"
+      ]
+     },
+     {
+      "slug": "do_have",
+      "title": "To Do e To Have come verbi principali",
+      "ex": 18,
+      "C": "do come ausiliare e come verbo principale (I do my homework; What do you do?); have come verbo lessicale (have breakfast, have a shower, have fun, have a good time) con do nelle negative e domande; have vs have got; do vs make (introduzione)",
+      "K": "distinguere do ausiliare da do lessicale; usare le espressioni con have della vita quotidiana",
+      "P": "ps_neg_q, have_got",
+      "E": "\"I don't have got\", \"I make my homework\", \"Have you breakfast?\"",
+      "id": "A1-M06-L03",
+      "prereq": [
+       "A1-M06-L02",
+       "A1-M04-L04"
+      ]
+     },
+     {
+      "slug": "freq",
+      "title": "Avverbi ed espressioni di frequenza",
+      "ex": 18,
+      "C": "always, usually, often, sometimes, rarely, hardly ever, never; posizione: prima del verbo principale, dopo be e dopo l'ausiliare; How often...?; every day, once a week, twice a month, three times a year; posizione delle espressioni di frequenza a fine frase",
+      "K": "dire con che frequenza si fanno le cose collocando correttamente l'avverbio",
+      "P": "ps_neg_q",
+      "E": "\"I go always\", \"Always I go\", \"I don't never\", \"two times\" invece di twice",
+      "id": "A1-M06-L04",
+      "prereq": [
+       "A1-M06-L02"
+      ]
+     },
+     {
+      "slug": "like_ing",
+      "title": "Esprimere preferenze: like, love, hate + -ing e would like",
+      "ex": 15,
+      "C": "like/love/enjoy/hate/don't mind + -ing; ortografia della forma -ing (introduzione); would like + nome/to + verbo per desideri e richieste; differenza tra I like e I'd like",
+      "K": "parlare di gusti e preferenze; esprimere desideri in modo cortese",
+      "P": "ps_neg_q",
+      "E": "\"I like swim\", \"I would like going\", \"I like very much football\"",
+      "id": "A1-M06-L05",
+      "prereq": [
+       "A1-M06-L02"
+      ]
+     }
+    ],
+    "id": "A1-M06"
+   },
+   {
+    "title": "Present Continuous, imperativo e can",
+    "goal": "Parlare di ciò che accade ora, dare istruzioni ed esprimere abilità.",
+    "lessons": [
+     {
+      "slug": "pc",
+      "title": "Present Continuous",
+      "ex": 20,
+      "C": "am/is/are + -ing; regole ortografiche (making, running, lying, travelling BrE/traveling AmE); affermativa, negativa, interrogativa, short answers; usi: azioni in corso nel momento in cui si parla, situazioni temporanee; espressioni now, at the moment, today, this week",
+      "K": "descrivere che cosa sta succedendo in un'immagine o in questo momento",
+      "P": "be_neg_q, ps_aff",
+      "E": "\"I am go\", omettere be (\"She working\"), errori di ortografia (runing, makeing)",
+      "id": "A1-M07-L01",
+      "prereq": [
+       "A1-M02-L02",
+       "A1-M06-L01"
+      ]
+     },
+     {
+      "slug": "ps_vs_pc1",
+      "title": "Present Simple vs Present Continuous (introduzione)",
+      "ex": 20,
+      "C": "abitudine/routine vs azione in corso; permanente vs temporaneo; verbi di stato che non si usano al continuous (like, love, want, know, understand, need, believe); confronto con l'italiano, che usa il presente per entrambi i casi",
+      "K": "scegliere il tempo corretto in base al contesto",
+      "P": "pc, ps_neg_q",
+      "E": "\"I'm knowing\", \"What do you do now?\" con significato di azione in corso, \"I work\" per \"sto lavorando\"",
+      "id": "A1-M07-L02",
+      "prereq": [
+       "A1-M07-L01",
+       "A1-M06-L02"
+      ]
+     },
+     {
+      "slug": "imperative",
+      "title": "Imperativo e Let's",
+      "ex": 15,
+      "C": "imperativo affermativo e negativo (Don't...); please e formule di cortesia; Let's / Let's not; uso in istruzioni, indicazioni stradali, avvisi; imperativo e tono: perché l'inglese ammorbidisce le richieste più dell'italiano",
+      "K": "dare istruzioni e indicazioni; fare proposte con Let's",
+      "P": "ps_aff",
+      "E": "\"Not do that\", \"Don't to go\", usare l'imperativo secco dove l'inglese richiede una richiesta cortese",
+      "id": "A1-M07-L03",
+      "prereq": [
+       "A1-M06-L01"
+      ]
+     },
+     {
+      "slug": "can",
+      "title": "Can e can't",
+      "ex": 18,
+      "C": "abilità, possibilità, permesso e richieste; forma: niente to, niente -s, niente do (She can swim; Can you...?); pronuncia debole/forte di can e can't; can vs be able to (anticipazione)",
+      "K": "parlare di abilità; chiedere e dare permesso",
+      "P": "ps_neg_q",
+      "E": "\"She cans\", \"I can to swim\", \"Do you can...?\"",
+      "id": "A1-M07-L04",
+      "prereq": [
+       "A1-M06-L02"
+      ]
+     }
+    ],
+    "id": "A1-M07"
+   },
+   {
+    "title": "Past Simple",
+    "goal": "Raccontare eventi passati semplici.",
+    "lessons": [
+     {
+      "slug": "was_were",
+      "title": "Past Simple di To Be: was / were",
+      "ex": 18,
+      "C": "was/were; wasn't/weren't; Was/Were...?; short answers; there was / there were; I was born (non \"I am born\"); espressioni temporali (yesterday, last night, in 2010, ago)",
+      "K": "dire dove si era e com'era una situazione nel passato; dire quando e dove si è nati",
+      "P": "be_neg_q, there",
+      "E": "\"I am born in 1990\", \"Were you at home yesterday?\" formato senza inversione",
+      "id": "A1-M08-L01",
+      "prereq": [
+       "A1-M02-L02",
+       "A1-M05-L02"
+      ]
+     },
+     {
+      "slug": "past_reg",
+      "title": "Past Simple dei verbi regolari",
+      "ex": 20,
+      "C": "-ed e regole ortografiche (stopped, studied, planned, travelled); pronuncia /t/ /d/ /ɪd/; forma affermativa; espressioni di tempo passato (yesterday, last week, two days ago, in 2019, when I was a child); ago vs \"fa\"",
+      "K": "raccontare azioni concluse nel passato con verbi regolari",
+      "P": "was_were",
+      "E": "pronunciare -ed come sillaba sempre (\"work-ed\"), \"before two days\" per \"due giorni fa\"",
+      "id": "A1-M08-L02",
+      "prereq": [
+       "A1-M08-L01"
+      ]
+     },
+     {
+      "slug": "past_irr",
+      "title": "Past Simple: verbi irregolari, negativa e interrogativa",
+      "ex": 20,
+      "C": "i 60 verbi irregolari più frequenti (go-went, have-had, make-made, see-saw...); did/didn't + forma base; Did you...?; short answers; domande Wh- al passato; Past Simple come traduzione di passato prossimo e passato remoto italiano in contesti di tempo concluso",
+      "K": "raccontare una giornata o un viaggio passato; fare domande sul passato",
+      "P": "past_reg",
+      "E": "\"I didn't went\", \"Did you saw?\", \"I goed\"",
+      "id": "A1-M08-L03",
+      "prereq": [
+       "A1-M08-L02"
+      ]
+     }
+    ],
+    "id": "A1-M08"
+   },
+   {
+    "title": "Preposizioni, congiunzioni e domande",
+    "goal": "Collegare le frasi e collocare persone e azioni nello spazio e nel tempo.",
+    "lessons": [
+     {
+      "slug": "prep_time1",
+      "title": "Preposizioni di tempo: at, in, on",
+      "ex": 20,
+      "C": "at + ore e momenti (at 5, at night, at Christmas, at the weekend BrE); on + giorni e date (on Monday, on 3 May, on my birthday); in + mesi, anni, stagioni, parti del giorno (in June, in the morning); nessuna preposizione con this, next, last, every, tomorrow",
+      "K": "collocare eventi nel tempo con la preposizione corretta",
+      "P": "numbers",
+      "E": "\"in Monday\", \"on the morning\", \"at the next week\", \"in the night\" per \"di notte\"",
+      "id": "A1-M09-L01",
+      "prereq": [
+       "A1-M05-L04"
+      ]
+     },
+     {
+      "slug": "prep_place1",
+      "title": "Preposizioni di luogo: in, on, at e posizioni",
+      "ex": 20,
+      "C": "in (spazi chiusi, città, Paesi), on (superfici, piani, strade), at (punti, indirizzi, eventi: at home, at work, at school, at the station); under, next to, between, behind, in front of, opposite, near, above, below",
+      "K": "descrivere la posizione di oggetti e persone",
+      "P": "there",
+      "E": "\"I am in home\", \"on the photo\" per \"nella foto\" (in the photo), \"in the bus stop\"",
+      "id": "A1-M09-L02",
+      "prereq": [
+       "A1-M05-L02"
+      ]
+     },
+     {
+      "slug": "conj1",
+      "title": "Congiunzioni di base: and, but, or, because, so",
+      "ex": 15,
+      "C": "coordinare frasi con and, but, or, so; spiegare con because; virgola prima di but e so; also, too (posizione: I also like / I like it too)",
+      "K": "collegare due frasi semplici in una frase composta",
+      "P": "sentence, ps_neg_q",
+      "E": "\"because\" a inizio frase come risposta isolata nello scritto formale, \"also\" a fine frase",
+      "id": "A1-M09-L03",
+      "prereq": [
+       "A1-M01-L03",
+       "A1-M06-L02"
+      ]
+     },
+     {
+      "slug": "questions1",
+      "title": "Domande e risposte: riepilogo A1",
+      "ex": 18,
+      "C": "tabella riassuntiva di domande con be, do/does, did, can, there is; domande sì/no e Wh-; short answers con tutti gli ausiliari; preposizioni a fine domanda (Where are you from? Who are you with?)",
+      "K": "formulare correttamente qualsiasi domanda semplice dei tempi studiati",
+      "P": "past_irr, can, wh_be",
+      "E": "mescolare ausiliari (\"Do you can\", \"Are you like\"), domande senza ausiliare",
+      "id": "A1-M09-L04",
+      "prereq": [
+       "A1-M08-L03",
+       "A1-M07-L04",
+       "A1-M02-L03"
+      ]
+     }
+    ],
+    "id": "A1-M09"
+   }
+  ]
+ },
+ {
+  "code": "A2",
+  "name": "Elementary",
+  "desc": "Consolidare presente e passato, introdurre Present Perfect, futuro, modali principali, confronti e frasi complesse semplici.",
+  "modules": [
+   {
+    "title": "Presente e passato: consolidamento",
+    "goal": "Narrare al passato e distinguere i verbi di stato da quelli dinamici.",
+    "lessons": [
+     {
+      "slug": "auxiliaries",
+      "title": "I verbi ausiliari: be, have, do",
+      "ex": 18,
+      "C": "funzione degli ausiliari nelle domande, nelle negazioni, nelle risposte brevi e nei tempi composti; ausiliari vs verbi principali (have e do in entrambi i ruoli); forme contratte e deboli; panoramica di come gli ausiliari costruiscono tutti i tempi verbali",
+      "K": "individuare l'ausiliare in qualsiasi tempo e usarlo per negare, domandare e rispondere",
+      "P": "questions1, pc",
+      "E": "scegliere l'ausiliare in base all'italiano (essere/avere) invece che in base al tempo inglese",
+      "id": "A2-M01-L01",
+      "prereq": [
+       "A1-M09-L04",
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "stative1",
+      "title": "Verbi di stato e verbi dinamici",
+      "ex": 18,
+      "C": "categorie dei verbi di stato (pensiero: know, believe, understand; emozione: like, love, hate, want, prefer; possesso: own, belong; sensi: hear, see, smell; essere: seem, mean, contain); perché non si usano al continuous; I'm thinking vs I think (introduzione)",
+      "K": "riconoscere i verbi di stato ed evitare di usarli nelle forme continue",
+      "P": "ps_vs_pc1",
+      "E": "\"I'm wanting\", \"I'm not understanding\", \"This bag is belonging to me\"",
+      "id": "A2-M01-L02",
+      "prereq": [
+       "A1-M07-L02"
+      ]
+     },
+     {
+      "slug": "past_cont",
+      "title": "Past Continuous",
+      "ex": 20,
+      "C": "was/were + -ing; affermativa, negativa, interrogativa; usi: azione in corso in un momento passato, sfondo di una narrazione, azioni parallele (while); espressioni at 8 o'clock yesterday, all day, while",
+      "K": "descrivere che cosa si stava facendo in un momento del passato",
+      "P": "past_irr, pc",
+      "E": "tradurre sempre l'imperfetto italiano con il Past Continuous",
+      "id": "A2-M01-L03",
+      "prereq": [
+       "A1-M08-L03",
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "ps_vs_pastc",
+      "title": "Past Simple vs Past Continuous",
+      "ex": 20,
+      "C": "azione interrotta (I was cooking when he called); sequenza di azioni vs sfondo; when vs while; verbi di stato al Past Simple; confronto con l'imperfetto e il passato prossimo italiano",
+      "K": "costruire una breve narrazione combinando i due tempi",
+      "P": "past_cont",
+      "E": "\"When I was arriving, she left\" per sequenza; \"While I watched TV, the phone was ringing\"",
+      "id": "A2-M01-L04",
+      "prereq": [
+       "A2-M01-L03"
+      ]
+     },
+     {
+      "slug": "used_to",
+      "title": "Used to per abitudini e stati passati",
+      "ex": 18,
+      "C": "used to + forma base; didn't use to; Did you use to...?; abitudini e stati che non sono più veri; used to vs Past Simple; never used to; imperfetto abituale italiano → used to o Past Simple",
+      "K": "confrontare la propria vita passata con quella presente",
+      "P": "ps_vs_pastc",
+      "E": "\"I use to\" al passato, \"I didn't used to\", usare used to per il presente (\"I used to go to the gym every day\" intendendo oggi)",
+      "id": "A2-M01-L05",
+      "prereq": [
+       "A2-M01-L04"
+      ]
+     },
+     {
+      "slug": "subj_q",
+      "title": "Domande soggetto e oggetto, domande con preposizione e con like",
+      "ex": 18,
+      "C": "Who called you? (soggetto) vs Who did you call? (oggetto); What happened?; Which/How many + soggetto; preposizione a fine domanda (Who are you talking to? What is it about?); What's it like? / What does she look like? / What does she like?",
+      "K": "formulare domande sul soggetto senza ausiliare e domande con preposizione finale",
+      "P": "questions1, past_irr",
+      "E": "\"Who did call you?\", \"What did happen?\", \"With who are you talking?\" (corretto ma formale/innaturale), \"How is she?\" per l'aspetto",
+      "id": "A2-M01-L06",
+      "prereq": [
+       "A1-M09-L04",
+       "A1-M08-L03"
+      ]
+     }
+    ],
+    "id": "A2-M01"
+   },
+   {
+    "title": "Present Perfect",
+    "goal": "Collegare passato e presente: esperienze, risultati e durata.",
+    "lessons": [
+     {
+      "slug": "pp_form",
+      "title": "Present Perfect: costruzione e participio passato",
+      "ex": 20,
+      "C": "have/has + participio passato; participi regolari e tabella dei participi irregolari più comuni (gruppi: cut-cut-cut, bring-brought-brought, drink-drank-drunk, write-wrote-written); forme contratte; negativa e interrogativa; short answers",
+      "K": "formare correttamente il Present Perfect di verbi regolari e irregolari",
+      "P": "past_irr, auxiliaries",
+      "E": "\"I have went\", usare be come ausiliare (\"I am gone\", \"She is arrived\") per influenza dell'italiano",
+      "id": "A2-M02-L01",
+      "prereq": [
+       "A1-M08-L03",
+       "A2-M01-L01"
+      ]
+     },
+     {
+      "slug": "pp_exp",
+      "title": "Present Perfect per le esperienze: ever, never, before",
+      "ex": 20,
+      "C": "esperienze nella vita fino ad ora; Have you ever...?; never, before; How many times have you...?; been vs gone (She's been to Paris / She's gone to Paris); passaggio al Past Simple quando si danno dettagli (When did you go?)",
+      "K": "parlare delle proprie esperienze e chiedere di quelle altrui",
+      "P": "pp_form",
+      "E": "\"Did you ever go...?\" in senso di esperienza nella vita (accettabile in AmE, da evitare all'inizio), \"I have been in London last year\"",
+      "id": "A2-M02-L02",
+      "prereq": [
+       "A2-M02-L01"
+      ]
+     },
+     {
+      "slug": "pp_recent",
+      "title": "Present Perfect con just, already, yet, still",
+      "ex": 20,
+      "C": "risultato presente di un'azione passata; just (appena), already (già), yet (negative e domande), still (non ancora: I still haven't...); posizione di ciascun avverbio; Present Perfect per dare notizie; differenze BrE/AmE",
+      "K": "dire che cosa si è già fatto e che cosa non ancora",
+      "P": "pp_exp",
+      "E": "\"I have just finished it yesterday\", \"Have you finished already yet?\", \"yet\" in frasi affermative",
+      "id": "A2-M02-L03",
+      "prereq": [
+       "A2-M02-L02"
+      ]
+     },
+     {
+      "slug": "pp_forsince",
+      "title": "Present Perfect con for e since",
+      "ex": 20,
+      "C": "durata fino ad ora con verbi di stato (I've known her for ten years); for + periodo, since + punto di partenza; How long have you...?; \"da\" italiano + presente → Present Perfect; differenza tra for e during e ago",
+      "K": "dire da quanto tempo dura una situazione",
+      "P": "pp_recent",
+      "E": "\"I live here since 2015\", \"I know him for years\", \"since three years\"",
+      "id": "A2-M02-L04",
+      "prereq": [
+       "A2-M02-L03"
+      ]
+     },
+     {
+      "slug": "ps_vs_pp",
+      "title": "Past Simple vs Present Perfect",
+      "ex": 20,
+      "C": "tempo concluso e specificato vs tempo non concluso o non specificato; espressioni associate (yesterday, ago, last, in 2010 vs ever, never, yet, just, so far, today, this week); prima domanda con Present Perfect e dettagli al Past Simple; passato prossimo italiano non equivale a Present Perfect; This is the first time I've...",
+      "K": "scegliere tra Past Simple e Present Perfect in una conversazione",
+      "P": "pp_forsince",
+      "E": "\"I have seen him yesterday\", \"When have you arrived?\", \"I have finished school in 2010\"",
+      "id": "A2-M02-L05",
+      "prereq": [
+       "A2-M02-L04"
+      ]
+     }
+    ],
+    "id": "A2-M02"
+   },
+   {
+    "title": "Il futuro",
+    "goal": "Parlare di piani, intenzioni, previsioni e decisioni.",
+    "lessons": [
+     {
+      "slug": "going_to",
+      "title": "Be going to",
+      "ex": 20,
+      "C": "am/is/are going to + forma base; intenzioni e piani; previsioni basate su evidenze presenti (Look at the clouds, it's going to rain); negativa e interrogativa; gonna nel parlato",
+      "K": "parlare dei propri programmi e fare previsioni basate su ciò che si vede",
+      "P": "pc",
+      "E": "\"I'm going to Rome\" confuso con \"I'm going to go to Rome\", omettere be (\"I going to\")",
+      "id": "A2-M03-L01",
+      "prereq": [
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "will",
+      "title": "Will e shall: Future Simple",
+      "ex": 20,
+      "C": "will/won't + forma base; decisioni prese sul momento, promesse, offerte, richieste, previsioni basate su opinioni (I think, probably, I'm sure); shall I/we? per offerte e suggerimenti; contrazioni 'll e won't",
+      "K": "fare promesse, offerte e previsioni",
+      "P": "going_to",
+      "E": "\"I will to go\", usare will per piani già decisi, \"Will I open the window?\" per un'offerta",
+      "id": "A2-M03-L02",
+      "prereq": [
+       "A2-M03-L01"
+      ]
+     },
+     {
+      "slug": "pc_future",
+      "title": "Present Continuous e Present Simple con valore futuro",
+      "ex": 18,
+      "C": "Present Continuous per appuntamenti e programmi fissati (I'm meeting Anna tomorrow); Present Simple per orari e calendari (The train leaves at 6); confronto con il presente italiano con valore di futuro",
+      "K": "parlare di appuntamenti, orari di mezzi e programmi della settimana",
+      "P": "will, ps_vs_pc1",
+      "E": "\"I meet my friends tonight\" per un appuntamento, \"The film will start at 8\" (possibile ma meno naturale per orari)",
+      "id": "A2-M03-L03",
+      "prereq": [
+       "A2-M03-L02",
+       "A1-M07-L02"
+      ]
+     },
+     {
+      "slug": "future_compare",
+      "title": "Forme del futuro a confronto: will, going to, Present Continuous",
+      "ex": 20,
+      "C": "tabella comparativa delle forme di futuro; decisione sul momento vs intenzione già presa; previsione con evidenza vs opinione; programma vs intenzione; sfumature e casi in cui più forme sono corrette",
+      "K": "scegliere la forma di futuro più adatta in base all'intenzione comunicativa",
+      "P": "pc_future",
+      "E": "usare will in tutti i casi come equivalente del futuro italiano",
+      "id": "A2-M03-L04",
+      "prereq": [
+       "A2-M03-L03"
+      ]
+     }
+    ],
+    "id": "A2-M03"
+   },
+   {
+    "title": "I verbi modali (A2)",
+    "goal": "Esprimere abilità, obbligo, divieto, consiglio, possibilità e cortesia.",
+    "lessons": [
+     {
+      "slug": "could_able",
+      "title": "Can, could, be able to",
+      "ex": 18,
+      "C": "abilità al presente, al passato e al futuro; could per abilità generale passata; be able to nei tempi in cui can non esiste (will be able to, have been able to); could per richieste e possibilità (introduzione)",
+      "K": "parlare di abilità in tutti i tempi",
+      "P": "can, pp_form",
+      "E": "\"I will can\", \"I have could\", \"I could pass the exam\" per un singolo risultato raggiunto",
+      "id": "A2-M04-L01",
+      "prereq": [
+       "A1-M07-L04",
+       "A2-M02-L01"
+      ]
+     },
+     {
+      "slug": "must_haveto",
+      "title": "Must e have to",
+      "ex": 20,
+      "C": "obbligo; must per obblighi sentiti da chi parla e per regole scritte; have to per obblighi esterni; forma di have to con do (Do you have to...?); had to (passato di entrambi), will have to; have got to (BrE)",
+      "K": "parlare di regole e obblighi al presente, passato e futuro",
+      "P": "could_able, ps_neg_q",
+      "E": "\"I musted\", \"Do you must...?\", \"I must to go\"",
+      "id": "A2-M04-L02",
+      "prereq": [
+       "A2-M04-L01",
+       "A1-M06-L02"
+      ]
+     },
+     {
+      "slug": "mustnt_donthave",
+      "title": "Mustn't vs don't have to (e needn't)",
+      "ex": 20,
+      "C": "mustn't = divieto; don't have to / don't need to / needn't = mancanza di obbligo; la trappola di \"non devi\" in italiano, che può significare entrambe le cose; tabella di scelta",
+      "K": "distinguere correttamente divieto e assenza di obbligo",
+      "P": "must_haveto",
+      "E": "\"You mustn't come if you don't want\" per indicare assenza di obbligo",
+      "id": "A2-M04-L03",
+      "prereq": [
+       "A2-M04-L02"
+      ]
+     },
+     {
+      "slug": "should",
+      "title": "Should e ought to: consigli",
+      "ex": 18,
+      "C": "should/shouldn't + forma base per consigli e opinioni; I think you should / I don't think you should; ought to (meno frequente); Should I...? per chiedere consiglio; should per aspettative (introduzione)",
+      "K": "chiedere e dare consigli",
+      "P": "must_haveto",
+      "E": "\"You should to go\", \"I think you shouldn't\" invece di \"I don't think you should\" (preferito)",
+      "id": "A2-M04-L04",
+      "prereq": [
+       "A2-M04-L02"
+      ]
+     },
+     {
+      "slug": "may_might",
+      "title": "May e might: possibilità",
+      "ex": 18,
+      "C": "may/might + forma base per possibilità presenti e future; may not/might not; may per permesso formale (May I...?); might vs will vs may; maybe (avverbio) vs may be (verbo)",
+      "K": "esprimere gradi di possibilità sul futuro",
+      "P": "will",
+      "E": "\"Maybe I might\", \"It may rain\" confuso con certezza, \"I might to go\", \"may be\" scritto come maybe",
+      "id": "A2-M04-L05",
+      "prereq": [
+       "A2-M03-L02"
+      ]
+     },
+     {
+      "slug": "requests",
+      "title": "Richieste, offerte, permessi e suggerimenti",
+      "ex": 18,
+      "C": "Can/Could/May I...?; Can/Could/Would you...?; Would you like...? vs Do you like...?; Shall I/we...?; Let's, Why don't we...?, How about + -ing?; Do you mind if I...? (introduzione); risposte cortesi",
+      "K": "chiedere, offrire e proporre in modo cortese e appropriato al contesto",
+      "P": "should, may_might, like_ing",
+      "E": "richieste troppo dirette (\"Give me a coffee\"), \"Do you like a coffee?\" per offrire, \"How about go?\"",
+      "id": "A2-M04-L06",
+      "prereq": [
+       "A2-M04-L04",
+       "A2-M04-L05",
+       "A1-M06-L05"
+      ]
+     }
+    ],
+    "id": "A2-M04"
+   },
+   {
+    "title": "Aggettivi, avverbi e confronti",
+    "goal": "Confrontare persone, cose e azioni e descrivere il modo.",
+    "lessons": [
+     {
+      "slug": "comparatives",
+      "title": "Comparativi di maggioranza",
+      "ex": 20,
+      "C": "-er per aggettivi corti, more per aggettivi lunghi; aggettivi in -y (happier); raddoppio della consonante (bigger); irregolari (good-better, bad-worse, far-further/farther); than; much/a lot/a bit/slightly + comparativo; than me (informale) vs than I am",
+      "K": "confrontare due persone, luoghi o oggetti",
+      "P": "adj",
+      "E": "\"more big\", \"more better\", \"than\" tradotto con \"of\" (\"bigger of\"), \"more easy\"",
+      "id": "A2-M05-L01",
+      "prereq": [
+       "A1-M05-L01"
+      ]
+     },
+     {
+      "slug": "superlatives",
+      "title": "Superlativi",
+      "ex": 20,
+      "C": "the -est e the most; irregolari (the best, the worst, the furthest); in + luogo/gruppo, of + periodo/numero (the tallest in the class, the best day of my life); superlativo + Present Perfect (the best film I've ever seen); one of the + superlativo + plurale",
+      "K": "indicare il massimo grado all'interno di un gruppo",
+      "P": "comparatives, pp_exp",
+      "E": "\"the most tall\", \"the best of the world\", \"one of the best film\"",
+      "id": "A2-M05-L02",
+      "prereq": [
+       "A2-M05-L01",
+       "A2-M02-L02"
+      ]
+     },
+     {
+      "slug": "asas",
+      "title": "Comparativi di uguaglianza e minoranza",
+      "ex": 18,
+      "C": "as + aggettivo/avverbio + as; not as/so... as; less... than (e perché spesso si preferisce not as... as); the same as, similar to, different from/to; as much/many as",
+      "K": "esprimere uguaglianza, differenza e somiglianza",
+      "P": "comparatives",
+      "E": "\"as big than\", \"the same of\", \"different of\", \"less bigger\"",
+      "id": "A2-M05-L03",
+      "prereq": [
+       "A2-M05-L01"
+      ]
+     },
+     {
+      "slug": "adv_manner",
+      "title": "Avverbi di modo",
+      "ex": 18,
+      "C": "formazione con -ly e regole ortografiche (happily, gently, fully, terribly); avverbi irregolari (well, fast, hard, late, early); aggettivo vs avverbio dopo verbi d'azione (He drives carefully) e dopo verbi di percezione (It smells good); posizione degli avverbi di modo",
+      "K": "descrivere come si svolge un'azione scegliendo tra aggettivo e avverbio",
+      "P": "adj, ps_aff",
+      "E": "\"He speaks English very good\", \"She drives careful\", \"He plays good\", \"hardly\" per \"duramente\"",
+      "id": "A2-M05-L04",
+      "prereq": [
+       "A1-M05-L01",
+       "A1-M06-L01"
+      ]
+     },
+     {
+      "slug": "too_enough",
+      "title": "Too, enough e very",
+      "ex": 18,
+      "C": "too + aggettivo/avverbio; aggettivo + enough; enough + nome; too much/too many; too/enough + to + infinito (too cold to swim) e for + persona; very vs too",
+      "K": "esprimere eccesso e sufficienza",
+      "P": "comparatives, countable1",
+      "E": "\"enough big\", \"too much big\", usare too per \"molto\" (\"It's too beautiful!\")",
+      "id": "A2-M05-L05",
+      "prereq": [
+       "A2-M05-L01",
+       "A1-M03-L04"
+      ]
+     },
+     {
+      "slug": "ed_ing",
+      "title": "Aggettivi in -ed e in -ing",
+      "ex": 15,
+      "C": "-ed = come ci si sente (bored, interested, tired, excited, confused); -ing = che cosa provoca la sensazione (boring, interesting, tiring); coppie comuni; errori di significato",
+      "K": "descrivere sensazioni e ciò che le provoca senza ambiguità",
+      "P": "adj",
+      "E": "\"I'm boring\" (sono noioso) per \"mi annoio\", \"I'm interesting in\"",
+      "id": "A2-M05-L06",
+      "prereq": [
+       "A1-M05-L01"
+      ]
+     }
+    ],
+    "id": "A2-M05"
+   },
+   {
+    "title": "Quantificatori e pronomi",
+    "goal": "Esprimere quantità e usare pronomi indefiniti, riflessivi e reciproci.",
+    "lessons": [
+     {
+      "slug": "quant_a2",
+      "title": "Some, any, no, none",
+      "ex": 20,
+      "C": "some nelle offerte e richieste (Would you like some...?); any nelle negative e domande e con il significato di \"qualsiasi\"; no + nome = not any; none (of); verbo dopo none; there's no vs there isn't a",
+      "K": "esprimere presenza e assenza di quantità in modo idiomatico",
+      "P": "someany1",
+      "E": "\"I haven't no money\", \"None of them don't\", \"Have you some...?\" nel parlato moderno",
+      "id": "A2-M06-L01",
+      "prereq": [
+       "A1-M05-L03"
+      ]
+     },
+     {
+      "slug": "muchmany",
+      "title": "Much, many, a lot of, lots of, plenty of",
+      "ex": 18,
+      "C": "much con incontabili, many con plurali; much/many soprattutto in negative e domande; a lot of / lots of nelle affermative; plenty of; too much/too many; so much/so many; much come avverbio (I don't like it much)",
+      "K": "esprimere grandi e piccole quantità con registro naturale",
+      "P": "quant_a2",
+      "E": "\"I have much money\" (corretto ma innaturale), \"much people\", \"a lot of informations\"",
+      "id": "A2-M06-L02",
+      "prereq": [
+       "A2-M06-L01"
+      ]
+     },
+     {
+      "slug": "fewlittle",
+      "title": "Few, a few, little, a little",
+      "ex": 18,
+      "C": "a few (plurali) / a little (incontabili) = una certa quantità; few / little = poco, quasi niente (valore negativo); quite a few; very few/very little; only a few; differenza di significato e non solo di quantità",
+      "K": "distinguere l'idea di \"alcuni\" da quella di \"pochi\" con nomi numerabili e non",
+      "P": "muchmany",
+      "E": "\"a few money\", confondere few e a few cambiando il significato della frase",
+      "id": "A2-M06-L03",
+      "prereq": [
+       "A2-M06-L02"
+      ]
+     },
+     {
+      "slug": "indefpron",
+      "title": "Pronomi indefiniti: some-, any-, no-, every-",
+      "ex": 20,
+      "C": "somebody/someone, something, somewhere; anybody, anything, anywhere; nobody, nothing, nowhere; everybody, everything, everywhere; verbo al singolare (Everybody is); they/their riferito a everybody/somebody; divieto di doppia negazione; else (someone else)",
+      "K": "usare i pronomi indefiniti in affermative, negative e domande",
+      "P": "quant_a2",
+      "E": "\"I don't know nothing\", \"Everybody are\", \"Nobody didn't come\"",
+      "id": "A2-M06-L04",
+      "prereq": [
+       "A2-M06-L01"
+      ]
+     },
+     {
+      "slug": "reflexive",
+      "title": "Pronomi riflessivi e reciproci",
+      "ex": 18,
+      "C": "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves; uso enfatico (I did it myself); by myself = da solo; enjoy yourself, help yourself; verbi riflessivi in italiano ma non in inglese (get up, wash, relax, feel, meet, remember, worry); each other / one another",
+      "K": "usare i riflessivi solo dove l'inglese li richiede; esprimere reciprocità",
+      "P": "objpron",
+      "E": "\"I wake myself up\", \"I relax myself\", \"They love themselves\" per \"si amano (l'un l'altro)\"",
+      "id": "A2-M06-L05",
+      "prereq": [
+       "A1-M04-L01"
+      ]
+     },
+     {
+      "slug": "one_ones",
+      "title": "Pronomi di sostituzione: one e ones",
+      "ex": 15,
+      "C": "one/ones per evitare la ripetizione di un nome numerabile (the red one, these ones); which one?; one non si usa con incontabili; the one(s) that...; omissione dopo i possessivi e i dimostrativi",
+      "K": "evitare ripetizioni nel parlato quotidiano",
+      "P": "demonstr, adj",
+      "E": "\"I prefer the red\" senza one, \"I'd like some white wine, not the red one\" ok vs \"a red one\" con incontabili",
+      "id": "A2-M06-L06",
+      "prereq": [
+       "A1-M03-L05",
+       "A1-M05-L01"
+      ]
+     }
+    ],
+    "id": "A2-M06"
+   },
+   {
+    "title": "Costruzioni verbali di base",
+    "goal": "Combinare verbi tra loro e con oggetti, preposizioni e particelle.",
+    "lessons": [
+     {
+      "slug": "ger_inf1",
+      "title": "Verbo + -ing o verbo + to (base)",
+      "ex": 20,
+      "C": "verbi + to infinito (want, hope, decide, plan, need, learn, would like, promise, agree); verbi + -ing (enjoy, finish, mind, stop, keep, practise, avoid, suggest, like); want + oggetto + to (I want you to come); differenza con il \"che\" + congiuntivo italiano",
+      "K": "usare la forma verbale corretta dopo i verbi più frequenti",
+      "P": "like_ing, pc",
+      "E": "\"I want that you come\", \"I enjoy to swim\", \"I decided going\"",
+      "id": "A2-M07-L01",
+      "prereq": [
+       "A1-M06-L05",
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "purpose_inf",
+      "title": "Infinito di scopo",
+      "ex": 15,
+      "C": "to + infinito per esprimere lo scopo (I went out to buy bread); in order to; for + nome (I went out for bread); errore \"for + infinito\"; so that (anticipazione)",
+      "K": "spiegare perché si fa qualcosa",
+      "P": "ger_inf1",
+      "E": "\"I went to the shop for buy milk\", \"for to buy\"",
+      "id": "A2-M07-L02",
+      "prereq": [
+       "A2-M07-L01"
+      ]
+     },
+     {
+      "slug": "verb_two_obj",
+      "title": "Verbi con due oggetti; say vs tell",
+      "ex": 18,
+      "C": "give, send, show, bring, lend, offer, buy + persona + cosa / cosa + to/for + persona; posizione dei pronomi (give it to him, non \"give him it\" in BrE formale); say something (to someone) vs tell someone something; explain something to someone",
+      "K": "costruire frasi con oggetto diretto e indiretto nell'ordine giusto",
+      "P": "objpron, past_irr",
+      "E": "\"Explain me\", \"She said me\", \"Tell to me\", \"Give to me the book\"",
+      "id": "A2-M07-L03",
+      "prereq": [
+       "A1-M04-L01",
+       "A1-M08-L03"
+      ]
+     },
+     {
+      "slug": "phrasal1",
+      "title": "Phrasal verbs: introduzione",
+      "ex": 18,
+      "C": "che cos'è un phrasal verb; phrasal verbs intransitivi comuni (get up, sit down, go out, come back, wake up, grow up); transitivi (turn on/off, put on, take off, pick up, look for); posizione del pronome con i separabili (turn it on, non \"turn on it\")",
+      "K": "usare i phrasal verbs più frequenti della vita quotidiana",
+      "P": "objpron, ps_neg_q",
+      "E": "\"turn on it\", tradurre parola per parola (\"get up\" = \"alzarsi\" senza capire la particella)",
+      "id": "A2-M07-L04",
+      "prereq": [
+       "A1-M04-L01",
+       "A1-M06-L02"
+      ]
+     },
+     {
+      "slug": "make_do",
+      "title": "Make, do, have, take: espressioni grammaticali fisse",
+      "ex": 15,
+      "C": "make (decisioni, errori, rumore, soldi, progressi, la spesa no: do the shopping); do (lavoro, compiti, sport, favori, faccende); have e take (have a look/take a look, take a photo, take a shower AmE/have a shower BrE); fare + infinito italiano (anticipazione della forma causativa)",
+      "K": "scegliere il verbo corretto nelle espressioni con \"fare\" più frequenti",
+      "P": "do_have",
+      "E": "\"make a photo\", \"make a question\", \"do a mistake\", \"make sport\"",
+      "id": "A2-M07-L05",
+      "prereq": [
+       "A1-M06-L03"
+      ]
+     }
+    ],
+    "id": "A2-M07"
+   },
+   {
+    "title": "Frasi complesse di base",
+    "goal": "Costruire frasi con subordinate di tempo, condizione, relativa e passiva semplice.",
+    "lessons": [
+     {
+      "slug": "conj2",
+      "title": "Connettivi temporali e logici di base",
+      "ex": 18,
+      "C": "when, while, before, after, as soon as, until; first, then, next, after that, finally per le sequenze narrative; because vs because of (introduzione); although (introduzione); so vs such (anticipazione)",
+      "K": "organizzare un racconto o un'email in sequenza logica",
+      "P": "conj1, ps_vs_pastc",
+      "E": "\"after\" usato come avverbio a inizio frase (\"After, I went home\") invece di \"afterwards/then\"",
+      "id": "A2-M08-L01",
+      "prereq": [
+       "A1-M09-L03",
+       "A2-M01-L04"
+      ]
+     },
+     {
+      "slug": "time_clauses",
+      "title": "Subordinate temporali con significato futuro",
+      "ex": 18,
+      "C": "when, as soon as, before, after, until, once + Present Simple (o Present Perfect) per riferirsi al futuro (I'll call you when I arrive; I'll leave after I've finished); confronto con il futuro italiano (quando arriverò)",
+      "K": "parlare di azioni future collegate da relazioni temporali",
+      "P": "will, conj2, pp_recent",
+      "E": "\"When I will arrive, I'll call you\", \"until I will finish\"",
+      "id": "A2-M08-L02",
+      "prereq": [
+       "A2-M03-L02",
+       "A2-M08-L01",
+       "A2-M02-L03"
+      ]
+     },
+     {
+      "slug": "cond01",
+      "title": "Periodo ipotetico di tipo zero e di primo tipo",
+      "ex": 20,
+      "C": "zero conditional (if/when + presente, presente) per verità generali; first conditional (if + presente, will/can/may/imperativo) per possibilità reali; virgola; unless (introduzione); if vs when",
+      "K": "parlare di conseguenze certe e probabili",
+      "P": "time_clauses",
+      "E": "\"If it will rain, I'll stay home\", \"If I will see him\"",
+      "id": "A2-M08-L03",
+      "prereq": [
+       "A2-M08-L02"
+      ]
+     },
+     {
+      "slug": "relative1",
+      "title": "Frasi relative (introduzione)",
+      "ex": 20,
+      "C": "who per persone, which per cose, that per entrambi; where per luoghi; frasi relative che identificano (the woman who lives next door); ordine delle parole nella relativa; niente pronome ripetuto (\"the book that I read it\")",
+      "K": "definire persone, cose e luoghi con una frase relativa",
+      "P": "conj2, subj_q",
+      "E": "\"The man which\", \"the book that I bought it\", \"the city where I live in\"",
+      "id": "A2-M08-L04",
+      "prereq": [
+       "A2-M08-L01",
+       "A2-M01-L06"
+      ]
+     },
+     {
+      "slug": "passive1",
+      "title": "Forma passiva (introduzione): Present e Past Simple",
+      "ex": 18,
+      "C": "is/are + participio, was/were + participio; quando si usa (chi compie l'azione è sconosciuto o poco importante: It's made in Italy; The bridge was built in 1900); by + agente; confronto con il \"si\" impersonale italiano",
+      "K": "descrivere processi e fatti storici con il passivo semplice",
+      "P": "pp_form",
+      "E": "\"It was build\", \"Was made in Italy\" senza soggetto, tradurre \"si vende\" con \"sells itself\"",
+      "id": "A2-M08-L05",
+      "prereq": [
+       "A2-M02-L01"
+      ]
+     }
+    ],
+    "id": "A2-M08"
+   },
+   {
+    "title": "Articoli, nomi, preposizioni e avverbi (A2)",
+    "goal": "Raffinare l'uso di articoli, preposizioni e ordine delle parole.",
+    "lessons": [
+     {
+      "slug": "noun_types",
+      "title": "Tipologie di sostantivi e maiuscole",
+      "ex": 15,
+      "C": "nomi comuni e propri; concreti e astratti; nomi collettivi (family, team, police); maiuscole in inglese (giorni, mesi, nazionalità, lingue, titoli) vs minuscole in italiano; nomi composti (introduzione)",
+      "K": "classificare i nomi e usare correttamente le maiuscole",
+      "P": "countable1, plurals",
+      "E": "\"monday\", \"english\", \"italian\" minuscolo; \"the police is\"",
+      "id": "A2-M09-L01",
+      "prereq": [
+       "A1-M03-L04",
+       "A1-M03-L02"
+      ]
+     },
+     {
+      "slug": "articles_a2",
+      "title": "Articoli: usi specifici",
+      "ex": 20,
+      "C": "the con nomi geografici (fiumi, mari, catene montuose, Paesi plurali o con Republic/Kingdom: the USA, the UK) vs zero (Paesi, città, laghi, monti singoli); zero con istituzioni (go to school/bed/hospital/church/prison) vs the; the + strumenti musicali; zero con pasti, mezzi (by car), lavoro e casa (at home, go home); the same, the first, the only",
+      "K": "applicare le regole degli articoli a luoghi, istituzioni e abitudini",
+      "P": "art_def",
+      "E": "\"the Italy\", \"I go to the bed\", \"I play piano\" (BrE: the piano), \"by the car\"",
+      "id": "A2-M09-L02",
+      "prereq": [
+       "A1-M03-L03"
+      ]
+     },
+     {
+      "slug": "prep_movement",
+      "title": "Preposizioni di movimento",
+      "ex": 18,
+      "C": "to, into, out of, onto, off, across, through, along, up, down, past, over, under, around, towards; go to vs go home/there (niente to); arrive in (città/Paese) / arrive at (luogo specifico); get in/out of (auto), get on/off (bus, treno)",
+      "K": "descrivere percorsi e dare indicazioni dettagliate",
+      "P": "prep_place1, imperative",
+      "E": "\"arrive to\", \"go to home\", \"enter in the room\"",
+      "id": "A2-M09-L03",
+      "prereq": [
+       "A1-M09-L02",
+       "A1-M07-L03"
+      ]
+     },
+     {
+      "slug": "prep_time2",
+      "title": "Preposizioni di tempo: for, since, during, from, until, by",
+      "ex": 20,
+      "C": "for (durata) vs during (quando); since (punto di partenza); from... to/until; until (fino a, continuità) vs by (entro, scadenza); before/after; ago (dopo l'espressione di tempo); in (tra: in two days)",
+      "K": "esprimere durata, periodo e scadenza con precisione",
+      "P": "prep_time1, pp_forsince",
+      "E": "\"during two hours\", \"until Friday\" per \"entro venerdì\", \"between two days\" per \"tra due giorni\"",
+      "id": "A2-M09-L04",
+      "prereq": [
+       "A1-M09-L01",
+       "A2-M02-L04"
+      ]
+     },
+     {
+      "slug": "adv_order",
+      "title": "Avverbi di tempo e luogo e ordine nella frase",
+      "ex": 18,
+      "C": "avverbi di tempo (now, then, soon, later, today, recently) e di luogo (here, there, everywhere, abroad); ordine modo-luogo-tempo (She sang beautifully in the concert last night); nessun avverbio tra verbo e oggetto; posizione iniziale per enfasi",
+      "K": "collocare più complementi avverbiali nell'ordine naturale",
+      "P": "adv_manner, freq",
+      "E": "\"I like very much pizza\", \"I speak well English\", \"I go every day to school\" (ordine marcato)",
+      "id": "A2-M09-L05",
+      "prereq": [
+       "A2-M05-L04",
+       "A1-M06-L04"
+      ]
+     },
+     {
+      "slug": "so_neither",
+      "title": "Reazioni brevi: so do I, neither do I, too, either",
+      "ex": 15,
+      "C": "So am I / So do I / So did I; Neither/Nor am I...; I do / I don't per esprimere disaccordo; too e either a fine frase; also; I think so / I hope not / I don't think so; uso dell'ausiliare corretto",
+      "K": "reagire a ciò che dice un interlocutore esprimendo accordo e disaccordo",
+      "P": "auxiliaries",
+      "E": "\"Me too\" in risposta a una negativa (Me neither), \"Also me\", \"I think yes\", \"I hope no\"",
+      "id": "A2-M09-L06",
+      "prereq": [
+       "A2-M01-L01"
+      ]
+     }
+    ],
+    "id": "A2-M09"
+   }
+  ]
+ },
+ {
+  "code": "B1",
+  "name": "Intermediate",
+  "desc": "Padroneggiare l'intero sistema dei tempi, condizionali, passivo, discorso indiretto, relative e costruzioni verbali per comunicare con autonomia.",
+  "modules": [
+   {
+    "title": "Il presente e il Present Perfect: approfondimento",
+    "goal": "Usare con precisione aspetto continuo e perfetto al presente.",
+    "lessons": [
+     {
+      "slug": "stative2",
+      "title": "Verbi di stato con doppio significato e usi speciali del continuous",
+      "ex": 20,
+      "C": "think, have, see, taste, smell, feel, look, appear, weigh, be (He's being silly) con significato di stato e di azione; always + Present Continuous per abitudini irritanti; Present Continuous per cambiamenti in atto (It's getting colder)",
+      "K": "scegliere tra forma semplice e continua in base al significato del verbo",
+      "P": "stative1, ps_vs_pc1",
+      "E": "\"I'm thinking you're right\", \"I have a shower\" vs \"I'm having a shower\" confusi",
+      "id": "B1-M01-L01",
+      "prereq": [
+       "A2-M01-L02",
+       "A1-M07-L02"
+      ]
+     },
+     {
+      "slug": "ppc",
+      "title": "Present Perfect Continuous",
+      "ex": 20,
+      "C": "have/has been + -ing; durata di un'attività fino ad ora (I've been waiting for an hour); attività recente con risultati visibili (You're out of breath. Have you been running?); How long have you been...?; for e since",
+      "K": "parlare di attività in corso da un certo tempo e dei loro effetti",
+      "P": "pp_forsince, pc",
+      "E": "\"I am waiting since an hour\", \"I'm working here for two years\"",
+      "id": "B1-M01-L02",
+      "prereq": [
+       "A2-M02-L04",
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "pp_vs_ppc",
+      "title": "Present Perfect vs Present Perfect Continuous",
+      "ex": 20,
+      "C": "risultato/completamento vs attività/durata (I've read the book / I've been reading the book); How many/How much vs How long; verbi di stato solo al Present Perfect; casi in cui entrambi sono possibili (live, work) e differenza di sfumatura (permanente/temporaneo)",
+      "K": "scegliere la forma che esprime risultato o durata",
+      "P": "ppc",
+      "E": "\"I've been knowing her for years\", \"I've been writing three emails\"",
+      "id": "B1-M01-L03",
+      "prereq": [
+       "B1-M01-L02"
+      ]
+     },
+     {
+      "slug": "first_time",
+      "title": "Esprimere il \"da quanto tempo\" e \"è la prima volta che\"",
+      "ex": 18,
+      "C": "It's the first/second time + Present Perfect; It was the first time + Past Perfect (anticipazione); How long is it since...? / It's two years since...; I haven't seen him for ages; ultimo/ultima volta (The last time I saw him was...); quadro completo della resa di \"da\" italiano nei vari tempi",
+      "K": "tradurre correttamente le strutture italiane con \"da\" e \"è la prima volta che\"",
+      "P": "pp_vs_ppc, ps_vs_pp",
+      "E": "\"It's the first time I come here\", \"Since how long...?\", \"From when do you live here?\"",
+      "id": "B1-M01-L04",
+      "prereq": [
+       "B1-M01-L03",
+       "A2-M02-L05"
+      ]
+     }
+    ],
+    "id": "B1-M01"
+   },
+   {
+    "title": "Narrare al passato",
+    "goal": "Raccontare storie complesse combinando i tempi del passato.",
+    "lessons": [
+     {
+      "slug": "past_perf",
+      "title": "Past Perfect",
+      "ex": 20,
+      "C": "had + participio; azione anteriore a un'altra azione passata; by the time, already, just, never... before, after, before, when; negativa e interrogativa; Past Perfect con verbi di pensiero (I realised I had forgotten)",
+      "K": "esprimere l'anteriorità di un evento in un racconto",
+      "P": "ps_vs_pp, ps_vs_pastc",
+      "E": "usare il Past Perfect come equivalente automatico del trapassato prossimo anche quando la sequenza è chiara",
+      "id": "B1-M02-L01",
+      "prereq": [
+       "A2-M02-L05",
+       "A2-M01-L04"
+      ]
+     },
+     {
+      "slug": "past_perf_vs_ps",
+      "title": "Past Perfect vs Past Simple",
+      "ex": 20,
+      "C": "sequenze cronologiche con Past Simple vs anteriorità con Past Perfect; when con i due tempi e cambio di significato (When I arrived, she left / had left); after e before che rendono facoltativo il Past Perfect",
+      "K": "scegliere tra i due tempi per rendere chiara la cronologia",
+      "P": "past_perf",
+      "E": "abusare del Past Perfect per eventi lontani nel tempo ma in sequenza",
+      "id": "B1-M02-L02",
+      "prereq": [
+       "B1-M02-L01"
+      ]
+     },
+     {
+      "slug": "past_perf_cont",
+      "title": "Past Perfect Continuous",
+      "ex": 20,
+      "C": "had been + -ing; durata di un'attività fino a un momento del passato (I had been waiting for two hours when she arrived); attività con effetti visibili nel passato; confronto con Past Perfect e Past Continuous",
+      "K": "esprimere la durata di attività precedenti a un momento passato",
+      "P": "past_perf, ppc",
+      "E": "\"I was waiting since two hours when...\"",
+      "id": "B1-M02-L03",
+      "prereq": [
+       "B1-M02-L01",
+       "B1-M01-L02"
+      ]
+     },
+     {
+      "slug": "narrative",
+      "title": "Tempi narrativi: riepilogo e scrittura di un racconto",
+      "ex": 20,
+      "C": "combinazione di Past Simple, Past Continuous, Past Perfect, Past Perfect Continuous e used to; sfondo, azioni principali, retrospezioni; connettivi narrativi (suddenly, eventually, at first, in the end, meanwhile)",
+      "K": "scrivere e raccontare oralmente una storia ben strutturata nel passato",
+      "P": "past_perf_cont, used_to",
+      "E": "usare l'imperfetto italiano come guida per la scelta tra Past Simple e Past Continuous; \"eventually\" per \"eventualmente\"",
+      "id": "B1-M02-L04",
+      "prereq": [
+       "B1-M02-L03",
+       "A2-M01-L05"
+      ]
+     },
+     {
+      "slug": "would_past",
+      "title": "Would e used to per le abitudini passate",
+      "ex": 18,
+      "C": "would + forma base per azioni abituali nel passato (solo azioni, non stati); used to per azioni e stati; differenze di registro e stile narrativo; would vs used to vs Past Simple",
+      "K": "rievocare abitudini passate con varietà di strutture",
+      "P": "used_to, narrative",
+      "E": "\"I would live in Rome\" (stato), usare would per azioni singole",
+      "id": "B1-M02-L05",
+      "prereq": [
+       "A2-M01-L05",
+       "B1-M02-L04"
+      ]
+     },
+     {
+      "slug": "be_used_to",
+      "title": "Used to vs be used to vs get used to",
+      "ex": 20,
+      "C": "used to + forma base (abitudine passata); be used to + -ing/nome (essere abituato); get used to + -ing/nome (abituarsi); tutti i tempi di be/get used to (I'm getting used to, I'll never get used to)",
+      "K": "distinguere le tre strutture e usarle nei vari tempi",
+      "P": "would_past, ger_inf1",
+      "E": "\"I'm used to wake up early\", \"I used to living\", \"I'm not used to it\" confuso con il passato",
+      "id": "B1-M02-L06",
+      "prereq": [
+       "B1-M02-L05",
+       "A2-M07-L01"
+      ]
+     }
+    ],
+    "id": "B1-M02"
+   },
+   {
+    "title": "Il futuro: approfondimento",
+    "goal": "Usare tutte le forme di futuro, comprese quelle continue e perfette.",
+    "lessons": [
+     {
+      "slug": "fut_cont",
+      "title": "Future Continuous",
+      "ex": 20,
+      "C": "will be + -ing; azione in corso in un momento futuro (This time tomorrow I'll be flying); azioni future che accadranno nel corso normale degli eventi; domande cortesi sui programmi (Will you be using the car tonight?)",
+      "K": "descrivere che cosa si starà facendo in un momento futuro",
+      "P": "future_compare, pc",
+      "E": "tradurre \"starò facendo\" sempre con going to",
+      "id": "B1-M03-L01",
+      "prereq": [
+       "A2-M03-L04",
+       "A1-M07-L01"
+      ]
+     },
+     {
+      "slug": "fut_perf",
+      "title": "Future Perfect",
+      "ex": 20,
+      "C": "will have + participio; azione completata prima di un momento futuro (By 2030 I will have finished); by, by the time, before; negativa e interrogativa; Future Perfect per deduzioni (anticipazione)",
+      "K": "esprimere azioni che saranno concluse entro una scadenza futura",
+      "P": "fut_cont, pp_form",
+      "E": "\"Until Friday I will have finished\" (by Friday)",
+      "id": "B1-M03-L02",
+      "prereq": [
+       "B1-M03-L01",
+       "A2-M02-L01"
+      ]
+     },
+     {
+      "slug": "future_review",
+      "title": "Le forme del futuro: quadro completo",
+      "ex": 20,
+      "C": "will, going to, Present Continuous, Present Simple, Future Continuous, Future Perfect, be about to, be due to; criteri di scelta: certezza, intenzione, programma, orario, imminenza, completamento; esercizi di scelta in contesto",
+      "K": "scegliere consapevolmente tra tutte le forme di futuro",
+      "P": "fut_perf",
+      "E": "usare will come traduzione automatica del futuro italiano",
+      "id": "B1-M03-L03",
+      "prereq": [
+       "B1-M03-L02"
+      ]
+     }
+    ],
+    "id": "B1-M03"
+   },
+   {
+    "title": "I modali (B1)",
+    "goal": "Esprimere deduzione, necessità, consiglio, permesso e preferenza.",
+    "lessons": [
+     {
+      "slug": "deduction1",
+      "title": "Modali di deduzione al presente",
+      "ex": 20,
+      "C": "must (certezza positiva), can't (certezza negativa), might/may/could (possibilità); must be + -ing; perché non si usa mustn't per la deduzione negativa; confronto con \"dovere\" italiano in senso deduttivo (deve essere stanco)",
+      "K": "fare ipotesi e deduzioni logiche sul presente",
+      "P": "may_might, must_haveto",
+      "E": "\"He mustn't be at home\" per \"non può essere a casa\", \"He can be at home\" per possibilità specifica",
+      "id": "B1-M04-L01",
+      "prereq": [
+       "A2-M04-L05",
+       "A2-M04-L02"
+      ]
+     },
+     {
+      "slug": "modal_perf1",
+      "title": "Modali al passato (introduzione): should have, could have, must have",
+      "ex": 20,
+      "C": "modal + have + participio; must have / can't have / might have per deduzioni sul passato; should have / shouldn't have per rimpianti e critiche; could have per possibilità non realizzate; pronuncia ridotta (should've)",
+      "K": "fare deduzioni sul passato ed esprimere rimpianti",
+      "P": "deduction1, pp_form",
+      "E": "\"He must be gone\" per \"deve essere andato\", \"I should have went\", \"should of\"",
+      "id": "B1-M04-L02",
+      "prereq": [
+       "B1-M04-L01",
+       "A2-M02-L01"
+      ]
+     },
+     {
+      "slug": "need",
+      "title": "Need: verbo lessicale e modale",
+      "ex": 18,
+      "C": "need to (verbo regolare) vs need (modale in negative e domande: You needn't worry); don't need to / needn't; didn't need to; need + -ing (The car needs washing, introduzione); there's no need to",
+      "K": "esprimere necessità e mancanza di necessità",
+      "P": "mustnt_donthave",
+      "E": "\"You don't need worry\", \"I need that you help me\"",
+      "id": "B1-M04-L03",
+      "prereq": [
+       "A2-M04-L03"
+      ]
+     },
+     {
+      "slug": "should_adv",
+      "title": "Should, ought to, had better, be supposed to",
+      "ex": 18,
+      "C": "should vs ought to; had better ('d better) + forma base per avvertimenti forti e conseguenze; had better not; be supposed to (aspettativa, regola, intenzione non realizzata); was supposed to",
+      "K": "dare consigli e avvertimenti di diversa intensità; parlare di aspettative",
+      "P": "should",
+      "E": "\"You had better to go\", \"You'd better don't\", \"It's supposed\" senza to",
+      "id": "B1-M04-L04",
+      "prereq": [
+       "A2-M04-L04"
+      ]
+     },
+     {
+      "slug": "permission",
+      "title": "Possibilità, abilità e permesso al passato",
+      "ex": 18,
+      "C": "could vs was able to / managed to per singoli risultati raggiunti; couldn't per abilità mancata; was allowed to vs could per permesso passato; be allowed to in tutti i tempi; can't/couldn't vs wasn't able to",
+      "K": "parlare di risultati raggiunti e di permessi nel passato",
+      "P": "could_able, modal_perf1",
+      "E": "\"I could finish the marathon\" per un singolo risultato, \"I was let to\"",
+      "id": "B1-M04-L05",
+      "prereq": [
+       "A2-M04-L01",
+       "B1-M04-L02"
+      ]
+     },
+     {
+      "slug": "would_prefer",
+      "title": "Would, would like, would prefer, would rather",
+      "ex": 18,
+      "C": "would per situazioni immaginarie e cortesia; would like vs like; prefer + -ing/to + infinito; would prefer to... rather than; would rather + forma base (I'd rather stay) e would rather... than; would rather + soggetto + past (anticipazione)",
+      "K": "esprimere preferenze generali e specifiche",
+      "P": "requests, cond01",
+      "E": "\"I'd rather to stay\", \"I prefer stay\", \"I'd rather staying\"",
+      "id": "B1-M04-L06",
+      "prereq": [
+       "A2-M04-L06",
+       "A2-M08-L03"
+      ]
+     }
+    ],
+    "id": "B1-M04"
+   },
+   {
+    "title": "Condizionali e desideri",
+    "goal": "Esprimere ipotesi reali e irreali, rimpianti e desideri.",
+    "lessons": [
+     {
+      "slug": "cond2",
+      "title": "Second Conditional",
+      "ex": 20,
+      "C": "if + Past Simple, would/could/might + forma base; situazioni immaginarie o improbabili nel presente o futuro; If I were you; were per tutte le persone (registro formale); first vs second conditional; confronto con congiuntivo imperfetto + condizionale italiano",
+      "K": "parlare di situazioni ipotetiche e dare consigli con If I were you",
+      "P": "cond01, would_prefer",
+      "E": "\"If I would have money, I would buy\", \"If I had money, I will buy\"",
+      "id": "B1-M05-L01",
+      "prereq": [
+       "A2-M08-L03",
+       "B1-M04-L06"
+      ]
+     },
+     {
+      "slug": "cond3",
+      "title": "Third Conditional",
+      "ex": 20,
+      "C": "if + Past Perfect, would/could/might have + participio; ipotesi irreali sul passato e rimpianti; forme contratte ('d = had/would); confronto con congiuntivo trapassato + condizionale passato italiano",
+      "K": "parlare di come sarebbero potute andare le cose nel passato",
+      "P": "cond2, past_perf, modal_perf1",
+      "E": "\"If I would have known\", \"If I knew, I would have come\" per il passato",
+      "id": "B1-M05-L02",
+      "prereq": [
+       "B1-M05-L01",
+       "B1-M02-L01",
+       "B1-M04-L02"
+      ]
+     },
+     {
+      "slug": "cond_compare",
+      "title": "Condizionali a confronto e alternative a if",
+      "ex": 20,
+      "C": "tabella dei condizionali 0, 1, 2, 3; unless; as long as, provided (that), providing, on condition that; in case vs if; even if; scelte di grado di probabilità",
+      "K": "scegliere il condizionale e la congiunzione adatti al significato",
+      "P": "cond3",
+      "E": "\"unless you don't come\", \"in case\" usato come \"if\", \"even if\" per \"anche se\" concessivo reale",
+      "id": "B1-M05-L03",
+      "prereq": [
+       "B1-M05-L02"
+      ]
+     },
+     {
+      "slug": "wish1",
+      "title": "Wish e If only",
+      "ex": 20,
+      "C": "wish/if only + Past Simple (desideri sul presente), + Past Perfect (rimpianti sul passato), + would (lamentele su comportamenti altrui e desideri di cambiamento); wish + could; I wish I were; wish vs hope",
+      "K": "esprimere desideri, rimpianti e lamentele",
+      "P": "cond3",
+      "E": "\"I wish I have\", \"I wish you will come\", \"I wish to\" usato per \"spero\"",
+      "id": "B1-M05-L04",
+      "prereq": [
+       "B1-M05-L02"
+      ]
+     }
+    ],
+    "id": "B1-M05"
+   },
+   {
+    "title": "La forma passiva e la forma causativa",
+    "goal": "Usare il passivo in tutti i tempi e le costruzioni causative.",
+    "lessons": [
+     {
+      "slug": "passive_tenses",
+      "title": "Il passivo in tutti i tempi principali",
+      "ex": 20,
+      "C": "Present/Past Simple, Present/Past Continuous, Present Perfect, Past Perfect, futuro con will e going to, modali (can be done, must be done); formazione con be + participio; by + agente e quando ometterlo",
+      "K": "trasformare frasi attive in passive in tutti i tempi",
+      "P": "passive1, past_perf, future_compare",
+      "E": "dimenticare being (\"The house is built\" per \"is being built\"), \"It has been build\"",
+      "id": "B1-M06-L01",
+      "prereq": [
+       "A2-M08-L05",
+       "B1-M02-L01",
+       "A2-M03-L04"
+      ]
+     },
+     {
+      "slug": "passive_use",
+      "title": "Uso del passivo e passivo con due oggetti",
+      "ex": 20,
+      "C": "quando preferire il passivo (focus, registro, oggetto noto); passivo con verbi a due oggetti (I was given a present / A present was given to me); passivo con verbi preposizionali (introduzione); confronto con il si passivante e impersonale italiano",
+      "K": "scegliere tra attivo e passivo per comunicare in modo naturale",
+      "P": "passive_tenses, verb_two_obj",
+      "E": "\"It was given to me a present\", tradurre \"si dice\" con \"it says itself\"",
+      "id": "B1-M06-L02",
+      "prereq": [
+       "B1-M06-L01",
+       "A2-M07-L03"
+      ]
+     },
+     {
+      "slug": "causative1",
+      "title": "Forma causativa: have/get something done",
+      "ex": 18,
+      "C": "have + oggetto + participio (I had my hair cut); get + oggetto + participio (più informale); tutti i tempi; have something done per esperienze negative (I had my phone stolen); confronto con \"farsi fare\" italiano",
+      "K": "dire che cosa ci si fa fare da altri",
+      "P": "passive_tenses",
+      "E": "\"I cut my hair\" per \"mi sono fatto tagliare i capelli\", \"I made cut my hair\"",
+      "id": "B1-M06-L03",
+      "prereq": [
+       "B1-M06-L01"
+      ]
+     },
+     {
+      "slug": "make_let",
+      "title": "Make, let, have, get + persona",
+      "ex": 18,
+      "C": "make + persona + forma base (costringere); let + persona + forma base (permettere); have + persona + forma base (incaricare); get + persona + to + infinito (convincere); be made to (passivo di make con to); allow sb to vs let sb",
+      "K": "esprimere costrizione, permesso, incarico e persuasione",
+      "P": "causative1, ger_inf1",
+      "E": "\"She made me to cry\", \"Let me to go\", \"I was made cry\"",
+      "id": "B1-M06-L04",
+      "prereq": [
+       "B1-M06-L03",
+       "A2-M07-L01"
+      ]
+     }
+    ],
+    "id": "B1-M06"
+   },
+   {
+    "title": "Discorso indiretto e domande",
+    "goal": "Riportare ciò che altri hanno detto e formulare domande in forma indiretta.",
+    "lessons": [
+     {
+      "slug": "reported1",
+      "title": "Reported speech: affermazioni",
+      "ex": 20,
+      "C": "say vs tell; backshift dei tempi (present → past, past → past perfect, will → would, can → could); cambi di pronomi e di espressioni di tempo e luogo (tomorrow → the next day, here → there); quando il backshift non è necessario (verità generali, verbo introduttivo al presente)",
+      "K": "riportare affermazioni in modo accurato",
+      "P": "verb_two_obj, past_perf",
+      "E": "\"She said me\", \"He told that\", non adattare pronomi ed espressioni temporali",
+      "id": "B1-M07-L01",
+      "prereq": [
+       "A2-M07-L03",
+       "B1-M02-L01"
+      ]
+     },
+     {
+      "slug": "reported_q",
+      "title": "Reported speech: domande",
+      "ex": 20,
+      "C": "ordine affermativo nelle domande riportate (She asked where I lived); if/whether per le domande sì/no; niente do/does/did; ask vs wonder vs want to know; punteggiatura",
+      "K": "riportare domande dirette di ogni tipo",
+      "P": "reported1",
+      "E": "\"She asked me where did I live\", \"He asked if was I ready\"",
+      "id": "B1-M07-L02",
+      "prereq": [
+       "B1-M07-L01"
+      ]
+     },
+     {
+      "slug": "reported_cmd",
+      "title": "Reported speech: ordini, richieste e consigli",
+      "ex": 18,
+      "C": "tell/ask/order + persona + (not) to + infinito; advise, remind, warn + persona + to; ask for + nome; differenza tra riportare ordini e richieste",
+      "K": "riportare ordini, richieste e consigli",
+      "P": "reported_q, ger_inf1",
+      "E": "\"He told me don't go\", \"She said me to wait\", \"He asked to me\"",
+      "id": "B1-M07-L03",
+      "prereq": [
+       "B1-M07-L02",
+       "A2-M07-L01"
+      ]
+     },
+     {
+      "slug": "indirect_q",
+      "title": "Domande indirette ed embedded questions",
+      "ex": 18,
+      "C": "Could you tell me where the station is?; Do you know what time it starts?; I wonder if...; I don't know what to do (wh- + infinito); ordine affermativo; maggiore cortesia rispetto alle domande dirette",
+      "K": "formulare domande cortesi e frasi con domande inserite",
+      "P": "reported_q",
+      "E": "\"Could you tell me where is the station?\", \"Do you know what time does it start?\"",
+      "id": "B1-M07-L04",
+      "prereq": [
+       "B1-M07-L02"
+      ]
+     },
+     {
+      "slug": "question_tags",
+      "title": "Question tags",
+      "ex": 18,
+      "C": "formazione (ausiliare + pronome; affermativa → tag negativo e viceversa); intonazione ascendente e discendente e loro significato; casi speciali: I'm... aren't I?, Let's... shall we?, imperativi (will you?), there is... isn't there?, nobody... are they?, frasi con never/hardly; confronto con \"vero?/no?\" italiano",
+      "K": "usare i question tags per chiedere conferma e mantenere la conversazione",
+      "P": "auxiliaries, so_neither",
+      "E": "\"isn't it?\" usato per tutte le frasi, \"You like it, no?\"",
+      "id": "B1-M07-L05",
+      "prereq": [
+       "A2-M01-L01",
+       "A2-M09-L06"
+      ]
+     }
+    ],
+    "id": "B1-M07"
+   },
+   {
+    "title": "Frasi relative e struttura del periodo",
+    "goal": "Costruire periodi complessi con relative e connettivi.",
+    "lessons": [
+     {
+      "slug": "relative_def",
+      "title": "Defining relative clauses",
+      "ex": 20,
+      "C": "who, which, that, whose, where, when, why; omissione del pronome relativo oggetto (the film I saw); preposizioni a fine relativa (the man I spoke to); that obbligatorio o preferito (everything that, the only... that, superlativi)",
+      "K": "definire con precisione persone, cose, luoghi e momenti",
+      "P": "relative1",
+      "E": "\"the man that I spoke with him\", \"whose\" confuso con \"who's\", \"the reason because\"",
+      "id": "B1-M08-L01",
+      "prereq": [
+       "A2-M08-L04"
+      ]
+     },
+     {
+      "slug": "relative_nondef",
+      "title": "Non-defining relative clauses",
+      "ex": 20,
+      "C": "informazioni aggiuntive tra virgole; niente that; impossibilità di omettere il pronome; which riferito a un'intera frase (He failed, which surprised everyone); differenze di significato con le defining (My brother who lives in London / My brother, who lives in London)",
+      "K": "aggiungere informazioni a un nome già identificato con la punteggiatura corretta",
+      "P": "relative_def",
+      "E": "\"My mother, that is a teacher\", omettere le virgole, \"what\" al posto di which riferito a frase",
+      "id": "B1-M08-L02",
+      "prereq": [
+       "B1-M08-L01"
+      ]
+     },
+     {
+      "slug": "sentence_types",
+      "title": "Frasi semplici, composte e complesse",
+      "ex": 18,
+      "C": "frase semplice, composta (coordinazione: and, but, or, so, yet) e complessa (subordinazione); punteggiatura di base (virgola, punto); comma splice e frasi troppo lunghe; frasi frammentarie",
+      "K": "variare la struttura delle frasi in un testo scritto",
+      "P": "relative_def, conj2",
+      "E": "unire frasi con la sola virgola come in italiano (\"I was tired, I went to bed\")",
+      "id": "B1-M08-L03",
+      "prereq": [
+       "B1-M08-L01",
+       "A2-M08-L01"
+      ]
+     },
+     {
+      "slug": "linking1",
+      "title": "Connettivi di contrasto, causa, conseguenza e scopo",
+      "ex": 20,
+      "C": "although, though, even though; however; despite / in spite of + nome/-ing; because vs because of / due to; so vs therefore; so that vs in order to; posizione e punteggiatura di ogni connettivo",
+      "K": "costruire argomentazioni coerenti con connettivi appropriati",
+      "P": "sentence_types, purpose_inf",
+      "E": "\"Despite of\", \"Although... but\", \"However\" in mezzo a una frase senza punteggiatura",
+      "id": "B1-M08-L04",
+      "prereq": [
+       "B1-M08-L03",
+       "A2-M07-L02"
+      ]
+     },
+     {
+      "slug": "so_such",
+      "title": "So, such ed esclamazioni",
+      "ex": 18,
+      "C": "so + aggettivo/avverbio; such (a/an) + (aggettivo) + nome; so many/much; so... that / such... that per la conseguenza; What a...! / What...! / How...! per le esclamazioni",
+      "K": "esprimere intensità e conseguenza ed esclamare correttamente",
+      "P": "linking1",
+      "E": "\"such beautiful day\", \"so a nice person\", \"How beautiful day!\"",
+      "id": "B1-M08-L05",
+      "prereq": [
+       "B1-M08-L04"
+      ]
+     }
+    ],
+    "id": "B1-M08"
+   },
+   {
+    "title": "Gerundi, infiniti e verbi con particelle",
+    "goal": "Padroneggiare le costruzioni verbali più frequenti.",
+    "lessons": [
+     {
+      "slug": "ger_inf2",
+      "title": "Gerundio e infinito: approfondimento",
+      "ex": 20,
+      "C": "verbi + -ing e verbi + to: elenchi estesi; verbo + oggetto + to (want/expect/ask/would like sb to do); verbi + infinito senza to (make, let, modali); help + (to); verbi + -ing o to senza differenza di significato (begin, start, continue)",
+      "K": "usare la forma verbale corretta dopo un'ampia gamma di verbi",
+      "P": "ger_inf1, make_let",
+      "E": "\"I suggest you to go\", \"I'd like that you come\", \"I avoid to eat\"",
+      "id": "B1-M09-L01",
+      "prereq": [
+       "A2-M07-L01",
+       "B1-M06-L04"
+      ]
+     },
+     {
+      "slug": "ger_inf_change",
+      "title": "Verbi che cambiano significato con -ing o to",
+      "ex": 20,
+      "C": "remember, forget, stop, try, regret, mean, go on, like/love (to vs -ing in BrE); need + -ing (passivo); significati e contrasti con esempi minimi (I stopped smoking / I stopped to smoke)",
+      "K": "scegliere la forma che esprime il significato voluto",
+      "P": "ger_inf2",
+      "E": "\"I stopped to smoke\" per \"ho smesso di fumare\", \"Remember buying milk\" per un promemoria",
+      "id": "B1-M09-L02",
+      "prereq": [
+       "B1-M09-L01"
+      ]
+     },
+     {
+      "slug": "gerund_prep",
+      "title": "Il gerundio come soggetto e dopo le preposizioni",
+      "ex": 18,
+      "C": "-ing come soggetto (Swimming is good for you); preposizione + -ing (interested in learning, good at cooking, before leaving, without saying); to come preposizione (look forward to, be used to, object to) + -ing; confronto con l'infinito soggetto italiano",
+      "K": "usare il gerundio come nome e dopo qualsiasi preposizione",
+      "P": "ger_inf2, be_used_to",
+      "E": "\"To swim is good\", \"I look forward to hear from you\", \"before to leave\"",
+      "id": "B1-M09-L03",
+      "prereq": [
+       "B1-M09-L01",
+       "B1-M02-L06"
+      ]
+     },
+     {
+      "slug": "phrasal2",
+      "title": "Phrasal verbs: tipologie e significati delle particelle",
+      "ex": 20,
+      "C": "quattro tipi (intransitivi, transitivi separabili, transitivi inseparabili, a tre parole); posizione dell'oggetto e del pronome; significati ricorrenti delle particelle (up = completamento/aumento, down = riduzione, out = esterno/fino in fondo, off = distacco, on = continuazione, back = ritorno); 40 phrasal verbs ad alta frequenza",
+      "K": "usare correttamente i phrasal verbs separabili e inseparabili e intuire il significato da particella e contesto",
+      "P": "phrasal1",
+      "E": "\"look it after\", \"turn on it\", \"give up to smoke\"",
+      "id": "B1-M09-L04",
+      "prereq": [
+       "A2-M07-L04"
+      ]
+     },
+     {
+      "slug": "prep_verbs",
+      "title": "Prepositional verbs (verbi + preposizione)",
+      "ex": 20,
+      "C": "depend on, listen to, wait for, look at, pay for, belong to, apply for, agree with, think about/of, dream of, care about; verbi che in italiano reggono una preposizione e in inglese no (enter, discuss, answer, marry, phone, approach) e viceversa (ask for, look for, wait for, listen to); preposizione + pronome; prepositional vs phrasal verbs",
+      "K": "usare la preposizione corretta dopo i verbi più frequenti",
+      "P": "phrasal2",
+      "E": "\"discuss about\", \"enter in\", \"wait me\", \"listen the music\", \"depend from\", \"marry with\"",
+      "id": "B1-M09-L05",
+      "prereq": [
+       "B1-M09-L04"
+      ]
+     }
+    ],
+    "id": "B1-M09"
+   },
+   {
+    "title": "Nomi, aggettivi e quantificatori (B1)",
+    "goal": "Ampliare il controllo del gruppo nominale.",
+    "lessons": [
+     {
+      "slug": "countable2",
+      "title": "Countable e uncountable: approfondimento",
+      "ex": 18,
+      "C": "nomi con doppio uso e significato diverso (a coffee/coffee, a paper/paper, a glass/glass, an experience/experience, a time/time, a hair/hair, a business/business); unità e contenitori (a loaf of, a bar of, a carton of, an item of news); a/an con incontabili qualificati (a good education, a knowledge of)",
+      "K": "usare con precisione nomi con doppio uso e unità di misura",
+      "P": "countable1, muchmany",
+      "E": "\"a bread\", \"two breads\", \"I had a good time\" vs \"I have no time\" confusi",
+      "id": "B1-M10-L01",
+      "prereq": [
+       "A1-M03-L04",
+       "A2-M06-L02"
+      ]
+     },
+     {
+      "slug": "compound_nouns",
+      "title": "Nomi composti e possessivo con espressioni di tempo",
+      "ex": 18,
+      "C": "nome + nome (a bus stop, a car door, a coffee cup) e ordine invertito rispetto all'italiano; il primo nome al singolare (a shoe shop, a ten-minute walk, a five-year-old boy); 's vs nome composto (a dog's bowl / dog food); 's con espressioni di tempo (today's news, a week's holiday, two hours' drive); grafia (una parola, trattino, separata)",
+      "K": "formare nomi composti nell'ordine corretto e usare il possessivo temporale",
+      "P": "genitive, noun_types",
+      "E": "\"a stop bus\", \"a ten-minutes walk\", \"the news of today\"",
+      "id": "B1-M10-L02",
+      "prereq": [
+       "A1-M04-L03",
+       "A2-M09-L01"
+      ]
+     },
+     {
+      "slug": "adj_order",
+      "title": "Ordine degli aggettivi",
+      "ex": 18,
+      "C": "opinione, dimensione, età, forma, colore, origine, materiale, scopo + nome (a lovely small old round red Italian wooden dining table); virgole e and tra aggettivi; aggettivi coordinati",
+      "K": "combinare due o tre aggettivi nell'ordine naturale",
+      "P": "adj, compound_nouns",
+      "E": "\"a red big car\", \"an Italian beautiful city\"",
+      "id": "B1-M10-L03",
+      "prereq": [
+       "A1-M05-L01",
+       "B1-M10-L02"
+      ]
+     },
+     {
+      "slug": "adj_prep",
+      "title": "Aggettivi + preposizione",
+      "ex": 20,
+      "C": "interested in, good/bad at, afraid/scared of, keen on, proud of, responsible for, famous for, tired of, married to, different from, similar to, aware of, angry with/about, nice/kind to, worried about, fond of; preposizione + -ing",
+      "K": "usare la preposizione corretta dopo gli aggettivi più comuni",
+      "P": "gerund_prep",
+      "E": "\"interested to\", \"good in\", \"afraid from\", \"married with\", \"depending of\"",
+      "id": "B1-M10-L04",
+      "prereq": [
+       "B1-M09-L03"
+      ]
+     },
+     {
+      "slug": "distributives",
+      "title": "Each, every, both, either, neither, all, whole, none",
+      "ex": 20,
+      "C": "each (individuale) vs every (totalità, solo davanti al nome); both / both of / both... and; either / either of / either... or; neither / neither of / neither... nor; all vs whole (all the day vs the whole day); all of us / we all; none of + verbo; quantificatori distributivi e accordo del verbo",
+      "K": "esprimere totalità, distribuzione e alternative tra due o più elementi",
+      "P": "quant_a2, indefpron",
+      "E": "\"every of them\", \"both of them didn't come\" per \"neither of them came\", \"the all day\", \"all the people\" confuso con everybody",
+      "id": "B1-M10-L05",
+      "prereq": [
+       "A2-M06-L01",
+       "A2-M06-L04"
+      ]
+     },
+     {
+      "slug": "comparatives2",
+      "title": "Comparativi e superlativi: strutture avanzate",
+      "ex": 18,
+      "C": "the + comparativo, the + comparativo (The sooner, the better); comparativo + and + comparativo (better and better, more and more); far/much/a lot/slightly + comparativo; twice/three times as... as; by far the + superlativo; less e least; fewer vs less",
+      "K": "esprimere progressione, proporzione e differenze di grado",
+      "P": "comparatives, superlatives, asas",
+      "E": "\"more and more good\", \"the more you study, more you learn\", \"less people\"",
+      "id": "B1-M10-L06",
+      "prereq": [
+       "A2-M05-L01",
+       "A2-M05-L02",
+       "A2-M05-L03"
+      ]
+     }
+    ],
+    "id": "B1-M10"
+   },
+   {
+    "title": "Avverbi e preposizioni (B1)",
+    "goal": "Collocare avverbi e scegliere le preposizioni in contesti più complessi.",
+    "lessons": [
+     {
+      "slug": "adv_degree",
+      "title": "Avverbi di grado e intensità",
+      "ex": 18,
+      "C": "very, really, quite, rather, pretty, fairly, slightly, a bit, extremely, incredibly; aggettivi gradabili e non gradabili (very cold / absolutely freezing; very good / absolutely amazing); quite con aggettivi gradabili e non gradabili (quite good / quite right); so e such come intensificatori",
+      "K": "modulare l'intensità delle descrizioni con l'avverbio appropriato",
+      "P": "adj, so_such",
+      "E": "\"very delicious\", \"absolutely good\", \"quite\" inteso sempre come \"abbastanza\"",
+      "id": "B1-M11-L01",
+      "prereq": [
+       "A1-M05-L01",
+       "B1-M08-L05"
+      ]
+     },
+     {
+      "slug": "adv_position",
+      "title": "Posizione degli avverbi e avverbi di certezza",
+      "ex": 18,
+      "C": "posizioni iniziale, centrale e finale; avverbi di frequenza, modo, luogo, tempo; avverbi di certezza (probably, definitely, certainly, surely, maybe, perhaps) e loro posizione (He'll probably come / He probably won't come); locuzioni avverbiali (on purpose, by mistake, in a hurry, at once, at last, in time)",
+      "K": "collocare correttamente qualsiasi avverbio o locuzione avverbiale",
+      "P": "adv_order, freq",
+      "E": "\"He will come probably\", \"He won't probably come\", \"Surely\" per \"sicuramente\" (certainly)",
+      "id": "B1-M11-L02",
+      "prereq": [
+       "A2-M09-L05",
+       "A1-M06-L04"
+      ]
+     },
+     {
+      "slug": "still_anymore",
+      "title": "Still, yet, already, anymore, no longer",
+      "ex": 15,
+      "C": "still (continuità), yet (non ancora / già nelle domande), already (prima del previsto), anymore/any longer (non più, a fine frase negativa), no longer (posizione centrale, più formale); still e yet in posizione e significato",
+      "K": "esprimere cambiamento e continuità nel tempo",
+      "P": "pp_recent, adv_position",
+      "E": "\"I don't live there no more\", \"I still don't\" vs \"I don't still\", \"already\" nelle domande al posto di yet",
+      "id": "B1-M11-L03",
+      "prereq": [
+       "A2-M02-L03",
+       "B1-M11-L02"
+      ]
+     },
+     {
+      "slug": "prep_b1",
+      "title": "Preposizioni: usi problematici e locuzioni",
+      "ex": 20,
+      "C": "by vs until; in time vs on time; at the end vs in the end; at first vs first; by car vs in the car / on the bus; on foot; in the street (BrE) / on the street (AmE); at the beginning of; in/on/at con mezzi e luoghi (at the airport, in the airport); preposizioni in espressioni fisse (on holiday, by chance, in my opinion, on purpose, for sale, on sale)",
+      "K": "usare le preposizioni corrette in espressioni frequenti e in coppie confondibili",
+      "P": "prep_time2, prep_movement",
+      "E": "\"in my opinion\" ok vs \"according to me\", \"at the end\" per \"alla fine (finalmente)\", \"with the car\"",
+      "id": "B1-M11-L04",
+      "prereq": [
+       "A2-M09-L04",
+       "A2-M09-L03"
+      ]
+     }
+    ],
+    "id": "B1-M11"
+   }
+  ]
+ },
+ {
+  "code": "B2",
+  "name": "Upper Intermediate",
+  "desc": "Sfumature dei tempi e dei modali, passivo e reporting avanzati, forme non finite, enfasi, coesione e registro per comunicare con efficacia e precisione.",
+  "modules": [
+   {
+    "title": "Il sistema verbale: aspetto e sfumature",
+    "goal": "Comprendere la logica di aspetto e tempo e usare le forme verbali meno frequenti.",
+    "lessons": [
+     {
+      "slug": "aspect",
+      "title": "Tempo e aspetto: la logica del sistema verbale inglese",
+      "ex": 20,
+      "C": "le tre dimensioni (tempo, aspetto continuo, aspetto perfetto) e le 12 combinazioni attive; prospettiva del parlante; tabella generale e confronto sistematico con il sistema italiano (passato prossimo, imperfetto, passato remoto, trapassato, futuro anteriore)",
+      "K": "analizzare qualsiasi tempo verbale in termini di tempo e aspetto e scegliere consapevolmente",
+      "P": "future_review, narrative, pp_vs_ppc",
+      "E": "mappare in modo meccanico i tempi italiani su quelli inglesi",
+      "id": "B2-M01-L01",
+      "prereq": [
+       "B1-M03-L03",
+       "B1-M02-L04",
+       "B1-M01-L03"
+      ]
+     },
+     {
+      "slug": "fut_perf_cont",
+      "title": "Future Perfect Continuous",
+      "ex": 20,
+      "C": "will have been + -ing; durata di un'attività fino a un momento futuro (By June I'll have been working here for ten years); confronto con Future Perfect e Future Continuous; uso per deduzioni (They'll have been travelling all day, they must be tired)",
+      "K": "esprimere la durata di un'attività proiettata nel futuro",
+      "P": "fut_perf, ppc",
+      "E": "\"By June I will work here for ten years\"",
+      "id": "B2-M01-L02",
+      "prereq": [
+       "B1-M03-L02",
+       "B1-M01-L02"
+      ]
+     },
+     {
+      "slug": "future_in_past",
+      "title": "Il futuro nel passato",
+      "ex": 18,
+      "C": "was/were going to (intenzioni non realizzate e previsioni passate); would (futuro visto dal passato: I knew she would come); was about to; was to / were to (programmi passati, anticipazione); Past Continuous per programmi passati",
+      "K": "parlare di piani e previsioni dal punto di vista del passato",
+      "P": "fut_perf_cont, reported1",
+      "E": "\"I knew she will come\", \"I was going to call you but I forget\"",
+      "id": "B2-M01-L03",
+      "prereq": [
+       "B2-M01-L02",
+       "B1-M07-L01"
+      ]
+     },
+     {
+      "slug": "tense_special",
+      "title": "Usi particolari dei tempi: distanza, cortesia e narrazione",
+      "ex": 18,
+      "C": "Past Simple e Past Continuous per distanza e cortesia (I was wondering if..., I wanted to ask...); Present Simple in riassunti, titoli, commenti e istruzioni; historic present nella narrazione informale; Present Perfect vs Past Simple in inglese americano e britannico",
+      "K": "usare i tempi verbali per effetti di cortesia e di stile",
+      "P": "aspect",
+      "E": "richieste troppo dirette al presente (\"I want to ask you...\") in contesti formali",
+      "id": "B2-M01-L04",
+      "prereq": [
+       "B2-M01-L01"
+      ]
+     },
+     {
+      "slug": "future_other",
+      "title": "Altre espressioni di futuro",
+      "ex": 18,
+      "C": "be about to, be on the point of, be due to, be to (formale: The President is to visit Rome), be bound to, be sure/certain to, be likely/unlikely to; futuro con verbi come plan, intend, hope, expect; differenze di certezza e registro",
+      "K": "esprimere imminenza, programma ufficiale e grado di probabilità sul futuro",
+      "P": "future_review",
+      "E": "\"He is likely coming\", \"It's probable that he comes\"",
+      "id": "B2-M01-L05",
+      "prereq": [
+       "B1-M03-L03"
+      ]
+     }
+    ],
+    "id": "B2-M01"
+   },
+   {
+    "title": "I modali (B2)",
+    "goal": "Usare i modali perfetti e i modali per deduzione, critica e probabilità.",
+    "lessons": [
+     {
+      "slug": "modal_perf2",
+      "title": "Modal perfect forms",
+      "ex": 20,
+      "C": "must have / can't have / couldn't have (deduzione passata); may/might/could have (possibilità passata); should/ought to have (rimpianto e critica); would have (situazione ipotetica); needn't have vs didn't need to (azione non necessaria compiuta o non compiuta); could have vs was able to",
+      "K": "esprimere deduzioni, possibilità, rimpianti e critiche sul passato",
+      "P": "modal_perf1, need",
+      "E": "\"He must have went\", \"She can't have come\" confuso con \"non è potuta venire\" (she couldn't come), \"needn't have\" e \"didn't need to\" equivalenti",
+      "id": "B2-M02-L01",
+      "prereq": [
+       "B1-M04-L02",
+       "B1-M04-L03"
+      ]
+     },
+     {
+      "slug": "modal_cont",
+      "title": "Modali con forme continue e passive",
+      "ex": 18,
+      "C": "must be + -ing, might be + -ing (deduzione su azioni in corso); must have been + -ing, might have been + -ing; modale + be + participio, modale + have been + participio (It must have been stolen)",
+      "K": "fare deduzioni su azioni in corso e su eventi passati al passivo",
+      "P": "modal_perf2, passive_tenses",
+      "E": "\"He must have stolen\" per il passivo, \"She might be work\"",
+      "id": "B2-M02-L02",
+      "prereq": [
+       "B2-M02-L01",
+       "B1-M06-L01"
+      ]
+     },
+     {
+      "slug": "modal_criticism",
+      "title": "Modali per critiche, abitudini e irritazione",
+      "ex": 18,
+      "C": "You should have / could have / might have told me (critica); will / won't per abitudini caratteristiche e rifiuti (He will leave his socks on the floor; The car won't start); would per abitudini passate tipiche (She would say that); can per comportamento tipico (He can be really rude)",
+      "K": "esprimere critica, irritazione e caratteristiche tipiche con i modali",
+      "P": "modal_perf2, would_past",
+      "E": "interpretare will solo come futuro; \"You could tell me!\" per critica sul passato",
+      "id": "B2-M02-L03",
+      "prereq": [
+       "B2-M02-L01",
+       "B1-M02-L05"
+      ]
+     },
+     {
+      "slug": "likelihood",
+      "title": "Probabilità e certezza oltre i modali",
+      "ex": 18,
+      "C": "be likely/unlikely to, be bound to, be sure/certain to; There's a good/slight chance that; It's likely that vs He is likely to; probably vs likely; in all likelihood, the chances are; scala di certezza",
+      "K": "esprimere gradi di probabilità con strutture diverse dai modali",
+      "P": "future_other, deduction1",
+      "E": "\"He is probable to come\", \"It's possible that he comes\" usato come unica struttura",
+      "id": "B2-M02-L04",
+      "prereq": [
+       "B2-M01-L05",
+       "B1-M04-L01"
+      ]
+     }
+    ],
+    "id": "B2-M02"
+   },
+   {
+    "title": "Condizionali e irrealtà",
+    "goal": "Gestire condizionali misti e strutture irreali.",
+    "lessons": [
+     {
+      "slug": "mixed_cond",
+      "title": "Mixed conditionals",
+      "ex": 20,
+      "C": "passato → presente (If I had studied medicine, I would be a doctor now); presente → passato (If I weren't so shy, I would have spoken to her); combinazioni con continuous; quando usarli e come riconoscerli",
+      "K": "collegare ipotesi e conseguenze in tempi diversi",
+      "P": "cond3, cond2",
+      "E": "\"If I would have studied, I would be...\"",
+      "id": "B2-M03-L01",
+      "prereq": [
+       "B1-M05-L02",
+       "B1-M05-L01"
+      ]
+     },
+     {
+      "slug": "cond_alt",
+      "title": "Condizionali: alternative e varianti",
+      "ex": 20,
+      "C": "suppose/supposing, what if, imagine; otherwise, or (else); but for + nome; on condition that; even if vs even though; if so / if not; only if vs if only; if + should (If you should see him...) e if + happen to; condizionali con will per volontà e cortesia (If you'll wait here...)",
+      "K": "esprimere condizioni con varietà di strutture e precisione di significato",
+      "P": "cond_compare, mixed_cond",
+      "E": "\"even if\" usato per un fatto reale, \"otherwise\" usato come \"altrimenti\" in posizione sbagliata",
+      "id": "B2-M03-L02",
+      "prereq": [
+       "B1-M05-L03",
+       "B2-M03-L01"
+      ]
+     },
+     {
+      "slug": "unreal_past",
+      "title": "Il passato irreale: wish, would rather, it's time, as if",
+      "ex": 20,
+      "C": "wish/if only (ripasso approfondito con could, would, past perfect); would rather + soggetto + Past Simple / Past Perfect (I'd rather you didn't smoke); it's time / it's about time / it's high time + Past Simple; as if / as though + passato irreale; suppose + past",
+      "K": "usare il passato con valore irreale in tutte le strutture tipiche",
+      "P": "wish1, would_prefer",
+      "E": "\"I'd rather you don't\", \"It's time we go\", \"He acts as if he is the boss\" (accettabile informale ma da distinguere)",
+      "id": "B2-M03-L03",
+      "prereq": [
+       "B1-M05-L04",
+       "B1-M04-L06"
+      ]
+     }
+    ],
+    "id": "B2-M03"
+   },
+   {
+    "title": "Passivo, causativo e reporting",
+    "goal": "Usare passivo e verbi di reporting a livello avanzato.",
+    "lessons": [
+     {
+      "slug": "passive_adv",
+      "title": "Passivo avanzato: infinito, gerundio e verbi preposizionali",
+      "ex": 20,
+      "C": "passivo dell'infinito (to be done, to have been done) e del gerundio (being done, having been done): I hate being interrupted, She expects to be promoted; passivo con verbi preposizionali e frasali (The children were looked after; The meeting was called off); get-passive (get fired, get married) e sfumature",
+      "K": "usare il passivo con forme non finite e verbi multi-parola",
+      "P": "passive_use, gerund_prep",
+      "E": "\"I hate to interrupt\" per \"odio essere interrotto\", \"The children were looked\"",
+      "id": "B2-M04-L01",
+      "prereq": [
+       "B1-M06-L02",
+       "B1-M09-L03"
+      ]
+     },
+     {
+      "slug": "passive_reporting",
+      "title": "Passive reporting structures",
+      "ex": 20,
+      "C": "It is said/believed/thought/reported/expected that...; Subject + is said to + infinito (He is said to be rich); to have + participio per il passato (She is thought to have left); to be + -ing (They are believed to be hiding); there is said to be; registro giornalistico e formale",
+      "K": "riportare opinioni diffuse e notizie in forma impersonale",
+      "P": "passive_adv, reported1",
+      "E": "\"He is said that he is rich\", \"It is said to be...\" con soggetto errato, \"They say\" come unica opzione",
+      "id": "B2-M04-L02",
+      "prereq": [
+       "B2-M04-L01",
+       "B1-M07-L01"
+      ]
+     },
+     {
+      "slug": "causative2",
+      "title": "Causativo approfondito",
+      "ex": 18,
+      "C": "have/get + oggetto + participio in tutti i tempi e con modali (You should get your eyes tested); have + persona + forma base vs get + persona + to; get + oggetto + participio per completare un lavoro (I need to get this done); want/need + oggetto + participio; make + oggetto + participio (make yourself understood)",
+      "K": "esprimere incarico, servizio e completamento in modo naturale",
+      "P": "causative1, make_let",
+      "E": "\"I must make repair my car\", \"I need to have done this\"",
+      "id": "B2-M04-L03",
+      "prereq": [
+       "B1-M06-L03",
+       "B1-M06-L04"
+      ]
+     },
+     {
+      "slug": "reporting_verbs",
+      "title": "Reporting verbs e le loro costruzioni",
+      "ex": 20,
+      "C": "verbo + to (agree, offer, promise, refuse, threaten); verbo + oggetto + to (advise, encourage, invite, persuade, remind, warn); verbo + -ing (admit, deny, recommend, suggest); verbo + preposizione + -ing (apologise for, insist on, accuse sb of, blame sb for, congratulate sb on); verbo + that; suggest + that + (should) / -ing (mai suggest sb to)",
+      "K": "riportare enunciati scegliendo il verbo di reporting e la costruzione corretti",
+      "P": "reported_cmd, ger_inf_change",
+      "E": "\"He suggested me to go\", \"She denied to have\", \"He apologised to be late\"",
+      "id": "B2-M04-L04",
+      "prereq": [
+       "B1-M07-L03",
+       "B1-M09-L02"
+      ]
+     },
+     {
+      "slug": "reported_adv",
+      "title": "Reported speech avanzato",
+      "ex": 18,
+      "C": "modali nel reported speech (must → had to/must, may → might, should invariato); domande complesse riportate; mancato backshift quando la situazione è ancora vera; verbi introduttivi al presente; riportare conversazioni con varietà di verbi; punteggiatura del discorso diretto",
+      "K": "riportare conversazioni complete in modo vario e accurato",
+      "P": "reporting_verbs",
+      "E": "backshift meccanico anche quando crea ambiguità, ripetere sempre \"said\"",
+      "id": "B2-M04-L05",
+      "prereq": [
+       "B2-M04-L04"
+      ]
+     }
+    ],
+    "id": "B2-M04"
+   },
+   {
+    "title": "Forme non finite e frasi relative avanzate",
+    "goal": "Condensare le informazioni con infiniti, participi e relative complesse.",
+    "lessons": [
+     {
+      "slug": "inf_forms",
+      "title": "Forme dell'infinito e del gerundio",
+      "ex": 18,
+      "C": "infinito semplice, continuo (to be doing), perfetto (to have done), passivo (to be done), perfetto passivo (to have been done); gerundio perfetto (having done) e passivo (being done); uso dopo seem, appear, claim, pretend, expect (He seems to have forgotten)",
+      "K": "usare la forma infinitiva o gerundiva che esprime correttamente tempo e voce",
+      "P": "passive_adv, ger_inf_change",
+      "E": "\"He seems that he forgot\", \"I'm sorry to disturb\" vs \"to have disturbed\" confusi",
+      "id": "B2-M05-L01",
+      "prereq": [
+       "B2-M04-L01",
+       "B1-M09-L02"
+      ]
+     },
+     {
+      "slug": "ger_inf_b2",
+      "title": "Infinito e gerundio: casi avanzati",
+      "ex": 20,
+      "C": "aggettivo + infinito (easy to understand, the first to arrive); it + aggettivo + of/for + persona + to (It was kind of you to help; It's important for you to rest); nome + infinito (a decision to leave); verbi di percezione + forma base o -ing (I saw him cross / crossing the road) e differenza di significato; too/enough + for + persona + to",
+      "K": "usare infinito e gerundio in strutture aggettivali, nominali e percettive",
+      "P": "inf_forms",
+      "E": "\"It was kind from you\", \"I saw him to cross\", \"It's important that you rest\" usato sempre",
+      "id": "B2-M05-L02",
+      "prereq": [
+       "B2-M05-L01"
+      ]
+     },
+     {
+      "slug": "participle1",
+      "title": "Participle clauses",
+      "ex": 20,
+      "C": "-ing per azioni simultanee o causa (Feeling tired, I went to bed); having + participio per azioni anteriori (Having finished, she left); participio passato con valore passivo (Built in 1900, the house...); il soggetto implicito deve coincidere (dangling participles); registro scritto",
+      "K": "condensare due frasi in una con una participle clause corretta",
+      "P": "inf_forms, relative_nondef",
+      "E": "\"Walking in the park, the rain started\" (soggetto errato), abuso del gerundio come in italiano",
+      "id": "B2-M05-L03",
+      "prereq": [
+       "B2-M05-L01",
+       "B1-M08-L02"
+      ]
+     },
+     {
+      "slug": "relative_b2",
+      "title": "Frasi relative avanzate",
+      "ex": 20,
+      "C": "preposizione + whom/which (formale: the person to whom I spoke); whose per cose; quantificatore + of + whom/which (some of whom, all of which); what (= the thing that); whatever, whoever, whichever; where/when/why vs which + preposizione",
+      "K": "costruire relative formali e complesse adatte allo scritto",
+      "P": "relative_nondef",
+      "E": "\"the person who I spoke to\" in registro molto formale, \"the thing what\", \"some of who\"",
+      "id": "B2-M05-L04",
+      "prereq": [
+       "B1-M08-L02"
+      ]
+     },
+     {
+      "slug": "reduced_rel",
+      "title": "Reduced relative clauses",
+      "ex": 18,
+      "C": "relative ridotte con -ing (the man standing over there = who is standing); con participio passato (the products made in Italy); con infinito (the first person to arrive, the best place to stay); con aggettivi (the people present); quando la riduzione non è possibile",
+      "K": "rendere più compatte le frasi riducendo le relative",
+      "P": "relative_b2, participle1",
+      "E": "\"the man stands there\", \"the first person who arrive\"",
+      "id": "B2-M05-L05",
+      "prereq": [
+       "B2-M05-L04",
+       "B2-M05-L03"
+      ]
+     }
+    ],
+    "id": "B2-M05"
+   },
+   {
+    "title": "Enfasi, inversione e domande",
+    "goal": "Mettere in evidenza informazioni e usare domande non standard.",
+    "lessons": [
+     {
+      "slug": "cleft1",
+      "title": "Cleft sentences",
+      "ex": 20,
+      "C": "It is/was + elemento + that/who... (It was John who called); What + frase + is/was... (What I need is a holiday); All I want is...; The thing (that)/The reason (why)/The place (where)...; scelta del focus e confronto con l'intonazione italiana (\"è stato Gianni a chiamare\")",
+      "K": "mettere in risalto un elemento della frase con le cleft sentences",
+      "P": "relative_def",
+      "E": "\"Is John that called\", \"What I need it is\", \"It's John to have called\"",
+      "id": "B2-M06-L01",
+      "prereq": [
+       "B1-M08-L01"
+      ]
+     },
+     {
+      "slug": "inversion1",
+      "title": "Inversione (introduzione)",
+      "ex": 20,
+      "C": "never, rarely, seldom, hardly ever + inversione; not only... but also; no sooner... than; hardly/scarcely... when; little; so/neither + ausiliare (ripasso); registro formale e retorico",
+      "K": "riconoscere e usare le inversioni più frequenti",
+      "P": "cleft1, past_perf",
+      "E": "\"Never I have seen\", \"Not only he is\", \"No sooner had I arrived when\"",
+      "id": "B2-M06-L02",
+      "prereq": [
+       "B2-M06-L01",
+       "B1-M02-L01"
+      ]
+     },
+     {
+      "slug": "emphasis1",
+      "title": "Enfasi con ausiliari, avverbi e intensificatori",
+      "ex": 18,
+      "C": "do/does/did enfatico (I do like it; She did call); avverbi e particelle enfatiche (really, actually, indeed, at all, whatsoever); the very (the very first time); ever enfatico (Why ever...?, What ever...?); on earth / in the world nelle domande; riflessivi enfatici",
+      "K": "dare enfasi in modo naturale nel parlato e nello scritto",
+      "P": "auxiliaries, reflexive",
+      "E": "\"I like very much it\", omettere do enfatico usando solo l'intonazione italiana",
+      "id": "B2-M06-L03",
+      "prereq": [
+       "A2-M01-L01",
+       "A2-M06-L05"
+      ]
+     },
+     {
+      "slug": "ellipsis1",
+      "title": "Ellissi e sostituzione (B2)",
+      "ex": 18,
+      "C": "so e not dopo think, hope, expect, suppose, believe, be afraid (I think so / I hope not / I don't think so); do so; ellissi dopo ausiliari (She can't swim but I can); ellissi con to (I'd love to; I don't want to); one/ones (ripasso); ellissi nelle coordinate",
+      "K": "evitare ripetizioni usando sostituzione ed ellissi",
+      "P": "one_ones, so_neither",
+      "E": "\"I think yes\", \"I hope no\", \"I'd love\" senza to",
+      "id": "B2-M06-L04",
+      "prereq": [
+       "A2-M06-L06",
+       "A2-M09-L06"
+      ]
+     },
+     {
+      "slug": "questions_b2",
+      "title": "Domande avanzate: negative, eco e retoriche",
+      "ex": 18,
+      "C": "domande negative per sorpresa, critica o conferma (Didn't you know? Isn't it wonderful? Why don't you...?); risposte a domande negative (yes/no invertiti rispetto all'italiano); echo questions (You did what?); question tags avanzati (ripasso e intonazione); domande retoriche",
+      "K": "usare e rispondere correttamente a domande negative ed eco",
+      "P": "question_tags, indirect_q",
+      "E": "rispondere \"Yes\" a \"Didn't you go?\" intendendo \"No, non sono andato\"",
+      "id": "B2-M06-L05",
+      "prereq": [
+       "B1-M07-L05",
+       "B1-M07-L04"
+      ]
+     }
+    ],
+    "id": "B2-M06"
+   },
+   {
+    "title": "Connettivi, coesione e registro",
+    "goal": "Scrivere e parlare in modo coeso adattando la grammatica al registro.",
+    "lessons": [
+     {
+      "slug": "linking2",
+      "title": "Connettivi avanzati",
+      "ex": 20,
+      "C": "contrasto (whereas, while, nevertheless, nonetheless, even so, on the other hand); causa (since, as, owing to, on account of, in view of); aggiunta (moreover, furthermore, besides, in addition to + -ing, what's more); risultato (consequently, as a result, thus, hence); punteggiatura e posizione",
+      "K": "collegare idee in testi argomentativi con connettivi vari e corretti",
+      "P": "linking1, sentence_types",
+      "E": "\"Besides\" confuso con \"beside\", \"In addition to say\", \"moreover\" nel parlato informale",
+      "id": "B2-M07-L01",
+      "prereq": [
+       "B1-M08-L04",
+       "B1-M08-L03"
+      ]
+     },
+     {
+      "slug": "purpose_result",
+      "title": "Scopo e risultato: strutture avanzate",
+      "ex": 18,
+      "C": "so as to / so as not to; in order not to; so that + can/could/would/will; in order that (formale); for fear of / for fear that; in case + presente/passato; lest (molto formale, riconoscimento); so... that, such... that (ripasso)",
+      "K": "esprimere scopo e precauzione con varietà di strutture",
+      "P": "linking2, so_such",
+      "E": "\"in order to not\", \"so that I can to\", \"for not to\"",
+      "id": "B2-M07-L02",
+      "prereq": [
+       "B2-M07-L01",
+       "B1-M08-L05"
+      ]
+     },
+     {
+      "slug": "concession",
+      "title": "Concessione",
+      "ex": 18,
+      "C": "although/though/even though; despite/in spite of + nome/-ing/the fact that; however + aggettivo/avverbio (However hard I try...); no matter how/what/who; much as; while/whilst concessivo; even so; adjective + as/though (Strange as it may seem, anticipazione C1)",
+      "K": "esprimere concessione e contrasto con strutture diverse",
+      "P": "linking2",
+      "E": "\"Despite I was tired\", \"Although... but\", \"However I try hard\"",
+      "id": "B2-M07-L03",
+      "prereq": [
+       "B2-M07-L01"
+      ]
+     },
+     {
+      "slug": "discourse1",
+      "title": "Discourse markers del parlato e dello scritto",
+      "ex": 18,
+      "C": "anyway, actually, by the way, as a matter of fact, in fact, mind you, well, right, so, you see, I mean; marcatori per strutturare (firstly, to sum up, in conclusion) vs marcatori conversazionali; posizione e punteggiatura; actually ≠ attualmente",
+      "K": "organizzare il discorso e gestire la conversazione con i discourse markers",
+      "P": "linking2",
+      "E": "\"actually\" per \"attualmente\", \"eventually\" per \"eventualmente\", \"at the end\" per \"in conclusione\"",
+      "id": "B2-M07-L04",
+      "prereq": [
+       "B2-M07-L01"
+      ]
+     },
+     {
+      "slug": "register1",
+      "title": "Registro formale e informale",
+      "ex": 18,
+      "C": "contrazioni, ellissi e phrasal verbs nel registro informale; passivo, nominalizzazione e verbi di origine latina nel registro formale (find out / discover, put off / postpone); domande indirette per cortesia; who vs whom; formule fisse in email formali e informali",
+      "K": "adattare le scelte grammaticali al destinatario e al contesto",
+      "P": "discourse1, passive_use",
+      "E": "registro uniforme (troppo formale nel parlato o troppo colloquiale nelle email di lavoro)",
+      "id": "B2-M07-L05",
+      "prereq": [
+       "B2-M07-L04",
+       "B1-M06-L02"
+      ]
+     }
+    ],
+    "id": "B2-M07"
+   },
+   {
+    "title": "Nomi, articoli, quantificatori, aggettivi e avverbi (B2)",
+    "goal": "Raggiungere precisione nel gruppo nominale e negli avverbi.",
+    "lessons": [
+     {
+      "slug": "articles_b2",
+      "title": "Articoli: casi avanzati",
+      "ex": 20,
+      "C": "the + aggettivo per gruppi (the rich, the elderly, the unemployed); the + nazionalità (the French, the Dutch); generalizzazioni con the/a/zero (The tiger is endangered / A tiger is.../ Tigers are...); nomi astratti generici vs specifici (Love is... / the love of a mother); articoli con malattie, giornali, istituzioni, titoli; the + comparativo",
+      "K": "usare gli articoli in contesti astratti e generici",
+      "P": "articles_a2",
+      "E": "\"The nature is beautiful\", \"the society\" in senso generale, \"the most of people\"",
+      "id": "B2-M08-L01",
+      "prereq": [
+       "A2-M09-L02"
+      ]
+     },
+     {
+      "slug": "quant_b2",
+      "title": "Quantificatori avanzati",
+      "ex": 20,
+      "C": "most vs most of the; a great deal of, a large amount of (incontabili) vs a large number of (numerabili); the majority of + verbo; plenty of; several; no/none/neither + of; every other day, every few weeks; whole vs all (ripasso); half (of); quantificatori con pronomi (all of them / them all)",
+      "K": "esprimere quantità e proporzioni in modo preciso e formale",
+      "P": "distributives, muchmany",
+      "E": "\"the most of people\", \"a big number of money\", \"the majority of people thinks\"",
+      "id": "B2-M08-L02",
+      "prereq": [
+       "B1-M10-L05",
+       "A2-M06-L02"
+      ]
+     },
+     {
+      "slug": "agreement",
+      "title": "Accordo soggetto-verbo",
+      "ex": 18,
+      "C": "nomi collettivi (The team is/are; The police are); nomi in -s singolari (news, physics, economics, means, series); the number of (singolare) vs a number of (plurale); everyone/each + singolare con they/their; percentuali e frazioni; somme e distanze al singolare (Ten miles is a long way); there's + plurale nel parlato",
+      "K": "accordare correttamente il verbo con soggetti problematici",
+      "P": "noun_types, quant_b2",
+      "E": "\"The news are\", \"The police is\", \"Everybody have\"",
+      "id": "B2-M08-L03",
+      "prereq": [
+       "A2-M09-L01",
+       "B2-M08-L02"
+      ]
+     },
+     {
+      "slug": "adj_b2",
+      "title": "Aggettivi composti e posizione degli aggettivi",
+      "ex": 18,
+      "C": "aggettivi composti (well-known, long-haired, five-star, time-consuming, record-breaking, self-employed); aggettivi solo predicativi (asleep, alone, afraid, alive, ill) e solo attributivi (main, former, only, chief); aggettivi postposti (the people involved, the person responsible, something different); aggettivi sostantivati",
+      "K": "formare e collocare aggettivi complessi",
+      "P": "adj_order, ed_ing",
+      "E": "\"an alone man\", \"the involved people\" con significato diverso, \"a five-stars hotel\"",
+      "id": "B2-M08-L04",
+      "prereq": [
+       "B1-M10-L03",
+       "A2-M05-L06"
+      ]
+     },
+     {
+      "slug": "adv_b2",
+      "title": "Avverbi: doppie forme, avverbi frase e focalizzanti",
+      "ex": 18,
+      "C": "avverbi con doppia forma e significato diverso (hard/hardly, late/lately, high/highly, near/nearly, free/freely, deep/deeply, most/mostly); avverbi frase e di commento (fortunately, apparently, clearly, obviously, honestly); avverbi focalizzanti (only, even, just, also) e cambi di significato in base alla posizione",
+      "K": "usare avverbi con precisione di significato e posizione",
+      "P": "adv_position, adv_degree",
+      "E": "\"I work hardly\", \"lately\" per \"in ritardo\", \"Only I saw him\" per \"L'ho solo visto\"",
+      "id": "B2-M08-L05",
+      "prereq": [
+       "B1-M11-L02",
+       "B1-M11-L01"
+      ]
+     },
+     {
+      "slug": "prep_b2",
+      "title": "Preposizioni dopo nomi e verbi + oggetto",
+      "ex": 20,
+      "C": "nomi + preposizione (reason for, cause of, increase/decrease in, solution to, advantage of, demand for, effect on, relationship with/between, attitude to/towards); verbi + oggetto + preposizione (accuse sb of, blame sb for, congratulate sb on, prevent sb from, protect sb from, remind sb of/about, thank sb for, spend money on); preposizioni dipendenti fuorvianti per gli italiani",
+      "K": "usare le preposizioni dipendenti con nomi e verbi transitivi",
+      "P": "prep_verbs, adj_prep",
+      "E": "\"the reason of\", \"an increase of\" (con significato di misura), \"remind me to\" vs \"remind me of\" confusi",
+      "id": "B2-M08-L06",
+      "prereq": [
+       "B1-M09-L05",
+       "B1-M10-L04"
+      ]
+     },
+     {
+      "slug": "comparison_b2",
+      "title": "Confronti: like, as, as if",
+      "ex": 18,
+      "C": "like (preposizione: come, simile a) vs as (congiunzione e ruolo: as a teacher); like nel parlato informale come congiunzione; as if/as though; look/sound/feel like vs look/sound/feel + aggettivo; nowhere near as, not nearly as; such as vs like per gli esempi",
+      "K": "esprimere somiglianza, ruolo e paragoni in modo corretto",
+      "P": "comparatives2, unreal_past",
+      "E": "\"He works like a teacher\" (fa l'insegnante: as), \"It looks like nice\", \"as me\"",
+      "id": "B2-M08-L07",
+      "prereq": [
+       "B1-M10-L06",
+       "B2-M03-L03"
+      ]
+     }
+    ],
+    "id": "B2-M08"
+   },
+   {
+    "title": "Verb patterns e lessico-grammatica",
+    "goal": "Padroneggiare costruzioni verbali, phrasal verbs e soggetti preparatori.",
+    "lessons": [
+     {
+      "slug": "verb_patterns",
+      "title": "Verb patterns: quadro generale",
+      "ex": 20,
+      "C": "verbo + that-clause (think, realise, suggest, insist); verbo + oggetto + that (tell, remind, warn, convince); verbo + wh-clause (wonder, explain, decide); verbo + oggetto + infinito/forma base/-ing/participio; verbo + oggetto + aggettivo (make it clear, find it difficult); verbi intransitivi e transitivi confondibili (rise/raise, lie/lay)",
+      "K": "costruire correttamente i verbi con complementi di vario tipo",
+      "P": "ger_inf_b2, reporting_verbs",
+      "E": "\"I find difficult to concentrate\" (manca it), \"explain me\", \"The prices raised\"",
+      "id": "B2-M09-L01",
+      "prereq": [
+       "B2-M05-L02",
+       "B2-M04-L04"
+      ]
+     },
+     {
+      "slug": "phrasal3",
+      "title": "Phrasal verbs (B2): significati figurati e forme nominali",
+      "ex": 20,
+      "C": "phrasal verbs a tre parti (put up with, look forward to, come up with, get on with, run out of, catch up with); significati figurati (turn down an offer, bring up a topic, carry out research, give in); phrasal verbs con più significati (take off, pick up, put out); phrasal nouns (a breakdown, a setback, a turnout, an outcome) e aggettivi (worn-out, built-up)",
+      "K": "usare phrasal verbs figurati e riconoscerne le forme nominali",
+      "P": "phrasal2, prep_verbs",
+      "E": "\"put up it with\", traduzione letterale delle particelle",
+      "id": "B2-M09-L02",
+      "prereq": [
+       "B1-M09-L04",
+       "B1-M09-L05"
+      ]
+     },
+     {
+      "slug": "get",
+      "title": "Get: usi grammaticali",
+      "ex": 18,
+      "C": "get + aggettivo (get tired, get married) come cambiamento di stato; get + participio (passivo informale e riflessivo: get dressed, get lost); get + luogo; get + oggetto + participio / to + infinito; get + -ing (get going); have got vs have gotten (AmE); quando sostituire get nel registro formale",
+      "K": "usare get con i suoi principali valori grammaticali",
+      "P": "causative2, passive_adv",
+      "E": "usare get in contesti formali, \"I got angry\" confuso con \"I was angry\"",
+      "id": "B2-M09-L03",
+      "prereq": [
+       "B2-M04-L03",
+       "B2-M04-L01"
+      ]
+     },
+     {
+      "slug": "it_there",
+      "title": "It e there come soggetti preparatori",
+      "ex": 18,
+      "C": "it + be + aggettivo + to/that (It's important to...; It's surprising that...); it takes + tempo + to; it's no use / it's no good / it's worth + -ing; there's no point in + -ing; there + be + soggetto indefinito (There's someone at the door); there seems to be / there is bound to be; extraposition (anticipazione C1)",
+      "K": "usare it e there come soggetti formali nelle strutture più frequenti",
+      "P": "ger_inf_b2, there",
+      "E": "\"Is important to\", \"It's no point\", \"It worth\", \"There's worth\"",
+      "id": "B2-M09-L04",
+      "prereq": [
+       "B2-M05-L02",
+       "A1-M05-L02"
+      ]
+     }
+    ],
+    "id": "B2-M09"
+   }
+  ]
+ },
+ {
+  "code": "C1",
+  "name": "Advanced",
+  "desc": "Controllo consapevole della grammatica per scegliere tra strutture alternative in base a significato, enfasi, struttura dell'informazione e registro, nel parlato e nello scritto formale e accademico.",
+  "modules": [
+   {
+    "title": "Il sistema verbale avanzato",
+    "goal": "Usare i tempi verbali come strumenti di prospettiva, atteggiamento e stile.",
+    "lessons": [
+     {
+      "slug": "c1_tense_nuance",
+      "title": "Sfumature dei tempi: prospettiva, atteggiamento e distanza",
+      "ex": 20,
+      "C": "scelta dell'aspetto per esprimere atteggiamento (I've been meaning to call you; I'm hoping you can help; I was thinking we could...); Present Perfect per rilevanza presente vs Past Simple per distacco; continuous per provvisorietà e tatto; tempi nei testi giornalistici e accademici (historic present, Present Perfect nelle rassegne della letteratura, Present Simple per citare autori)",
+      "K": "scegliere un tempo verbale per effetto comunicativo e non solo per riferimento temporale",
+      "P": "tense_special, aspect",
+      "E": "usare sempre la forma semplice per neutralità, perdendo le sfumature di tatto e provvisorietà",
+      "id": "C1-M01-L01",
+      "prereq": [
+       "B2-M01-L04",
+       "B2-M01-L01"
+      ]
+     },
+     {
+      "slug": "c1_future_adv",
+      "title": "Futuro avanzato e destino nel passato",
+      "ex": 18,
+      "C": "be to formale per istruzioni, piani ufficiali e destino (You are to report at 9; He was never to see her again); was to have + participio (piani non realizzati); would have + participio come futuro nel passato; be set to, be poised to (giornalistico); futuri in subordinate ipotetiche (if it is to succeed)",
+      "K": "esprimere piani ufficiali, destino e piani non realizzati nel registro formale",
+      "P": "future_in_past, future_other",
+      "E": "interpretare \"was to\" come semplice passato; non riconoscere il valore di obbligo di \"be to\"",
+      "id": "C1-M01-L02",
+      "prereq": [
+       "B2-M01-L03",
+       "B2-M01-L05"
+      ]
+     },
+     {
+      "slug": "c1_stative_style",
+      "title": "Forme continue con valore stilistico",
+      "ex": 18,
+      "C": "verbi di stato al continuous per effetto (I'm loving this; You're being ridiculous; I'm liking him more and more); continuous per comportamento temporaneo; continuous passivo (is being considered, had been being, rari); forme continue di cortesia nel futuro (Will you be needing anything else?); verbi performativi al Present Simple (I promise, I apologise)",
+      "K": "riconoscere e usare con consapevolezza le forme continue marcate",
+      "P": "c1_tense_nuance, stative2",
+      "E": "considerare errore ogni stative verb al continuous, oppure usarlo senza scopo stilistico",
+      "id": "C1-M01-L03",
+      "prereq": [
+       "C1-M01-L01",
+       "B1-M01-L01"
+      ]
+     }
+    ],
+    "id": "C1-M01"
+   },
+   {
+    "title": "Modalità avanzata",
+    "goal": "Esprimere gradi sottili di certezza, obbligo, volontà e distanza.",
+    "lessons": [
+     {
+      "slug": "c1_modals_adv",
+      "title": "Advanced modal verbs: usi meno frequenti",
+      "ex": 20,
+      "C": "will/would per deduzione e abitudine caratteristica (That'll be the postman; She would say that, wouldn't she?); shall nel registro legale e formale; may/might concessivi (He may be rich, but he isn't happy); might as well / may as well; could hardly / can't help + -ing / can't but; dare e needn't come semi-modali (How dare you; I daren't); would that (letterario, riconoscimento)",
+      "K": "usare i modali con valori concessivi, deduttivi, caratterizzanti e formali",
+      "P": "modal_criticism, likelihood",
+      "E": "tradurre \"può darsi che\" sempre con maybe; non riconoscere il valore concessivo di may",
+      "id": "C1-M02-L01",
+      "prereq": [
+       "B2-M02-L03",
+       "B2-M02-L04"
+      ]
+     },
+     {
+      "slug": "c1_modal_perf",
+      "title": "Modal perfect forms avanzate",
+      "ex": 20,
+      "C": "needn't have vs didn't need to (ripasso critico); would have liked to + infinito vs would like to have + participio; might have + participio come rimprovero (You might have warned me!); could have been worse; must have been + -ing; modali perfetti passivi (should have been told); distinzione tra deduzione e possibilità mancata (He could have been killed / He may have been killed)",
+      "K": "esprimere con precisione deduzione, rimprovero, possibilità mancata e azioni non necessarie nel passato",
+      "P": "modal_perf2, modal_cont",
+      "E": "\"He may have been killed\" per un pericolo scampato (could), \"I would have liked to have come\" in contesti formali",
+      "id": "C1-M02-L02",
+      "prereq": [
+       "B2-M02-L01",
+       "B2-M02-L02"
+      ]
+     },
+     {
+      "slug": "c1_semi_modals",
+      "title": "Semi-modali ed espressioni di modalità",
+      "ex": 18,
+      "C": "be supposed to, be meant to, be bound to, be liable to, be set to, be obliged to, be required to, be expected to, be entitled to, be forbidden to; there is no need/obligation to; it is essential/vital/imperative that; obblighi e permessi nel linguaggio formale e normativo",
+      "K": "esprimere obbligo, aspettativa e probabilità con espressioni modali formali",
+      "P": "c1_modals_adv, should_adv",
+      "E": "abuso di must nei testi formali; \"is obliged\" senza to",
+      "id": "C1-M02-L03",
+      "prereq": [
+       "C1-M02-L01",
+       "B1-M04-L04"
+      ]
+     },
+     {
+      "slug": "c1_hedging",
+      "title": "Advanced hedging",
+      "ex": 20,
+      "C": "modali di cautela (may, might, could, would); verbi (appear, seem, tend to, suggest, indicate); avverbi (arguably, presumably, apparently, seemingly, relatively, largely); aggettivi (likely, possible, probable); strutture impersonali (It could be argued that; There is some evidence to suggest; It would appear that); quantificatori di cautela (some, many, in most cases); evitare affermazioni assolute nello scritto accademico e professionale",
+      "K": "formulare affermazioni caute e precise in contesti accademici e professionali",
+      "P": "c1_semi_modals, passive_reporting",
+      "E": "affermazioni categoriche tipiche della prosa italiana argomentativa (\"It is certain that\", \"Everybody knows\")",
+      "id": "C1-M02-L04",
+      "prereq": [
+       "C1-M02-L03",
+       "B2-M04-L02"
+      ]
+     }
+    ],
+    "id": "C1-M02"
+   },
+   {
+    "title": "Condizionali e irrealtà avanzati",
+    "goal": "Usare le forme ipotetiche e congiuntive del registro formale.",
+    "lessons": [
+     {
+      "slug": "c1_inverted_cond",
+      "title": "Condizionali con inversione",
+      "ex": 20,
+      "C": "Had + soggetto + participio (Had I known...); Should + soggetto + forma base (Should you require assistance...); Were + soggetto + to + infinito (Were we to accept...); Were it not for / Had it not been for; inversione negativa (Had I not seen it, ...); registro e frequenza",
+      "K": "usare le inversioni condizionali nello scritto formale e nelle comunicazioni professionali",
+      "P": "mixed_cond, inversion1",
+      "E": "\"If had I known\", \"Hadn't I known\", \"Would you require\" al posto di \"Should you require\"",
+      "id": "C1-M03-L01",
+      "prereq": [
+       "B2-M03-L01",
+       "B2-M06-L02"
+      ]
+     },
+     {
+      "slug": "c1_cond_adv",
+      "title": "Advanced conditionals",
+      "ex": 20,
+      "C": "if + will/would per volontà e cortesia (If you will/would follow me); if + should; if it weren't for / if it hadn't been for / but for; given (that), assuming (that), providing, in the event of/that; condizionali impliciti (Without your help, I'd have failed; With a bit more time, we could...; Otherwise...; A true friend would never do that); if not / if so / if anything",
+      "K": "esprimere condizioni con strutture formali e implicite",
+      "P": "c1_inverted_cond, cond_alt",
+      "E": "\"If it wouldn't be for\", \"In the event that he will come\"",
+      "id": "C1-M03-L02",
+      "prereq": [
+       "C1-M03-L01",
+       "B2-M03-L02"
+      ]
+     },
+     {
+      "slug": "c1_mixed_adv",
+      "title": "Mixed conditional structures complesse",
+      "ex": 18,
+      "C": "condizionali misti con forme continue (If I hadn't been working, I'd be...); condizionali verso il futuro da un passato irreale (If he hadn't missed the flight, he'd be arriving tomorrow); condizionali in reported speech; catene ipotetiche in testi argomentativi; condizionali con modali diversi da would (could have, might be)",
+      "K": "costruire ipotesi complesse che attraversano più piani temporali",
+      "P": "c1_cond_adv",
+      "E": "semplificare tutto al third conditional perdendo il riferimento presente o futuro",
+      "id": "C1-M03-L03",
+      "prereq": [
+       "C1-M03-L02"
+      ]
+     },
+     {
+      "slug": "c1_subjunctive",
+      "title": "Il congiuntivo inglese",
+      "ex": 20,
+      "C": "mandative subjunctive dopo verbi e aggettivi (I insist that he be informed; It is essential that she attend; They recommended that he not travel); alternativa con should (BrE); were-subjunctive (If I were; as it were); congiuntivo formulare (God save the King; Be that as it may; Come what may; So be it; Suffice it to say); confronto con il congiuntivo italiano, molto più frequente",
+      "K": "riconoscere e usare il congiuntivo inglese nei contesti formali in cui è richiesto",
+      "P": "c1_inverted_cond, reporting_verbs",
+      "E": "\"It is essential that she attends\" (accettabile BrE informale ma da distinguere), trasporre il congiuntivo italiano in contesti in cui l'inglese usa l'indicativo (\"I think that he be\")",
+      "id": "C1-M03-L04",
+      "prereq": [
+       "C1-M03-L01",
+       "B2-M04-L04"
+      ]
+     },
+     {
+      "slug": "c1_unreal",
+      "title": "Forme irreali avanzate",
+      "ex": 18,
+      "C": "suppose/supposing/imagine + past (Suppose we were to fail...); as if/as though con presente vs passato (differenza di grado di realtà); it's high time + past; would rather + past perfect; if only + would/past perfect; I'd sooner + soggetto + past; wish nel registro formale (I wish to complain = want)",
+      "K": "esprimere irrealtà e preferenze con il passato modale in modo vario",
+      "P": "unreal_past, c1_subjunctive",
+      "E": "\"It's high time we go\", \"I'd sooner you don't\", confondere wish to (volere) con wish + past",
+      "id": "C1-M03-L05",
+      "prereq": [
+       "B2-M03-L03",
+       "C1-M03-L04"
+      ]
+     }
+    ],
+    "id": "C1-M03"
+   },
+   {
+    "title": "Inversione, fronting ed enfasi",
+    "goal": "Controllare l'ordine delle parole per enfasi e struttura dell'informazione.",
+    "lessons": [
+     {
+      "slug": "c1_inversion_neg",
+      "title": "Inversione dopo espressioni negative e restrittive",
+      "ex": 20,
+      "C": "Never/Rarely/Seldom/Little + inversione (Little did I know); Not until / Not since + inversione nella principale; Only when/after/if/then/by/in this way + inversione; Under no circumstances, On no account, In no way, At no time, Nowhere, Not once, Not a single; Hardly/Scarcely/Barely... when, No sooner... than (ripasso avanzato); inversione con tutti i tempi e modali",
+      "K": "usare l'inversione negativa e restrittiva in testi formali e retorici",
+      "P": "inversion1",
+      "E": "\"Only when I arrived I understood\", \"Not until I saw him did I realised\", \"Under no circumstances you should\"",
+      "id": "C1-M04-L01",
+      "prereq": [
+       "B2-M06-L02"
+      ]
+     },
+     {
+      "slug": "c1_inversion_other",
+      "title": "Altre inversioni",
+      "ex": 20,
+      "C": "so/such + inversione (So great was the demand that...; Such was his anger that...); inversione dopo avverbiali di luogo e movimento (In the corner stood a clock; Here comes the bus; Down came the rain); inversione nei comparativi (as did his father; than do most people); inversione con neither/nor/so (ripasso avanzato); inversione nel discorso diretto (said the man)",
+      "K": "usare l'inversione per scopi narrativi, enfatici e comparativi",
+      "P": "c1_inversion_neg, so_such",
+      "E": "\"Here the bus comes\" vs \"Here it comes\" (pronome: niente inversione), \"So great the demand was\"",
+      "id": "C1-M04-L02",
+      "prereq": [
+       "C1-M04-L01",
+       "B1-M08-L05"
+      ]
+     },
+     {
+      "slug": "c1_fronting",
+      "title": "Fronting",
+      "ex": 18,
+      "C": "anticipazione dell'oggetto (That I don't believe), del complemento (Very good it was too), del participio e dell'aggettivo (Gone are the days; Strange though it may seem; Exhausted as we were, ...), degli avverbiali per coesione e contrasto; effetti su enfasi e collegamento con la frase precedente",
+      "K": "anticipare elementi della frase per enfasi, contrasto e coesione",
+      "P": "c1_inversion_other, concession",
+      "E": "dislocazioni all'italiana con pronome ripetuto (\"That film, I didn't like it\") nello scritto formale",
+      "id": "C1-M04-L03",
+      "prereq": [
+       "C1-M04-L02",
+       "B2-M07-L03"
+      ]
+     },
+     {
+      "slug": "c1_cleft",
+      "title": "Cleft and pseudo-cleft sentences avanzate",
+      "ex": 20,
+      "C": "it-cleft con elementi diversi (It was in 2010 that; It's because... that; It wasn't until... that); wh-cleft (What happened was that...; What I did was call the police); reversed pseudo-cleft (That's what I mean; This is where...); all-cleft (All I did was...); there-cleft; scelta del focus e del contrasto",
+      "K": "scegliere il tipo di cleft adatto all'elemento da mettere in risalto",
+      "P": "cleft1, c1_fronting",
+      "E": "\"What I did was to call\" (accettabile, ma da conoscere le varianti), \"It was not until... when\"",
+      "id": "C1-M04-L04",
+      "prereq": [
+       "B2-M06-L01",
+       "C1-M04-L03"
+      ]
+     },
+     {
+      "slug": "c1_info_structure",
+      "title": "Emphasis and information structure",
+      "ex": 20,
+      "C": "principio dato/nuovo; end-focus ed end-weight; scelta tra attivo e passivo per la struttura informativa; extraposition (It is surprising that he left; It is worth noting that); posposizione di soggetti e oggetti pesanti; there esistenziale per introdurre informazioni nuove; tematizzazione e coesione tra frasi",
+      "K": "organizzare le informazioni nelle frasi e tra le frasi per chiarezza ed enfasi",
+      "P": "c1_cleft, it_there",
+      "E": "soggetti lunghi a inizio frase (\"That the government will cut taxes is possible\") dove l'inglese preferisce l'extraposition",
+      "id": "C1-M04-L05",
+      "prereq": [
+       "C1-M04-L04",
+       "B2-M09-L04"
+      ]
+     }
+    ],
+    "id": "C1-M04"
+   },
+   {
+    "title": "Passivo e reporting avanzati",
+    "goal": "Usare le costruzioni passive e impersonali tipiche dello scritto formale.",
+    "lessons": [
+     {
+      "slug": "c1_passive_adv",
+      "title": "Advanced passive constructions",
+      "ex": 20,
+      "C": "passivo con verbi + oggetto + complemento (He was considered a genius; She was elected president; It was left open); passivo di verbi frasali-preposizionali complessi (was done away with, was looked down on); passivo con infinito continuo e perfetto; need/want + -ing con valore passivo (It needs cleaning); verbi che non ammettono il passivo (have, resemble, lack, fit, suit); passivo vs ergativi (The door opened)",
+      "K": "usare il passivo con strutture complesse e riconoscere quando non è possibile",
+      "P": "passive_adv, get",
+      "E": "\"He was considered as a genius\" (as non necessario con consider), \"A new car is had by him\", \"The door was opened\" per un evento spontaneo (The door opened)",
+      "id": "C1-M05-L01",
+      "prereq": [
+       "B2-M04-L01",
+       "B2-M09-L03"
+      ]
+     },
+     {
+      "slug": "c1_impersonal",
+      "title": "Impersonal passive e strutture impersonali",
+      "ex": 20,
+      "C": "It is believed/thought/understood/acknowledged that; There is said/thought/believed to be; It has been suggested/argued/claimed that; It is to be hoped that; It remains to be seen whether; uso nel registro accademico, giornalistico e istituzionale; confronto con il \"si\" impersonale italiano",
+      "K": "presentare informazioni e opinioni in forma impersonale e oggettiva",
+      "P": "c1_passive_adv, passive_reporting",
+      "E": "\"It is believed him to be\", \"There is believed that\"",
+      "id": "C1-M05-L02",
+      "prereq": [
+       "C1-M05-L01",
+       "B2-M04-L02"
+      ]
+     },
+     {
+      "slug": "c1_reporting",
+      "title": "Reporting structures avanzate",
+      "ex": 18,
+      "C": "verbi di reporting che esprimono atteggiamento e valutazione (claim, allege, maintain, contend, concede, acknowledge, dismiss, refute, assert, point out, imply, argue); reporting + nominalizzazione (the claim that, his assertion that); citazione vs parafrasi; tempi dei verbi di reporting nella scrittura accademica; according to e as + soggetto + verbo (As Smith argues)",
+      "K": "riportare opinioni di altri esprimendo con precisione la propria posizione",
+      "P": "c1_impersonal, reported_adv",
+      "E": "\"According to me\", ripetizione di say/tell, \"claim\" usato come \"reclamare\"",
+      "id": "C1-M05-L03",
+      "prereq": [
+       "C1-M05-L02",
+       "B2-M04-L05"
+      ]
+     }
+    ],
+    "id": "C1-M05"
+   },
+   {
+    "title": "Subordinazione avanzata e frasi ridotte",
+    "goal": "Condensare e articolare il periodo con subordinate complesse.",
+    "lessons": [
+     {
+      "slug": "c1_participle_adv",
+      "title": "Advanced participle clauses",
+      "ex": 20,
+      "C": "participio perfetto passivo (Having been told..., ); participle clauses dopo congiunzioni (while waiting, once completed, when asked, if necessary, until told otherwise, though tired); valori causale, concessivo, condizionale e temporale; participle clauses in posizione finale per risultato (..., leaving thousands homeless); dangling participles e correzione",
+      "K": "usare participle clauses complesse e controllarne la correttezza logica",
+      "P": "participle1, reduced_rel",
+      "E": "dangling participles (\"Having finished the report, the computer crashed\")",
+      "id": "C1-M06-L01",
+      "prereq": [
+       "B2-M05-L03",
+       "B2-M05-L05"
+      ]
+     },
+     {
+      "slug": "c1_absolute",
+      "title": "Absolute constructions",
+      "ex": 18,
+      "C": "nominativo assoluto (The meeting over, we left; Weather permitting; All things considered; Other things being equal); with/without + oggetto + participio o aggettivo (With prices rising, ...; With the door open; Without anyone noticing); registro formale e letterario",
+      "K": "usare costruzioni assolute per condensare informazioni di contesto",
+      "P": "c1_participle_adv",
+      "E": "aggiungere un soggetto pronome errato (\"Him being late, we started\")",
+      "id": "C1-M06-L02",
+      "prereq": [
+       "C1-M06-L01"
+      ]
+     },
+     {
+      "slug": "c1_relative_adv",
+      "title": "Advanced relative clauses",
+      "ex": 20,
+      "C": "relative con quantificatori (most of whom, neither of which, the majority of whom); relative nominali (what, whatever, whoever, whichever); whereby, wherein, whereupon; relative frasali (which is why, which means that); relative con infinito (a person on whom to rely; the means by which to achieve); as relativo (as is often the case, as was expected); preposizione in fine vs preposizione iniziale e registro",
+      "K": "costruire relative complesse di registro formale e accademico",
+      "P": "relative_b2",
+      "E": "\"the majority of who\", \"which\" per persone nelle relative con quantificatori, \"as it is often the case\"",
+      "id": "C1-M06-L03",
+      "prereq": [
+       "B2-M05-L04"
+      ]
+     },
+     {
+      "slug": "c1_reduced",
+      "title": "Reduced e verbless clauses",
+      "ex": 18,
+      "C": "frasi avverbiali ridotte (Although tired, ...; If possible, ...; When in Rome, ...; Once inside, ...); infinitive clauses (the issue to be discussed; the last to leave); infinito di risultato inatteso (He hurried to the station only to find...); for + nome + to-infinitive (It's time for us to go); frasi senza verbo nei titoli e note",
+      "K": "condensare frasi subordinate nello scritto formale senza perdere chiarezza",
+      "P": "c1_participle_adv, ger_inf_b2",
+      "E": "\"only for finding\", ellissi illogiche dove il soggetto non coincide",
+      "id": "C1-M06-L04",
+      "prereq": [
+       "C1-M06-L01",
+       "B2-M05-L02"
+      ]
+     },
+     {
+      "slug": "c1_noun_clauses",
+      "title": "Noun clauses (frasi nominali)",
+      "ex": 18,
+      "C": "that-clause soggetto (That he lied is obvious) e alternativa con extraposition; wh-clauses come soggetto/oggetto (What you said surprised me; How it happened is unclear); whether vs if (whether come soggetto, dopo preposizioni, con or not); the fact that / the idea that / the possibility that; to-infinitive nominale (To err is human)",
+      "K": "usare frasi nominali in posizione di soggetto, oggetto e complemento",
+      "P": "c1_info_structure, indirect_q",
+      "E": "\"If he will come is uncertain\", \"The fact he lied\" senza that in testi formali",
+      "id": "C1-M06-L05",
+      "prereq": [
+       "C1-M04-L05",
+       "B1-M07-L04"
+      ]
+     }
+    ],
+    "id": "C1-M06"
+   },
+   {
+    "title": "Il gruppo nominale, nominalizzazione e comparazione",
+    "goal": "Costruire gruppi nominali densi e comparazioni sofisticate.",
+    "lessons": [
+     {
+      "slug": "c1_nominalisation",
+      "title": "Nominalisation",
+      "ex": 20,
+      "C": "trasformazione di verbi e aggettivi in nomi (decide → decision; fail → failure; important → importance); riscrittura di frasi verbali in frasi nominali (Because prices rose rapidly → The rapid rise in prices); verbi \"leggeri\" (make a decision, give an explanation); funzione nello scritto formale e accademico; rischi di eccesso e oscurità",
+      "K": "passare da uno stile verbale a uno nominale e viceversa a seconda del registro",
+      "P": "c1_info_structure, register1",
+      "E": "nominalizzazioni calcate dall'italiano (\"the realisation of the project\" per \"carrying out\")",
+      "id": "C1-M07-L01",
+      "prereq": [
+       "C1-M04-L05",
+       "B2-M07-L05"
+      ]
+     },
+     {
+      "slug": "c1_complex_np",
+      "title": "Complex noun phrases",
+      "ex": 20,
+      "C": "premodificazione (aggettivi multipli, participi, nomi in catena: a government energy efficiency programme); postmodificazione (preposizioni, relative, participi, infiniti, apposizione); equilibrio tra pre- e post-modificazione; of vs 's vs nome composto; leggibilità dei gruppi nominali lunghi",
+      "K": "costruire e analizzare gruppi nominali complessi chiari e grammaticalmente corretti",
+      "P": "c1_nominalisation, compound_nouns, reduced_rel",
+      "E": "catene di of all'italiana (\"the problem of the management of the resources of the company\")",
+      "id": "C1-M07-L02",
+      "prereq": [
+       "C1-M07-L01",
+       "B1-M10-L02",
+       "B2-M05-L05"
+      ]
+     },
+     {
+      "slug": "c1_determiners",
+      "title": "Determinanti e quantificatori avanzati",
+      "ex": 18,
+      "C": "articoli in contesti astratti e specifici (a knowledge of, a good understanding of, the + comparativo); quantificatori formali (a good many, a great many, few if any, little if anything, scarcely any); such/quite/rather + a (quite a challenge, rather a long time, such an honour); what a (+ incontabile: what nonsense); numerali e frazioni con of; zero article in titoli, intestazioni e coordinazioni (husband and wife)",
+      "K": "usare determinanti e quantificatori con precisione e registro adeguati",
+      "P": "articles_b2, quant_b2",
+      "E": "\"a quite challenge\", \"what a nonsense\", \"a such honour\"",
+      "id": "C1-M07-L03",
+      "prereq": [
+       "B2-M08-L01",
+       "B2-M08-L02"
+      ]
+     },
+     {
+      "slug": "c1_agreement",
+      "title": "Accordo avanzato",
+      "ex": 18,
+      "C": "notional concord (A number of people have...; The majority are...); nomi collettivi in BrE e AmE; one of those who + plurale; either/neither (of) + verbo; along with / as well as / together with (il verbo concorda con il primo soggetto); titoli e unità come soggetto singolare; what-clauses soggetto; there's + plurale nel parlato informale vs scritto",
+      "K": "risolvere i casi di accordo dubbi nel registro formale",
+      "P": "agreement, c1_determiners",
+      "E": "\"The manager, along with his assistants, are\"; \"One of the students who has\" in registro formale",
+      "id": "C1-M07-L04",
+      "prereq": [
+       "B2-M08-L03",
+       "C1-M07-L03"
+      ]
+     },
+     {
+      "slug": "c1_adj_adv",
+      "title": "Complementi di aggettivi e avverbi focalizzanti",
+      "ex": 20,
+      "C": "aggettivi con diverse complementazioni (likely to / likely that; sure of / sure to / sure that); easy to please vs eager to please (soggetto logico diverso); aggettivi + preposizione + -ing vs + to; avverbi di commento e punto di vista (frankly, technically, ideally, admittedly, financially speaking); avverbi focalizzanti (only, even, just, alone, merely, solely) e ambiguità di posizione",
+      "K": "usare aggettivi e avverbi con complementazione e posizione corretta",
+      "P": "adv_b2, ger_inf_b2",
+      "E": "\"I am sure that to win\", ambiguità di \"only\" in posizione italiana",
+      "id": "C1-M07-L05",
+      "prereq": [
+       "B2-M08-L05",
+       "B2-M05-L02"
+      ]
+     },
+     {
+      "slug": "c1_comparison",
+      "title": "Comparazione avanzata",
+      "ex": 18,
+      "C": "comparative correlatives complesse (The more I learn, the less I understand); no more... than / no less... than; let alone, much less, still less, not to mention; as... as can be / as... as ever; more of a / less of a + nome; superlativi assoluti (a most interesting book); comparativi e superlativi con quantificatori (by far, easily, nowhere near)",
+      "K": "esprimere confronti complessi e graduati nello scritto e nel parlato avanzato",
+      "P": "comparison_b2, comparatives2",
+      "E": "\"let alone\" con frase affermativa, \"the most interesting book\" per \"un libro interessantissimo\"",
+      "id": "C1-M07-L06",
+      "prereq": [
+       "B2-M08-L07",
+       "B1-M10-L06"
+      ]
+     }
+    ],
+    "id": "C1-M07"
+   },
+   {
+    "title": "Coesione: ellissi, sostituzione e connettivi",
+    "goal": "Costruire testi coesi con ellissi, riferimento e connettivi avanzati.",
+    "lessons": [
+     {
+      "slug": "c1_ellipsis",
+      "title": "Ellipsis and substitution avanzate",
+      "ex": 20,
+      "C": "ellissi nelle coordinate e nelle comparative (She earns more than he does / than him); ellissi verbale con ausiliari e modali (He said he'd come, and he has; I could have, but I didn't want to); sostituzione con so/not/do so/do that/do it/the same/likewise; ellissi situazionale nel parlato (Sounds good; Want some?; Told you so); ellissi di to e di that",
+      "K": "usare ellissi e sostituzione per evitare ripetizioni nello scritto e nel parlato",
+      "P": "ellipsis1",
+      "E": "\"He has\" senza il riferimento corretto all'ausiliare, \"I think it\" per \"I think so\"",
+      "id": "C1-M08-L01",
+      "prereq": [
+       "B2-M06-L04"
+      ]
+     },
+     {
+      "slug": "c1_discourse",
+      "title": "Advanced discourse markers",
+      "ex": 20,
+      "C": "segnali di struttura (to begin with, by contrast, conversely, that said, all the same, to put it another way, in other words, by and large, on balance); marcatori di atteggiamento (admittedly, needless to say, to be fair, granted, if anything, as it happens); marcatori di riformulazione ed esemplificazione (namely, i.e., that is to say); differenze tra parlato e scritto",
+      "K": "guidare il lettore e l'ascoltatore attraverso testi e discorsi complessi",
+      "P": "discourse1, linking2",
+      "E": "abuso di \"moreover\" e \"furthermore\"; \"in fact\" per \"infatti\" con valore conclusivo",
+      "id": "C1-M08-L02",
+      "prereq": [
+       "B2-M07-L04",
+       "B2-M07-L01"
+      ]
+     },
+     {
+      "slug": "c1_conjunctions",
+      "title": "Advanced conjunctions",
+      "ex": 20,
+      "C": "subordinanti complesse (now that, given that, seeing that, inasmuch as, insofar as, whereas, notwithstanding, albeit, for all that, in that, lest); correlative (whether... or, no sooner... than, not so much... as, both... and, not only... but also con parallelismo); congiunzioni temporali formali (whereupon, once, the moment, by the time); punteggiatura",
+      "K": "usare congiunzioni avanzate per esprimere relazioni logiche precise",
+      "P": "c1_discourse, concession",
+      "E": "\"albeit\" seguito da una frase completa, \"in that\" confuso con \"in which\"",
+      "id": "C1-M08-L03",
+      "prereq": [
+       "C1-M08-L02",
+       "B2-M07-L03"
+      ]
+     },
+     {
+      "slug": "c1_cohesion",
+      "title": "Riferimento e coesione testuale",
+      "ex": 18,
+      "C": "this/that/these/those e such come anafora; this + nome riassuntivo (this problem, this approach); the former/the latter; the same, the aforementioned, the above; ripetizione controllata, sinonimi e iperonimi; parallelismo strutturale; it vs this vs that per riferirsi a idee",
+      "K": "collegare le frasi di un testo con riferimenti chiari e non ripetitivi",
+      "P": "c1_ellipsis, c1_discourse",
+      "E": "\"this\" senza nome di riferimento, uso eccessivo di \"the latter\"/\"the former\" come in italiano",
+      "id": "C1-M08-L04",
+      "prereq": [
+       "C1-M08-L01",
+       "C1-M08-L02"
+      ]
+     },
+     {
+      "slug": "c1_complex_sentences",
+      "title": "Complex sentence patterns",
+      "ex": 20,
+      "C": "combinazione di coordinazione e subordinazione; frasi periodiche e cumulative; parallelismo; equilibrio tra frasi brevi e lunghe; punteggiatura avanzata (punto e virgola, due punti, trattino lungo, virgole con incisi); run-on sentences e frammenti; riscrittura di periodi italiani lunghi in inglese chiaro",
+      "K": "costruire e revisionare periodi complessi chiari e grammaticalmente corretti",
+      "P": "c1_conjunctions, c1_participle_adv, c1_relative_adv",
+      "E": "periodi lunghissimi uniti da virgole e \"which\", tipici della prosa italiana",
+      "id": "C1-M08-L05",
+      "prereq": [
+       "C1-M08-L03",
+       "C1-M06-L01",
+       "C1-M06-L03"
+      ]
+     }
+    ],
+    "id": "C1-M08"
+   },
+   {
+    "title": "Registro e scelte grammaticali",
+    "goal": "Adattare consapevolmente la grammatica al contesto comunicativo.",
+    "lessons": [
+     {
+      "slug": "c1_register",
+      "title": "Register and grammatical choices",
+      "ex": 20,
+      "C": "tratti grammaticali del registro formale (whom, preposizione iniziale, nominalizzazione, passivo, inversione, assenza di contrazioni) e informale (contrazioni, ellissi, phrasal verbs, preposizione finale, get-passive); registri accademico, professionale, giornalistico, colloquiale; riscrittura tra registri",
+      "K": "riconoscere e produrre testi grammaticalmente coerenti con il registro richiesto",
+      "P": "register1, c1_nominalisation",
+      "E": "mescolanza di registri nello stesso testo; formalità eccessiva nelle email informali",
+      "id": "C1-M09-L01",
+      "prereq": [
+       "B2-M07-L05",
+       "C1-M07-L01"
+      ]
+     },
+     {
+      "slug": "c1_spoken",
+      "title": "Grammatica del parlato",
+      "ex": 18,
+      "C": "head e tail (That film, it was great; He's nice, your brother); vague language (sort of, kind of, and stuff, or something); ellissi situazionale; response tokens e tag (right?, innit nel BrE colloquiale, riconoscimento); discourse markers conversazionali (I mean, you know, like); differenze strutturali tra parlato e scritto",
+      "K": "comprendere e usare in modo appropriato le strutture tipiche del parlato",
+      "P": "c1_ellipsis, discourse1",
+      "E": "considerare \"errori\" le strutture legittime del parlato o usarle nello scritto formale",
+      "id": "C1-M09-L02",
+      "prereq": [
+       "C1-M08-L01",
+       "B2-M07-L04"
+      ]
+     },
+     {
+      "slug": "c1_politeness",
+      "title": "Grammatica della cortesia e della distanza",
+      "ex": 18,
+      "C": "tempi passati e continui di cortesia (I was wondering if you could...; I was hoping...); modali distanzianti (Would you mind...?; Could I possibly...?; You might want to...); domande indirette e negative (Wouldn't it be better to...?); softeners e downtoners (a bit, slightly, just, perhaps); understatement (It's not ideal); disaccordo cortese",
+      "K": "modulare richieste, critiche e disaccordo con il grado di cortesia appropriato",
+      "P": "c1_tense_nuance, questions_b2",
+      "E": "richieste dirette calcate dall'italiano (\"I want\", \"Send me\"), percepite come scortesi",
+      "id": "C1-M09-L03",
+      "prereq": [
+       "C1-M01-L01",
+       "B2-M06-L05"
+      ]
+     },
+     {
+      "slug": "c1_formal_writing",
+      "title": "Strutture del registro formale scritto: integrazione",
+      "ex": 20,
+      "C": "integrazione di inversione, participle clauses, passivo impersonale, it + aggettivo + that/to, nominalizzazione, hedging e congiunzioni avanzate in email formali, lettere, report, saggi e proposte; analisi di testi modello e riscrittura progressiva",
+      "K": "produrre testi formali grammaticalmente sofisticati, coerenti e appropriati",
+      "P": "c1_register, c1_hedging, c1_inversion_neg",
+      "E": "trasporre la struttura argomentativa italiana senza adattarla alle convenzioni inglesi",
+      "id": "C1-M09-L04",
+      "prereq": [
+       "C1-M09-L01",
+       "C1-M02-L04",
+       "C1-M04-L01"
+      ]
+     }
+    ],
+    "id": "C1-M09"
+   },
+   {
+    "title": "Sfumature tra costruzioni simili",
+    "goal": "Scegliere tra strutture apparentemente equivalenti in base a significato e registro.",
+    "lessons": [
+     {
+      "slug": "c1_nuance_verbs",
+      "title": "Sfumature tra costruzioni verbali simili",
+      "ex": 20,
+      "C": "used to / would / Past Simple; be to / be going to / will; should / ought to / had better / be supposed to; may / might / could nella deduzione; can / be able to / manage to; need not / don't need to / mustn't; Present Perfect vs Past Simple con avverbi ambigui (already, just in AmE); scelta motivata in contesto",
+      "K": "spiegare e scegliere tra costruzioni verbali simili in base al significato preciso",
+      "P": "c1_modals_adv, c1_future_adv",
+      "E": "considerare intercambiabili strutture con sfumature diverse",
+      "id": "C1-M10-L01",
+      "prereq": [
+       "C1-M02-L01",
+       "C1-M01-L02"
+      ]
+     },
+     {
+      "slug": "c1_nuance_struct",
+      "title": "Sfumature tra strutture simili",
+      "ex": 20,
+      "C": "as / like; even if / even though; in case / if; unless / if not; despite / although; so that / in order to; whereas / while; so / such; there is / it is; whether / if; until / by; during / for / while; differenze di significato, registro e sintassi",
+      "K": "scegliere la struttura più precisa tra coppie di alternative confondibili",
+      "P": "comparison_b2, purpose_result, c1_conjunctions",
+      "E": "tradurre sempre la stessa parola italiana (\"anche se\", \"come\", \"mentre\") con un'unica soluzione inglese",
+      "id": "C1-M10-L02",
+      "prereq": [
+       "B2-M08-L07",
+       "B2-M07-L02",
+       "C1-M08-L03"
+      ]
+     },
+     {
+      "slug": "c1_negation",
+      "title": "Negazione avanzata",
+      "ex": 18,
+      "C": "transferred negation (I don't think he's right, non \"I think he isn't\"); avverbi negativi (hardly, barely, scarcely, seldom) senza not; no vs not vs none; not all vs none; any/ever/at all/whatsoever nelle negative; doppia negazione e registri (non standard); negazione di infiniti e gerundi (not to do, not doing); prefissi negativi e litote (not unlike, not uncommon)",
+      "K": "costruire e interpretare correttamente frasi negative complesse",
+      "P": "c1_nuance_struct, adv_b2",
+      "E": "\"I think he isn't right\" (possibile ma marcato), \"I hardly didn't\", \"All the students didn't pass\" per \"nessuno\"",
+      "id": "C1-M10-L03",
+      "prereq": [
+       "C1-M10-L02",
+       "B2-M08-L05"
+      ]
+     },
+     {
+      "slug": "c1_verb_patterns",
+      "title": "Verb patterns avanzati",
+      "ex": 20,
+      "C": "verbi con complementi multipli (consider sb (to be) sth; find sth + aggettivo; regard sb as); verbo + oggetto + -ing (I can't imagine him doing that; I resent him saying); verbo + possessivo + -ing (formale: I appreciate your helping); verbo + that + (should) + forma base; verbi che non ammettono le costruzioni italiane (explain to sb, suggest doing, let sb do); verbi con cambiamento di significato avanzato (go on, mean, propose)",
+      "K": "usare verbi con schemi di complementazione complessi",
+      "P": "verb_patterns, c1_subjunctive",
+      "E": "\"I can't imagine that he does\", \"I appreciate that you help me\" per contesti formali, \"She suggested to go\"",
+      "id": "C1-M10-L04",
+      "prereq": [
+       "B2-M09-L01",
+       "C1-M03-L04"
+      ]
+     }
+    ],
+    "id": "C1-M10"
+   },
+   {
+    "title": "Lessico-grammatica avanzata ed errori persistenti",
+    "goal": "Consolidare le costruzioni lessico-grammaticali e eliminare gli errori fossilizzati degli italiani.",
+    "lessons": [
+     {
+      "slug": "c1_prepositions",
+      "title": "Preposizioni avanzate e locuzioni preposizionali",
+      "ex": 20,
+      "C": "locuzioni preposizionali formali (in view of, with regard to, by means of, in the light of, on behalf of, regardless of, prior to, pending, in accordance with, by virtue of, with a view to + -ing); preposizioni in fine di frase e registro; preposizioni con nominalizzazioni (a rise in, a decline in, an emphasis on); preposizioni confondibili (beside/besides, among/between, except/except for)",
+      "K": "usare locuzioni preposizionali formali e preposizioni dipendenti con precisione",
+      "P": "prep_b2, c1_nominalisation",
+      "E": "\"with a view to do\", \"in the light of\" vs \"in light of\", \"beside\" per \"inoltre\"",
+      "id": "C1-M11-L01",
+      "prereq": [
+       "B2-M08-L06",
+       "C1-M07-L01"
+      ]
+     },
+     {
+      "slug": "c1_phrasal",
+      "title": "Phrasal e prepositional verbs avanzati",
+      "ex": 20,
+      "C": "phrasal verbs e registro (sostituzione con verbi latini nel formale: put up with/tolerate, look into/investigate); phrasal verbs nel passivo e nelle forme nominali (a cover-up, an outbreak); particelle con valore aspettuale (up = completamento, on = continuazione, away = azione continua, through = fino in fondo, over = ripetizione/riflessione); phrasal verbs ad alta frequenza nei testi accademici e professionali (point out, set out, carry out, account for, bring about)",
+      "K": "scegliere tra phrasal verb e verbo latino in base al registro e capire nuovi phrasal verbs dal valore della particella",
+      "P": "phrasal3, c1_register",
+      "E": "evitare del tutto i phrasal verbs nel parlato (troppo formale) o abusarne nello scritto formale",
+      "id": "C1-M11-L02",
+      "prereq": [
+       "B2-M09-L02",
+       "C1-M09-L01"
+      ]
+     },
+     {
+      "slug": "c1_italian_traps",
+      "title": "Errori persistenti degli italiani a livello avanzato",
+      "ex": 20,
+      "C": "revisione sistematica degli errori fossilizzati: calchi di tempo (since + presente, will in subordinate temporali), costruzioni verbali (suggest sb to, explain me, make sb to do), articoli nelle generalizzazioni, false friends grammaticali e lessico-grammaticali (actually, eventually, possibly, sensible, argument, discuss about), ordine delle parole (avverbi tra verbo e oggetto), preposizioni dipendenti, incontabili; strategie di autocorrezione e checklist personale",
+      "K": "individuare e correggere autonomamente gli errori tipici degli italiani anche nei propri testi",
+      "P": "c1_verb_patterns, c1_prepositions, c1_negation",
+      "E": "tutti gli errori ricorrenti del percorso, raccolti in una checklist di autocorrezione",
+      "id": "C1-M11-L03",
+      "prereq": [
+       "C1-M10-L04",
+       "C1-M11-L01",
+       "C1-M10-L03"
+      ]
+     }
+    ],
+    "id": "C1-M11"
+   }
+  ]
+ }
+]

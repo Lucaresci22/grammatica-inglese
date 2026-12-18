@@ -1,0 +1,627 @@
+{
+ "lesson_id": "A1-M02-L01",
+ "version": 1,
+ "exercises": [
+  {
+   "id": "A1-M02-L01-E01",
+   "type": "multiple_choice",
+   "difficulty": 1,
+   "topics": [
+    "be-forms"
+   ],
+   "instructions": "Scegli la forma corretta di to be.",
+   "prompt": "I ___ Italian.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "am",
+   "explanation": "Con il soggetto I si usa sempre am: I am Italian (I'm Italian).",
+   "option_feedback": {
+    "is": "Is si usa con he, she, it e con soggetti singolari, non con I.",
+    "are": "Are si usa con you, we, they e con soggetti plurali, non con I."
+   }
+  },
+  {
+   "id": "A1-M02-L01-E02",
+   "type": "multiple_choice",
+   "difficulty": 1,
+   "topics": [
+    "be-forms",
+    "be-profession"
+   ],
+   "instructions": "Scegli la forma corretta di to be.",
+   "prompt": "My sister ___ a doctor.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "explanation": "My sister è un soggetto singolare (= she), quindi si usa is.",
+   "option_feedback": {
+    "am": "Am si usa solo con I.",
+    "are": "Are si usa con soggetti plurali; my sister è singolare."
+   }
+  },
+  {
+   "id": "A1-M02-L01-E03",
+   "type": "multiple_choice",
+   "difficulty": 1,
+   "topics": [
+    "be-subject-it",
+    "be-weather"
+   ],
+   "instructions": "Scegli l'inizio corretto della frase.",
+   "prompt": "___ cold today.",
+   "options": [
+    "It's",
+    "Is",
+    "It"
+   ],
+   "answer": "It's",
+   "explanation": "Per il tempo atmosferico l'inglese usa il soggetto it + be: It's cold today (Oggi fa freddo).",
+   "option_feedback": {
+    "Is": "Manca il soggetto: in inglese il soggetto è obbligatorio. Per il tempo atmosferico si usa it.",
+    "It": "Manca il verbo: serve it + is (It's)."
+   }
+  },
+  {
+   "id": "A1-M02-L01-E04",
+   "type": "multiple_choice",
+   "difficulty": 1,
+   "topics": [
+    "be-contractions"
+   ],
+   "instructions": "Nella frase \"Anna's tired\", che cosa significa 's?",
+   "prompt": "Anna's tired.",
+   "options": [
+    "is",
+    "has",
+    "genitivo sassone (di Anna)"
+   ],
+   "answer": "is",
+   "explanation": "Dopo 's c'è un aggettivo (tired), quindi 's sta per is: Anna is tired (Anna è stanca).",
+   "option_feedback": {
+    "has": "Has si contrae in 's soprattutto in has got (She's got a car); qui segue un aggettivo, quindi è is.",
+    "genitivo sassone (di Anna)": "Il genitivo sassone è seguito da un nome (Anna's car); qui segue un aggettivo."
+   }
+  },
+  {
+   "id": "A1-M02-L01-E05",
+   "type": "gap_fill",
+   "difficulty": 1,
+   "topics": [
+    "be-forms",
+    "be-origin"
+   ],
+   "instructions": "Completa con am, is o are.",
+   "prompt": "We ___ from Milan.",
+   "answer": "are",
+   "accepted": [
+    "are"
+   ],
+   "explanation": "Con we si usa are: We are from Milan (Siamo di Milano).",
+   "common_errors": [
+    {
+     "match": [
+      "is"
+     ],
+     "feedback": "We è plurale: serve are, non is."
+    },
+    {
+     "match": [
+      "am"
+     ],
+     "feedback": "Am si usa solo con I."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E06",
+   "type": "gap_fill",
+   "difficulty": 1,
+   "topics": [
+    "be-forms",
+    "be-age"
+   ],
+   "instructions": "Completa con am, is o are.",
+   "prompt": "My brother ___ 25.",
+   "answer": "is",
+   "accepted": [
+    "is",
+    "'s"
+   ],
+   "explanation": "L'età si esprime con be. My brother è singolare, quindi is: My brother is 25 (Mio fratello ha 25 anni).",
+   "common_errors": [
+    {
+     "match": [
+      "has"
+     ],
+     "feedback": "In inglese l'età si dice con be, non con have: My brother is 25."
+    },
+    {
+     "match": [
+      "are"
+     ],
+     "feedback": "My brother è singolare: serve is."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E07",
+   "type": "gap_fill",
+   "difficulty": 1,
+   "topics": [
+    "be-forms"
+   ],
+   "instructions": "Completa con am, is o are.",
+   "prompt": "Paolo and Marta ___ friends.",
+   "answer": "are",
+   "accepted": [
+    "are"
+   ],
+   "explanation": "Paolo and Marta sono due persone (= they), quindi si usa are.",
+   "common_errors": [
+    {
+     "match": [
+      "is"
+     ],
+     "feedback": "Due soggetti uniti da and formano un plurale: serve are."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E08",
+   "type": "gap_fill",
+   "difficulty": 1,
+   "topics": [
+    "be-forms",
+    "be-feelings",
+    "subject-pronouns"
+   ],
+   "instructions": "Completa con il pronome soggetto e la forma di to be. Il soggetto è tra parentesi.",
+   "prompt": "(Luca) ___ hungry.",
+   "answer": "He's",
+   "accepted": [
+    "He's",
+    "He is"
+   ],
+   "explanation": "Luca è un uomo, quindi il pronome è he; con he si usa is. He's hungry (Ha fame): in inglese la fame si esprime con be.",
+   "common_errors": [
+    {
+     "match": [
+      "He has",
+      "He's got"
+     ],
+     "feedback": "La fame si esprime con be + hungry, non con have."
+    },
+    {
+     "match": [
+      "Is"
+     ],
+     "feedback": "Manca il pronome soggetto: in inglese è obbligatorio."
+    },
+    {
+     "match": [
+      "She's",
+      "She is"
+     ],
+     "feedback": "Luca è un uomo: il pronome è he."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E09",
+   "type": "transformation",
+   "difficulty": 2,
+   "topics": [
+    "be-contractions"
+   ],
+   "instructions": "Riscrivi la frase usando la forma contratta.",
+   "prompt": "They are teachers.",
+   "answer": "They're teachers.",
+   "accepted": [
+    "They're teachers."
+   ],
+   "require_contraction": true,
+   "explanation": "They are si contrae in they're. Attenzione a non confonderlo con their (loro, possessivo).",
+   "common_errors": [
+    {
+     "match": [
+      "Their teachers.",
+      "There teachers."
+     ],
+     "feedback": "Their è un possessivo e there significa \"là\": la contrazione di they are è they're."
+    },
+    {
+     "match": [
+      "They are teachers."
+     ],
+     "feedback": "La frase è corretta, ma l'esercizio chiede la forma contratta: they're."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E10",
+   "type": "free_production",
+   "difficulty": 3,
+   "topics": [
+    "be-forms",
+    "be-age",
+    "be-origin"
+   ],
+   "instructions": "Scrivi tre frasi su di te con to be: il tuo nome, la tua età e la tua città di provenienza.",
+   "prompt": "Presentati in tre frasi.",
+   "model_answer": "I'm Luca. I'm 35. I'm from Bologna.",
+   "checks": [
+    {
+     "id": "uses_i_am",
+     "pattern": "\\bI(?:'m| am)\\b",
+     "min_count": 3,
+     "feedback": "Ogni frase deve iniziare con I'm o I am."
+    },
+    {
+     "id": "no_have_age",
+     "pattern": "\\bI have \\d+",
+     "forbidden": true,
+     "feedback": "L'età si dice con be: I'm 35, non I have 35."
+    },
+    {
+     "id": "uses_from",
+     "pattern": "\\bfrom\\b",
+     "min_count": 1,
+     "feedback": "Per la provenienza usa be from: I'm from Rome."
+    },
+    {
+     "id": "no_years_without_old",
+     "pattern": "\\byears\\b(?!\\s+old)",
+     "forbidden": true,
+     "feedback": "Dopo years serve old: I'm 35 years old, oppure solo I'm 35."
+    }
+   ],
+   "self_assessment": true,
+   "explanation": "Nome: I'm + nome. Età: I'm + numero (oppure I'm + numero + years old). Provenienza: I'm from + città."
+  },
+  {
+   "id": "A1-M02-L01-E11",
+   "type": "error_correction",
+   "difficulty": 2,
+   "topics": [
+    "be-age",
+    "italian-interference"
+   ],
+   "instructions": "La frase contiene un errore tipico degli italiani. Riscrivila corretta.",
+   "prompt": "I have 30 years.",
+   "answer": "I'm 30.",
+   "accepted": [
+    "I'm 30.",
+    "I am 30.",
+    "I'm 30 years old.",
+    "I am 30 years old.",
+    "I'm thirty.",
+    "I am thirty.",
+    "I'm thirty years old.",
+    "I am thirty years old."
+   ],
+   "explanation": "In inglese l'età si esprime con be: I'm 30 oppure I'm 30 years old.",
+   "common_errors": [
+    {
+     "match": [
+      "I'm 30 years.",
+      "I am 30 years."
+     ],
+     "feedback": "Quasi: dopo years serve old (I'm 30 years old), oppure solo I'm 30."
+    },
+    {
+     "match": [
+      "I have 30 years old."
+     ],
+     "feedback": "Il verbo giusto è be, non have: I'm 30 years old."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E12",
+   "type": "error_correction",
+   "difficulty": 2,
+   "topics": [
+    "be-subject-it",
+    "be-weather",
+    "italian-interference"
+   ],
+   "instructions": "La frase contiene un errore. Riscrivila corretta.",
+   "prompt": "Is very hot today.",
+   "answer": "It's very hot today.",
+   "accepted": [
+    "It's very hot today.",
+    "It is very hot today.",
+    "Today it's very hot.",
+    "Today it is very hot."
+   ],
+   "explanation": "Il soggetto è obbligatorio. Per il tempo atmosferico si usa it: It's very hot today.",
+   "common_errors": [
+    {
+     "match": [
+      "It's make very hot today.",
+      "It makes very hot today."
+     ],
+     "feedback": "Fa caldo non si traduce con make: si dice semplicemente It's hot."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E13",
+   "type": "error_correction",
+   "difficulty": 2,
+   "topics": [
+    "be-profession",
+    "italian-interference"
+   ],
+   "instructions": "La frase contiene un errore. Riscrivila corretta.",
+   "prompt": "My father is engineer.",
+   "answer": "My father is an engineer.",
+   "accepted": [
+    "My father is an engineer.",
+    "My father's an engineer."
+   ],
+   "explanation": "Davanti a una professione al singolare serve l'articolo a/an. Engineer inizia con suono vocalico, quindi an.",
+   "common_errors": [
+    {
+     "match": [
+      "My father is a engineer.",
+      "My father's a engineer."
+     ],
+     "feedback": "Engineer inizia con un suono vocalico: si usa an, non a."
+    },
+    {
+     "match": [
+      "My father is the engineer."
+     ],
+     "feedback": "Per indicare la professione si usa a/an, non the."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E14",
+   "type": "error_correction",
+   "difficulty": 3,
+   "topics": [
+    "be-feelings",
+    "italian-interference"
+   ],
+   "instructions": "La frase contiene un errore. Riscrivila corretta.",
+   "prompt": "We are hungry and we have cold.",
+   "answer": "We are hungry and we are cold.",
+   "accepted": [
+    "We are hungry and we are cold.",
+    "We're hungry and we're cold.",
+    "We are hungry and cold.",
+    "We're hungry and cold.",
+    "We're hungry and we are cold.",
+    "We are hungry and we're cold."
+   ],
+   "explanation": "Avere freddo in inglese è be cold: We are hungry and (we are) cold.",
+   "common_errors": [
+    {
+     "match": [
+      "We have hungry and we have cold."
+     ],
+     "feedback": "Fame e freddo si esprimono entrambi con be: We are hungry and cold."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E15",
+   "type": "reorder",
+   "difficulty": 2,
+   "topics": [
+    "be-origin",
+    "word-order"
+   ],
+   "instructions": "Riordina le parole per formare una frase corretta.",
+   "tokens": [
+    "from",
+    "is",
+    "Naples",
+    "she"
+   ],
+   "answer": "She is from Naples.",
+   "accepted": [
+    "She is from Naples."
+   ],
+   "explanation": "Ordine: soggetto (she) + verbo (is) + from + luogo."
+  },
+  {
+   "id": "A1-M02-L01-E16",
+   "type": "reorder",
+   "difficulty": 2,
+   "topics": [
+    "be-place",
+    "word-order"
+   ],
+   "instructions": "Riordina le parole per formare una frase corretta.",
+   "tokens": [
+    "are",
+    "the",
+    "keys",
+    "on",
+    "the",
+    "table"
+   ],
+   "answer": "The keys are on the table.",
+   "accepted": [
+    "The keys are on the table."
+   ],
+   "explanation": "Soggetto plurale (the keys) + are + luogo (on the table). Le chiavi sono sul tavolo."
+  },
+  {
+   "id": "A1-M02-L01-E17",
+   "type": "translation_it_en",
+   "difficulty": 3,
+   "topics": [
+    "be-feelings",
+    "italian-interference"
+   ],
+   "instructions": "Traduci in inglese.",
+   "prompt": "Ho freddo.",
+   "answer": "I'm cold.",
+   "accepted": [
+    "I'm cold.",
+    "I am cold.",
+    "I feel cold."
+   ],
+   "explanation": "Avere freddo = be cold: I'm cold.",
+   "common_errors": [
+    {
+     "match": [
+      "I have cold.",
+      "I have cold"
+     ],
+     "feedback": "In inglese il freddo si esprime con be: I'm cold."
+    },
+    {
+     "match": [
+      "Am cold.",
+      "Is cold.",
+      "It's cold."
+     ],
+     "feedback": "It's cold significa \"fa freddo\" (il tempo). Ho freddo parla di te: I'm cold."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E18",
+   "type": "translation_it_en",
+   "difficulty": 3,
+   "topics": [
+    "be-profession"
+   ],
+   "instructions": "Traduci in inglese.",
+   "prompt": "Mia madre è insegnante.",
+   "answer": "My mother is a teacher.",
+   "accepted": [
+    "My mother is a teacher.",
+    "My mother's a teacher.",
+    "My mum is a teacher.",
+    "My mum's a teacher.",
+    "My mom is a teacher.",
+    "My mom's a teacher."
+   ],
+   "explanation": "Professione al singolare: be + a/an + professione. Teacher inizia con suono consonantico, quindi a.",
+   "common_errors": [
+    {
+     "match": [
+      "My mother is teacher.",
+      "My mum is teacher.",
+      "My mom is teacher."
+     ],
+     "feedback": "Davanti alla professione serve a: My mother is a teacher."
+    },
+    {
+     "match": [
+      "The my mother is a teacher."
+     ],
+     "feedback": "In inglese l'articolo non si mette davanti al possessivo: My mother."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E19",
+   "type": "translation_en_it",
+   "difficulty": 3,
+   "topics": [
+    "be-feelings"
+   ],
+   "instructions": "Traduci in italiano.",
+   "prompt": "They're right.",
+   "answer": "Hanno ragione.",
+   "accepted": [
+    "Hanno ragione.",
+    "Loro hanno ragione."
+   ],
+   "explanation": "Be right = avere ragione. They're right = (Loro) hanno ragione.",
+   "common_errors": [
+    {
+     "match": [
+      "Sono giusti.",
+      "Loro sono giusti."
+     ],
+     "feedback": "Riferito a persone, be right significa \"avere ragione\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-M02-L01-E20",
+   "type": "context_cloze",
+   "difficulty": 3,
+   "topics": [
+    "be-forms",
+    "be-age",
+    "be-origin",
+    "be-profession",
+    "be-feelings"
+   ],
+   "instructions": "Completa il messaggio di Anna con la forma corretta di to be. Puoi usare la forma piena o contratta.",
+   "text": "Hi! My name [1] Anna. I [2] 28 and I [3] from Turin. My husband Marco [4] a chef. We [5] very happy in London!",
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "is",
+     "accepted": [
+      "is",
+      "'s"
+     ],
+     "explanation": "My name è singolare: is."
+    },
+    {
+     "n": 2,
+     "answer": "am",
+     "accepted": [
+      "am",
+      "'m"
+     ],
+     "explanation": "Età con be; con I si usa am."
+    },
+    {
+     "n": 3,
+     "answer": "am",
+     "accepted": [
+      "am",
+      "'m"
+     ],
+     "explanation": "Provenienza: be from; con I si usa am."
+    },
+    {
+     "n": 4,
+     "answer": "is",
+     "accepted": [
+      "is",
+      "'s"
+     ],
+     "explanation": "My husband Marco è singolare: is (+ a chef, professione)."
+    },
+    {
+     "n": 5,
+     "answer": "are",
+     "accepted": [
+      "are",
+      "'re"
+     ],
+     "explanation": "We è plurale: are."
+    }
+   ],
+   "explanation": "Hi! My name is Anna. I am (I'm) 28 and I am (I'm) from Turin. My husband Marco is a chef. We are (We're) very happy in London!",
+   "common_errors": [
+    {
+     "gap": 2,
+     "match": [
+      "have"
+     ],
+     "feedback": "L'età si esprime con be: I am 28."
+    }
+   ]
+  }
+ ]
+}
