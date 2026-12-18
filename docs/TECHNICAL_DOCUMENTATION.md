@@ -1,6 +1,6 @@
 # TECHNICAL DOCUMENTATION
 
-**Ultimo aggiornamento:** 18 dicembre 2026 · **Fase:** 6 – architettura tecnica e archiviazione definite. Nessun codice scritto finora.
+**Ultimo aggiornamento:** 18 dicembre 2026 · **Fase:** 7 – piattaforma sviluppata (codice in `/mnt/project-files/app/`, repository Git locale).
 
 > **Decisione dell'utente (18/12/2026):** la piattaforma funziona **solo offline, senza account né server**. La sincronizzazione automatica tra dispositivi, prevista dal progetto originale, è stata eliminata su scelta esplicita dell'utente. I progressi si spostano tra dispositivi con un file di esportazione.
 
@@ -41,7 +41,7 @@ Anche senza server per i dati, l'app deve essere raggiungibile a un indirizzo **
 | Linguaggio | TypeScript | Controllo dei tipi su contenuti, esercizi e dati salvati |
 | Interfaccia | React + Vite | Diffuso, veloce, adatto a una PWA |
 | PWA e offline | vite-plugin-pwa (Workbox) | Manifest, service worker, cache delle lezioni |
-| Navigazione | React Router | Le 8 sezioni dell'app |
+| Navigazione | React Router (HashRouter) | Le 8 sezioni dell'app; indirizzi con `#/` compatibili con qualsiasi hosting statico |
 | Testo delle lezioni | Markdown convertito in fase di build | I file `lesson.md` restano leggibili e modificabili |
 | Stili | CSS moderno con variabili (tema chiaro/scuro) | Design sobrio, nessuna dipendenza pesante |
 | Archiviazione | IndexedDB tramite Dexie | Database del browser, persistente e offline |
@@ -162,7 +162,25 @@ Minimalista e professionale: tipografia leggibile (testo 17-18 px), larghezza di
 
 Non servono account per usare l'app. Per **pubblicarla** a un indirizzo HTTPS (necessario per installarla sull'iPhone) servirà un servizio di hosting statico gratuito, scelto all'inizio della Fase 7, con istruzioni passo passo. Tutto il resto (codice, build, test, pubblicazione) lo preparo io e lo documento qui.
 
-## 11. Piano di test (Fase 11)
+## 11. Stato dell'implementazione (Fase 7, 18-19 dicembre 2026)
+
+| Componente | File | Stato |
+|---|---|---|
+| Conversione e controllo dei contenuti | `scripts/build-content.mjs` | Fatto: 9 sezioni, numero e ID degli esercizi, risposte accettate, feedback di ogni opzione, rimandi tra lezioni, testo segnaposto vietato |
+| Archivio locale | `src/lib/db.ts` (Dexie) | Fatto; `topicStats` è calcolato al volo dalle risposte invece che salvato |
+| Correzione automatica | `src/lib/grading.ts` | Fatto: normalizzazione, contrazioni, numeri in lettere, errori previsti, refusi distinti dagli errori grammaticali, controlli per la produzione libera |
+| Ripasso dilazionato e stati | `src/lib/srs.ts` | Fatto |
+| Backup, importazione con unione | `src/lib/backup.ts` | Fatto (copia di sicurezza automatica prima di ogni importazione) |
+| Tempo di studio | `src/lib/studyTime.ts` | Fatto |
+| 8 sezioni dell'interfaccia | `src/pages/` | Fatto. Test e verifiche: elenco e storico pronti; le verifiche verranno attivate quando i loro contenuti saranno scritti (Fase 8) |
+| PWA (installazione, offline, avviso di aggiornamento) | `vite.config.ts`, `src/components/UpdatePrompt.tsx` | Fatto |
+
+**Test eseguiti**
+- 30 test automatici (Vitest): tutte le risposte accettate di tutti gli esercizi risultano corrette, tutti gli errori previsti risultano sbagliati, algoritmo di ripasso, stati, backup e unione.
+- 13 test dell'interfaccia (Playwright) superati su Chrome desktop e Chrome in formato iPhone: apertura delle 8 sezioni senza errori, 228 lezioni nel percorso, lezione pilota completa con 20 esercizi svolti e progressi conservati dopo il ricaricamento, feedback degli errori, archivio, esportazione del backup.
+- **Non ancora verificato su Safari/WebKit**: il motore WebKit non è scaricabile in questo ambiente. La prova su Safari (MacBook e iPhone) si farà sul sito pubblicato.
+
+## 12. Piano di test (Fase 11)
 
 - Test automatici del motore di correzione con tutte le risposte accettate ed errate di ogni esercizio.
 - Test automatici dei contenuti: completezza, ID, rimandi, assenza di segnaposto.

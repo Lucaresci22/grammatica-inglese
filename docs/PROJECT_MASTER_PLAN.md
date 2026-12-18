@@ -34,7 +34,7 @@ Priorità assoluta: completezza e correttezza dei contenuti. La velocità di svi
 | `DEVELOPMENT_PROGRESS.md` | Diario di avanzamento: fatto, verificato, da fare |
 | `CONTENT_FORMAT.md` | Formato dei file di lezioni, esercizi e verifiche; regole di correzione automatica |
 | `TECHNICAL_DOCUMENTATION.md` | Architettura, database, tecnologie, sincronizzazione, ripasso, configurazione |
-| `data/curriculum.json` | Struttura del curriculum in formato dati (livelli, moduli, lezioni, prerequisiti), base per la separazione contenuti/codice |
+| `curriculum.json` | Struttura del curriculum in formato dati (livelli, moduli, lezioni, prerequisiti), base per la separazione contenuti/codice |
 
 ## 4. Fasi (ordine obbligatorio)
 
@@ -46,7 +46,7 @@ Priorità assoluta: completezza e correttezza dei contenuti. La velocità di svi
 | 4 | Attesa dell'approvazione esplicita dell'utente | Completata (approvato il 18/12/2026) |
 | 5 | Progettazione dettagliata di lezioni ed esercizi (modelli e schema dei contenuti) | Completata (formato + lezione pilota approvata) |
 | 6 | Architettura tecnica e database | Completata (React PWA offline, IndexedDB) |
-| 7 | Sviluppo dell'interfaccia e della piattaforma | Non iniziata |
+| 7 | Sviluppo dell'interfaccia e della piattaforma | Completata su Chrome; manca la prova su Safari dopo la pubblicazione |
 | 8 | Inserimento di tutti i contenuti didattici | Non iniziata |
 | 9 | Esercizi, correzione automatica e ripasso intelligente | Non iniziata |
 | 10 | Salvataggio locale, esportazione e importazione (la sincronizzazione è stata eliminata su decisione dell'utente) | Non iniziata |

@@ -2,7 +2,7 @@
 
 ## Stato attuale (18 dicembre 2026)
 
-**Fase:** 6 completata; Fase 7 (sviluppo) pronta a partire. Nessun codice scritto finora.
+**Fase:** 7 – piattaforma sviluppata e testata su Chrome; da pubblicare online e provare su Safari/iPhone.
 
 | Indicatore | Valore |
 |---|---|
@@ -41,9 +41,15 @@
 ### 18 dicembre 2026 – Modifica dei requisiti
 - L'utente ha scelto esplicitamente la versione **solo offline**, senza account, server né sincronizzazione. Aggiornato `TECHNICAL_DOCUMENTATION.md`: archivio IndexedDB con memoria persistente, esportazione/importazione con unione dei dati, promemoria di backup. Firebase non è più usato.
 
+### 18-19 dicembre 2026 – Fase 7
+- Creata l'app (React + TypeScript + Vite, PWA offline, archivio IndexedDB) con le 8 sezioni richieste. Codice in `/mnt/project-files/app/` (repository Git locale).
+- Anticipate parti delle Fasi 9 e 10 necessarie per avere un'app funzionante: esercizi interattivi con correzione automatica, ripasso dilazionato, salvataggio locale, esportazione/importazione.
+- Test: 30 automatici + 13 di interfaccia superati su Chrome (desktop e formato iPhone). Safari non testabile in questo ambiente.
+- Le pagine mostrano come "Non ancora disponibile" le lezioni e le verifiche non ancora scritte (227 lezioni, tutte le verifiche): è lo stato reale, non un contenuto segnaposto.
+
 ## Prossimi passi
-1. Fase 7: sviluppo dell'interfaccia e della piattaforma.
-2. Scelta dell'hosting statico gratuito per pubblicare l'app (necessario per installarla sull'iPhone).
+1. Pubblicazione su GitHub Pages (serve il collegamento di GitHub) e prova su Safari, MacBook e iPhone.
+2. Fase 8: scrittura dei contenuti, modulo per modulo, a partire da A1-M01.
 
 ## Problemi aperti
 - Nessuno.
